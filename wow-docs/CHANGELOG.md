@@ -2,6 +2,9 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.73
+- **Mid-fight trainer slides, plumbing and placeholders.** All eight gym leaders (first fights), the four Elite Four and the Champion now have two slide lines in `sTrainerSlides` (`src/trainer_slide.c`): one when their last mon comes in (`TRAINER_SLIDE_SELF_LAST_SWITCHIN`) and one when their last mon is low on HP (`TRAINER_SLIDE_SELF_LAST_LOW_HP`). Lines are my placeholders in each boss's voice, listed in section 14 of the rewrite workbook. Rematch tiers and lieutenants have none yet. Untested in game.
+
 ## v0.1.72
 - **Champion renamed to DIMENSIUS** (trainer name and the intro/post-battle speaker tags in the Champion's room). The internal id stays `TRAINER_WALLACE` and the sprite is Wallace's as a placeholder until the sprite pass. Lines are still vanilla text pending the rewrite. Wallace is kept as the freed escort in the "come with me" and Hall of Fame lines, per the plan that the real Wallace is freed after the Void collapse. Design: Dimensius loses in a Void collapse, then Wallace (and Steven) are freed and the Hall of Fame follows. Scene lines are in section 13 of the rewrite workbook.
 

@@ -61,6 +61,71 @@ static const u8* const sTrainerSlides[DIFFICULTY_COUNT][TRAINER_PARTNER(PARTNER_
 {
     [DIFFICULTY_NORMAL] =
     {
+        [TRAINER_ROXANNE_1] = // C'Thun (Rustboro), placeholder lines (see rewrite workbook)
+        {
+            [TRAINER_SLIDE_SELF_LAST_SWITCHIN] = COMPOUND_STRING("C'THUN: The whispers grow loud.\nSoon you will hear them too!{PAUSE_UNTIL_PRESS}"),
+            [TRAINER_SLIDE_SELF_LAST_LOW_HP] = COMPOUND_STRING("C'THUN: I see... all things... and you\ncannot stop... what is coming...{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_BRAWLY_1] = // Garrosh (Dewford), placeholder lines (see rewrite workbook)
+        {
+            [TRAINER_SLIDE_SELF_LAST_SWITCHIN] = COMPOUND_STRING("GARROSH: For the HORDE! Come, and\nfeel my wrath!{PAUSE_UNTIL_PRESS}"),
+            [TRAINER_SLIDE_SELF_LAST_LOW_HP] = COMPOUND_STRING("GARROSH: I do not kneel! I do not\nfall! LOK'TAR OGAR!{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_WATTSON_1] = // Lei Shen (Mauville), placeholder lines (see rewrite workbook)
+        {
+            [TRAINER_SLIDE_SELF_LAST_SWITCHIN] = COMPOUND_STRING("LEI SHEN: The thunder answers only\nto me. Kneel!{PAUSE_UNTIL_PRESS}"),
+            [TRAINER_SLIDE_SELF_LAST_LOW_HP] = COMPOUND_STRING("LEI SHEN: A king does not bow to an\ninsect! Wahahah!{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_FLANNERY_1] = // Ragnaros (Lavaridge), placeholder lines (see rewrite workbook)
+        {
+            [TRAINER_SLIDE_SELF_LAST_SWITCHIN] = COMPOUND_STRING("RAGNAROS: TOO SOON! Burn, little\none, BURN!{PAUSE_UNTIL_PRESS}"),
+            [TRAINER_SLIDE_SELF_LAST_LOW_HP] = COMPOUND_STRING("RAGNAROS: You have defiled my home!\nFEEL MY FLAME!{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_NORMAN_1] = // Scott (Petalburg), placeholder lines (see rewrite workbook)
+        {
+            [TRAINER_SLIDE_SELF_LAST_SWITCHIN] = COMPOUND_STRING("SCOTT: Okay, this is my last one.\nI'm trying now. A little.{PAUSE_UNTIL_PRESS}"),
+            [TRAINER_SLIDE_SELF_LAST_LOW_HP] = COMPOUND_STRING("SCOTT: Oh no. I'm actually losing.\nHuh. Neat.{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_WINONA_1] = // Thunderaan (Fortree), placeholder lines (see rewrite workbook)
+        {
+            [TRAINER_SLIDE_SELF_LAST_SWITCHIN] = COMPOUND_STRING("THUNDERAAN: The storm gathers!\nOne final tempest!{PAUSE_UNTIL_PRESS}"),
+            [TRAINER_SLIDE_SELF_LAST_LOW_HP] = COMPOUND_STRING("THUNDERAAN: Even broken, the wind\nremembers its fury!{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_TATE_AND_LIZA_1] = // Windrunner sisters (Mossdeep), placeholder lines (see rewrite workbook)
+        {
+            [TRAINER_SLIDE_SELF_LAST_SWITCHIN] = COMPOUND_STRING("SYLVANAS: Enough games.\nALLERIA: Hold the line, sister.{PAUSE_UNTIL_PRESS}"),
+            [TRAINER_SLIDE_SELF_LAST_LOW_HP] = COMPOUND_STRING("ALLERIA: Light, stay with us.\nSYLVANAS: Or the dark will.{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_JUAN_1] = // Jaina (Sootopolis), placeholder lines (see rewrite workbook)
+        {
+            [TRAINER_SLIDE_SELF_LAST_SWITCHIN] = COMPOUND_STRING("JAINA: I won't lose. Not here.\nNot to you.{PAUSE_UNTIL_PRESS}"),
+            [TRAINER_SLIDE_SELF_LAST_LOW_HP] = COMPOUND_STRING("JAINA: Father... I can't fail.\nNot again!{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_SIDNEY] = // N'Zoth (Elite Four 1), placeholder lines (see rewrite workbook)
+        {
+            [TRAINER_SLIDE_SELF_LAST_SWITCHIN] = COMPOUND_STRING("N'ZOTH: The deep remembers. Its\nrumors will be your ruin.{PAUSE_UNTIL_PRESS}"),
+            [TRAINER_SLIDE_SELF_LAST_LOW_HP] = COMPOUND_STRING("N'ZOTH: You cannot drown a thing\nthat never sleeps...{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_PHOEBE] = // Y'shaarj (Elite Four 2), placeholder lines (see rewrite workbook)
+        {
+            [TRAINER_SLIDE_SELF_LAST_SWITCHIN] = COMPOUND_STRING("Y'SHAARJ: Fear is my feast. Do not\nspare yourself!{PAUSE_UNTIL_PRESS}"),
+            [TRAINER_SLIDE_SELF_LAST_LOW_HP] = COMPOUND_STRING("Y'SHAARJ: Dread will outlast your\ncourage...{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_GLACIA] = // Yogg-Saron (Elite Four 3), placeholder lines (see rewrite workbook)
+        {
+            [TRAINER_SLIDE_SELF_LAST_SWITCHIN] = COMPOUND_STRING("YOGG-SARON: Death is only the\nbeginning. Join the whispers!{PAUSE_UNTIL_PRESS}"),
+            [TRAINER_SLIDE_SELF_LAST_LOW_HP] = COMPOUND_STRING("YOGG-SARON: The sanity you cling to\nwas never yours...{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_DRAKE] = // Xal'atath (Elite Four 4), placeholder lines (see rewrite workbook)
+        {
+            [TRAINER_SLIDE_SELF_LAST_SWITCHIN] = COMPOUND_STRING("XAL'ATATH: The plan nears its end.\nYou cannot see it.{PAUSE_UNTIL_PRESS}"),
+            [TRAINER_SLIDE_SELF_LAST_LOW_HP] = COMPOUND_STRING("XAL'ATATH: Every move was written\nbefore you drew breath...{PAUSE_UNTIL_PRESS}"),
+        },
+        [TRAINER_WALLACE] = // Dimensius (Champion), placeholder lines (see rewrite workbook)
+        {
+            [TRAINER_SLIDE_SELF_LAST_SWITCHIN] = COMPOUND_STRING("DIMENSIUS: Everything ends in me.\nAll of it. Everything.{PAUSE_UNTIL_PRESS}"),
+            [TRAINER_SLIDE_SELF_LAST_LOW_HP] = COMPOUND_STRING("DIMENSIUS: I am the hunger that\nends all worlds...{PAUSE_UNTIL_PRESS}"),
+        },
         [TRAINER_BRIANNA] = // Daelin Proudmoore (Sootopolis gym, secret boss)
         {
             [TRAINER_SLIDE_SELF_LAST_SWITCHIN] = COMPOUND_STRING("DAELIN: I've lost a fleet. I've lost a\ndaughter's trust. I will not lose\nto a child!{PAUSE_UNTIL_PRESS}"),
