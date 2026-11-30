@@ -2,6 +2,9 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.72
+- **Champion renamed to DIMENSIUS** (trainer name and the intro/post-battle speaker tags in the Champion's room). The internal id stays `TRAINER_WALLACE` and the sprite is Wallace's as a placeholder until the sprite pass. Lines are still vanilla text pending the rewrite. Wallace is kept as the freed escort in the "come with me" and Hall of Fame lines, per the plan that the real Wallace is freed after the Void collapse. Design: Dimensius loses in a Void collapse, then Wallace (and Steven) are freed and the Hall of Fame follows. Scene lines are in section 13 of the rewrite workbook.
+
 ## v0.1.71
 - **Leader EVs rebuilt by role.** The flat per-stat spread from v0.1.70 is gone. Roxanne, Brawly and Wattson are back to no EVs (their IV theming stands). Flannery 216, Norman 288, Winona 360, Tate and Liza 432 and Juan 480 EVs per mon (legal), put into two stats each to fit the mon: attackers get offense plus Speed, bulky mons get HP plus the matching defense, and slow Quiet Camerupt skips Speed.
 
