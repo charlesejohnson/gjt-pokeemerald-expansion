@@ -129,3 +129,23 @@ void GjtSpecStoneApply(void)
     gCB2_AfterEvolution = CB2_ReturnToFieldContinueScriptPlayMapMusic;
     BeginEvolutionScene(mon, target, FALSE, gSpecialVar_0x8004);
 }
+
+// GJT testing aid: set every party mon to level 100 and fully heal (test NPC in the bedroom).
+void GjtSetPartyLevel100(void)
+{
+    u32 i;
+
+    for (i = 0; i < gPlayerPartyCount; i++)
+    {
+        struct Pokemon *mon = &gPlayerParty[i];
+        u16 species = GetMonData(mon, MON_DATA_SPECIES);
+        u32 exp;
+
+        if (species == SPECIES_NONE || GetMonData(mon, MON_DATA_IS_EGG))
+            continue;
+        exp = gExperienceTables[gSpeciesInfo[species].growthRate][MAX_LEVEL];
+        SetMonData(mon, MON_DATA_EXP, &exp);
+        CalculateMonStats(mon);
+        HealPokemon(mon);
+    }
+}

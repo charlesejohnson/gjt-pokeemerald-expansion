@@ -14,6 +14,8 @@ GJT_TestWarp_EventScript_Guide::
 	dynmultipush GJT_TestWarp_Text_Fortree, 9
 	dynmultipush GJT_TestWarp_Text_Mossdeep, 10
 	dynmultipush GJT_TestWarp_Text_Sootopolis, 11
+	dynmultipush GJT_TestWarp_Text_ChampionRoom, 13
+	dynmultipush GJT_TestWarp_Text_Level100, 14
 	dynmultipush GJT_TestWarp_Text_Supplies, 3
 	dynmultipush GJT_TestWarp_Text_WowMons, 4
 	dynmultipush GJT_TestWarp_Text_Badges, 5
@@ -30,6 +32,8 @@ GJT_TestWarp_EventScript_Guide::
 	case 9, GJT_TestWarp_EventScript_Fortree
 	case 10, GJT_TestWarp_EventScript_Mossdeep
 	case 11, GJT_TestWarp_EventScript_Sootopolis
+	case 13, GJT_TestWarp_EventScript_ChampionRoom
+	case 14, GJT_TestWarp_EventScript_Level100
 	case 3, GJT_TestWarp_EventScript_Supplies
 	case 4, GJT_TestWarp_EventScript_WowMons
 	case 5, GJT_TestWarp_EventScript_Badges
@@ -80,6 +84,19 @@ GJT_TestWarp_EventScript_Mossdeep::
 GJT_TestWarp_EventScript_Sootopolis::
 	warp MAP_SOOTOPOLIS_CITY_GYM_1F, 8, 24
 	waitstate
+	end
+
+GJT_TestWarp_EventScript_ChampionRoom::
+	warp MAP_EVER_GRANDE_CITY_CHAMPIONS_ROOM, 6, 12
+	waitstate
+	end
+
+GJT_TestWarp_EventScript_Level100::
+	special GjtSetPartyLevel100
+	playfanfare MUS_LEVEL_UP
+	msgbox GJT_TestWarp_Text_GaveLevel100, MSGBOX_DEFAULT
+	waitfanfare
+	release
 	end
 
 GJT_TestWarp_EventScript_Supplies::
@@ -317,6 +334,16 @@ GJT_TestWarp_Text_DruidTrainer:
 
 GJT_TestWarp_Text_NeverMind:
 	.string "NEVER MIND$"
+
+GJT_TestWarp_Text_ChampionRoom:
+	.string "CHAMPION ROOM$"
+
+GJT_TestWarp_Text_Level100:
+	.string "PARTY TO LV.100$"
+
+GJT_TestWarp_Text_GaveLevel100:
+	.string "Yer whole party's level 100 an'\n"
+	.string "fully healed, laddie!$"
 
 GJT_TestWarp_Text_Supplies:
 	.string "SUPPLIES$"

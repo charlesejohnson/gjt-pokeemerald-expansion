@@ -640,3 +640,4 @@ gSpecials::
 	def_special CheckAddCoins
 	def_special GjtSpecStonePrepare
 	def_special GjtSpecStoneApply
+	def_special GjtSetPartyLevel100
