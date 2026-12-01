@@ -66,7 +66,7 @@
 #define FLAG_RECEIVED_WINONA_MEGA 0x2C // GJT: Altarianite from Winona, first rematch
 #define FLAG_RECEIVED_TATELIZA_MEGA 0x2D // GJT: Sablenite from Tate and Liza, first rematch
 #define FLAG_RECEIVED_JUAN_MEGA 0x2E // GJT: Slowbronite from Juan/Jaina, first rematch
-#define FLAG_UNUSED_0x02F    0x2F // Unused Flag
+#define FLAG_HIDE_CHAMPIONS_ROOM_STEVEN    0x2F // GJT: freed Steven in the Champion room (was FLAG_UNUSED_0x02F)
 #define FLAG_UNUSED_0x030    0x30 // Unused Flag
 #define FLAG_UNUSED_0x031    0x31 // Unused Flag
 #define FLAG_UNUSED_0x032    0x32 // Unused Flag

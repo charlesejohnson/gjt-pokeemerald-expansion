@@ -45,13 +45,25 @@ EverGrandeCity_ChampionsRoom_EventScript_Wallace::
 	end
 
 EverGrandeCity_ChampionsRoom_EventScript_Defeated::
+	msgbox EverGrandeCity_ChampionsRoom_Text_VoidCollapse, MSGBOX_DEFAULT
+	closemessage
+	playse SE_M_TELEPORT
+	setvar VAR_0x8004, 1  @ vertical pan
+	setvar VAR_0x8005, 1  @ horizontal pan
+	setvar VAR_0x8006, 10 @ num shakes
+	setvar VAR_0x8007, 4  @ shake delay
+	special ShakeCamera
+	waitstate
+	fadescreen FADE_TO_BLACK
+	delay 40
+	fadescreen FADE_FROM_BLACK
+	msgbox EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech, MSGBOX_DEFAULT
+	closemessage
+	call EverGrandeCity_ChampionsRoom_EventScript_StevenFreed
 	playse SE_DOOR
 	setmetatile 6, 1, METATILE_EliteFour_OpenDoorChampion_Frame, FALSE
 	setmetatile 6, 2, METATILE_EliteFour_OpenDoorChampion_Opening, FALSE
 	special DrawWholeMapView
-	msgbox EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech, MSGBOX_DEFAULT
-	closemessage
-	playse SE_DOOR
 	checkplayergender
 	call_if_eq VAR_RESULT, MALE, EverGrandeCity_ChampionsRoom_EventScript_PlayMayMusic
 	call_if_eq VAR_RESULT, FEMALE, EverGrandeCity_ChampionsRoom_EventScript_PlayBrendanMusic
@@ -61,6 +73,16 @@ EverGrandeCity_ChampionsRoom_EventScript_Defeated::
 	goto_if_eq VAR_RESULT, MALE, EverGrandeCity_ChampionsRoom_EventScript_MayAdvice
 	goto_if_eq VAR_RESULT, FEMALE, EverGrandeCity_ChampionsRoom_EventScript_BrendanAdvice
 	end
+
+EverGrandeCity_ChampionsRoom_EventScript_StevenFreed::
+	playse SE_WARP_IN
+	addobject LOCALID_CHAMPIONS_ROOM_STEVEN
+	applymovement LOCALID_CHAMPIONS_ROOM_STEVEN, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	delay 30
+	msgbox EverGrandeCity_ChampionsRoom_Text_StevenFreed, MSGBOX_DEFAULT
+	closemessage
+	return
 
 EverGrandeCity_ChampionsRoom_EventScript_PlayMayMusic::
 	playbgm MUS_ENCOUNTER_MAY, FALSE
@@ -233,6 +255,19 @@ EverGrandeCity_ChampionsRoom_Text_PostBattleSpeech:
 	.string "I'm going to need a drink after\n"
 	.string "this, but I guess let me show you\l"
 	.string "onwards…$"
+
+EverGrandeCity_ChampionsRoom_Text_VoidCollapse:
+	.string "The black hole draws in on itself.\p"
+	.string "The dark shreds like paper, and the\n"
+	.string "light pours back through.$"
+
+EverGrandeCity_ChampionsRoom_Text_StevenFreed:
+	.string "STEVEN: Careful with that look,\n"
+	.string "WALLACE. They did all the work.\p"
+	.string "I'd shake your hand, {PLAYER}, but I'm\n"
+	.string "still getting used to having hands.\p"
+	.string "Go on. We'll tidy up here. It's the\n"
+	.string "least we can do.$"
 
 EverGrandeCity_ChampionsRoom_Text_MayAdvice:
 	.string "MAY: {PLAYER}{KUN}!\p"

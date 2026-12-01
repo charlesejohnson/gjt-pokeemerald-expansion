@@ -2,6 +2,10 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.75 (2026-12-01)
+- Champion room: Void collapse scene after Dimensius falls (narration, screen shake, fade), then freed Wallace speaks, then Steven appears (new object, flag 0x2F, now FLAG_HIDE_CHAMPIONS_ROOM_STEVEN) with his lines before the rival arrives. Draft lines from the workbook; rewrite freely.
+- Skipped for now: Magni at the doors.
+
 ## v0.1.74 (2026-12-01)
 - Applied Charlie's rewritten dialogue from the text workbook: Garrosh/Lei Shen/Ragnaros/Scott gym guides, Dewford (Spec Stone line, Nazgrim, badge note), Lavaridge and Fortree statues, Varimathras, the Elite Four (N'Zoth, Y'shaarj, Yogg-Saron, Xal'atath) and Dimensius/Wallace.
 - Mega Bracelet now in Scott's voice. Fixed stray typos/markup from the workbook. Text rewrapped for the box.
