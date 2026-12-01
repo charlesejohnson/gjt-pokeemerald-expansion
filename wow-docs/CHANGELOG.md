@@ -2,6 +2,11 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.74 (2026-12-01)
+- Applied Charlie's rewritten dialogue from the text workbook: Garrosh/Lei Shen/Ragnaros/Scott gym guides, Dewford (Spec Stone line, Nazgrim, badge note), Lavaridge and Fortree statues, Varimathras, the Elite Four (N'Zoth, Y'shaarj, Yogg-Saron, Xal'atath) and Dimensius/Wallace.
+- Mega Bracelet now in Scott's voice. Fixed stray typos/markup from the workbook. Text rewrapped for the box.
+- Not changed: Thunderfury keeps its mechanical description; found Mega Stones still have no text.
+
 ## v0.1.73
 - **Mid-fight trainer slides, plumbing and placeholders.** All eight gym leaders (first fights), the four Elite Four and the Champion now have two slide lines in `sTrainerSlides` (`src/trainer_slide.c`): one when their last mon comes in (`TRAINER_SLIDE_SELF_LAST_SWITCHIN`) and one when their last mon is low on HP (`TRAINER_SLIDE_SELF_LAST_LOW_HP`). Lines are my placeholders in each boss's voice, listed in section 14 of the rewrite workbook. Rematch tiers and lieutenants have none yet. Untested in game.
 

@@ -410,14 +410,14 @@ MossdeepCity_Gym_Text_PrestonPostBattle:
 
 MossdeepCity_Gym_Text_VirgilIntro:
 	.string "VARIMATHRAS: A visitor. Do forgive\n"
-	.string "the dark. My lady insists.\p"
+	.string "the dark.\p"
 	.string "I have always served the winning\n"
 	.string "side. It is simply not yours.$"
 
 MossdeepCity_Gym_Text_VirgilDefeat:
 	.string "VARIMATHRAS: Impressive. Truly.\p"
-	.string "I shall remember this. I am\n"
-	.string "very good at remembering.$"
+	.string "I shall remember this. I am VERY\n"
+	.string "good at remembering.$"
 
 MossdeepCity_Gym_Text_VirgilPostBattle:
 	.string "VARIMATHRAS: Do give her my regards.\p"

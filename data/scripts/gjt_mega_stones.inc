@@ -42,8 +42,10 @@ GJT_EventScript_MegaAquaGroup::
 	return
 
 GJT_Text_MegaBracelet:
-	.string "“This Mega Bracelet resonates with\n"
-	.string "the stones you carry. Use it well.”$"
+	.string "SCOTT: Take this MEGA BRACELET! It\n"
+	.string "hums when yer stones are near. Mine\l"
+	.string "hums when I'm hungry. Different\l"
+	.string "problem.$"
 
 GJT_EventScript_GiveMegaBracelet::
 	msgbox GJT_Text_MegaBracelet, MSGBOX_DEFAULT

@@ -220,13 +220,10 @@ FortreeCity_Gym_Text_HumbertoPostBattle:
 	.string "Where they land, new groves rise.$"
 
 FortreeCity_Gym_Text_WinonaIntro:
-	.string "…the air…\n"
-	.string "…it screams…\p"
+	.string "…the air… …it screams…\p"
 	.string "WINONA… is not… here…\p"
-	.string "I am THUNDERAAN, PRINCE OF AIR!\n"
-	.string "Bow before the WINDSEEKER, little one!\p"
-	.string "I shall carry you into the storm,\n"
-	.string "and no sky will ever hold you again!$"
+	.string "I am THUNDERAAN, PRINCE OF AIR! Bow\n"
+	.string "before the WINDSEEKER!$"
 
 FortreeCity_Gym_Text_WinonaDefeat:
 	.string "The storm leaves her like a held breath.\p"
@@ -266,12 +263,11 @@ FortreeCity_Gym_Text_WinonaPostBattle:
 	.string "Thank you for freeing me, {PLAYER}.$"
 
 FortreeCity_Gym_Text_GymStatue:
-	.string "FORTREE CITY POKéMON GYM$"
+	.string "THRONE OF THE FOUR WINDS$"
 
 FortreeCity_Gym_Text_GymStatueCertified:
-	.string "FORTREE CITY POKéMON GYM\p"
-	.string "WINONA'S CERTIFIED TRAINERS:\n"
-	.string "{PLAYER}$"
+	.string "THRONE OF THE FOUR WINDS\p"
+	.string "WINONA'S CERTIFIED TRAINERS: {PLAYER}$"
 
 FortreeCity_Gym_Text_WinonaPreRematch:
 	.string "WINONA: We humans can never escape\n"

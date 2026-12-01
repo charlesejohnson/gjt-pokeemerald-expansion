@@ -148,16 +148,14 @@ LavaridgeTown_Gym_1F_Text_GymGuideAdvice:
 	.string "CHAMPION! Ye've made it tae the\n"
 	.string "LAVARIDGE GYM, aye!\p"
 	.string "Ye'll want yer wits aboot ye here.\p"
-	.string "The FIRELANDS 'ave spilled intae this\n"
-	.string "gym, an' RAGNAROS himself has taken\l"
-	.string "poor FLANNERY.\p"
+	.string "The FIRELANDS 'ave spilled intae\n"
+	.string "this gym, an' RAGNAROS himself has\l"
+	.string "taken poor FLANNERY.\p"
 	.string "His lieutenants stand in the way:\n"
-	.string "BETH'TILAC, ALYSRAZOR, STAGHELM,\l"
-	.string "an' RYOLITH's two feet.\p"
+	.string "BETH'TILAC, ALYSRAZOR, STAGHELM, an'\l"
+	.string "RYOLITH's two feet.\p"
 	.string "Bring somethin' tae cool 'em doon,\n"
-	.string "an' mind the sun!\p"
-	.string "When it's over, I'll meet ye at the\n"
-	.string "POKéMON CENTER. Ye'll earn yer LOOT!$"
+	.string "an' mind the sun!$"
 
 LavaridgeTown_Gym_1F_Text_GymGuidePostVictory:
 	.string "Aye, I knew ye'd do it, lad!\n"
@@ -197,9 +195,8 @@ LavaridgeTown_Gym_B1F_Text_KeeganPostBattle:
 	.string "RAGNAROS himself above.$"
 
 LavaridgeTown_Gym_1F_Text_DanielleIntro:
-	.string "ALYSRAZOR, herald of the\n"
-	.string "firebird, takes wing!\p"
-	.string "Burn bright, little one, or burn out!$"
+	.string "ALYSRAZOR, herald of the firebird,\n"
+	.string "takes wing!$"
 
 LavaridgeTown_Gym_1F_Text_DanielleDefeat:
 	.string "My feathers… are ash…$"
@@ -238,12 +235,10 @@ LavaridgeTown_Gym_B1F_Text_EliPostBattle:
 
 LavaridgeTown_Gym_1F_Text_FlanneryIntro:
 	.string "Too… soon…\p"
-	.string "You… dare… enter… MY… domain…\p"
+	.string "WORTHLESS INSECT!\p"
 	.string "By FIRE… be… PURGED!\p"
-	.string "I am RAGNAROS, the FIRELORD.\n"
-	.string "Come, and be consumed!\p"
-	.string "SULFURAS shall smash your\n"
-	.string "worthless little world!$"
+	.string "I am RAGNAROS, the FIRELORD. Come,\n"
+	.string "and be consumed!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryDefeat:
 	.string "The lava recedes from her skin as\n"
@@ -270,8 +265,7 @@ LavaridgeTown_Gym_1F_Text_ExplainOverheat:
 	.string "That move inflicts serious damage on\n"
 	.string "the opponent.\p"
 	.string "But it also sharply cuts the SP. ATK\n"
-	.string "of the POKéMON using it. It might not\l"
-	.string "be suitable for longer battles.$"
+	.string "of the POKéMON using it.$"
 
 LavaridgeTown_Gym_1F_Text_RegisteredFlannery:
 	.string "Registered GYM LEADER FLANNERY\n"
@@ -283,10 +277,10 @@ LavaridgeTown_Gym_1F_Text_FlanneryPostBattle:
 	.string "the GYM LEADER of PETALBURG.$"
 
 LavaridgeTown_Gym_1F_Text_GymStatue:
-	.string "LAVARIDGE TOWN POKéMON GYM$"
+	.string "THE FIRELANDS$"
 
 LavaridgeTown_Gym_1F_Text_GymStatueCertified:
-	.string "LAVARIDGE TOWN POKéMON GYM\p"
+	.string "THE FIRELANDS\p"
 	.string "FLANNERY'S CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"
 

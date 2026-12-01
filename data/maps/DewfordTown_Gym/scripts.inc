@@ -296,23 +296,23 @@ DewfordTown_Gym_EventScript_GymStatue::
 DewfordTown_Gym_Text_GymGuideAdvice:
 	.string "Laddie!\p"
 	.string "Good tae see ya again.\p"
-	.string "This GYM has been taken over by\n"
-	.string "the remnants of the IRON HORDE.\p"
-	.string "Led by none other than\n"
-	.string "GARROSH HELLSCREAM himself!\p"
-	.string "But I know 'ye can do it,\n"
-	.string "especially when there's loot!$"
+	.string "This GYM has been taken over by the\n"
+	.string "remnants of the IRON HORDE.\p"
+	.string "Led by none other than GARROSH\n"
+	.string "HELLSCREAM himself!\p"
+	.string "But I know ye can do it, especially\n"
+	.string "when there's loot tae be had!$"
 
 DewfordTown_Gym_Text_GymGuidePostVictory:
-	.string "Khadgar entrusted me with some very\p"
-	.string "special stones for ye!\n"
-	.string "He said each corresponds tae a\n"
-	.string "specialization for yer class!\p"
-	.string "Use 'em wisely!$"
+	.string "Khadgar entrusted me with a very\n"
+	.string "special stone for ye! He said it\l"
+	.string "corresponds tae the specializations\l"
+	.string "for yer class! Use it wisely!$"
 
 DewfordTown_Gym_Text_TakaoIntro:
-	.string "Might is right!\n"
-	.string "Come on!$"
+	.string "Some weird stuff is going on in this\n"
+	.string "gym, but the lights are off so I\l"
+	.string "can't really tell.$"
 
 DewfordTown_Gym_Text_TakaoDefeat:
 	.string "Not enough power…$"
@@ -322,9 +322,8 @@ DewfordTown_Gym_Text_TakaoPostBattle:
 	.string "Your technique is commendable!$"
 
 DewfordTown_Gym_Text_JocelynIntro:
-	.string "There's no need for BRAWLY to be\n"
-	.string "involved!\p"
-	.string "I'll crush you!$"
+	.string "BRAWLY says to call him GARROSH now!\n"
+	.string "He's even STRONGER!$"
 
 DewfordTown_Gym_Text_JocelynDefeat:
 	.string "But… How?\n"
@@ -374,10 +373,9 @@ DewfordTown_Gym_Text_BrendenPostBattle:
 
 DewfordTown_Gym_Text_CristianIntro:
 	.string "I am NAZGRIM!\p"
-	.string "Fist of the WEDF and GENERAL\n"
-	.string "of the HORDE army!\p"
-	.string "If I must die today,\n"
-	.string "I will die with honor in battle\p"
+	.string "GENERAL of the HORDE army!\p"
+	.string "If I must die today, I will die with\n"
+	.string "honor in battle\p"
 	.string "FOR THE HORDE!$"
 
 DewfordTown_Gym_Text_CristianDefeat:
@@ -403,17 +401,18 @@ DewfordTown_Gym_Text_ReceivedKnuckleBadge:
 	.string "from BRAWLY.$"
 
 DewfordTown_Gym_Text_KnuckleBadgeInfoTakeThis:
-	.string "The WEDF kneels in silence.\p"
+	.string "GARROSH kneels in silence.\p"
 	.string "There is no evidence of BRAWLY\n"
 	.string "returning to his senses.\p"
 	.string "You pick up a small note and badge\n"
-	.string "from the floor. It seems to be BRAWLY's\n"
-	.string "script for handing out the badge:\n"
-	.string "The KNUCKLE BADGE makes all POKéMON\n"
-	.string "up to Level 30, even those you get in\l"
-	.string "trades, obey without question.\p"
-	.string "And, you'll be able to use the HM move\n"
-	.string "FLASH outside of battle.\p"
+	.string "from the floor. It seems to be\l"
+	.string "BRAWLY's script for handing out the\l"
+	.string "badge: The KNUCKLE BADGE makes all\l"
+	.string "POKéMON up to Level 30, even those\l"
+	.string "you get in trades, obey without\l"
+	.string "question.\p"
+	.string "And, you'll be able to use the HM\n"
+	.string "move FLASH outside of battle.\p"
 	.string "If you'd like, use this TECHNICAL\n"
 	.string "MACHINE, too.$"
 

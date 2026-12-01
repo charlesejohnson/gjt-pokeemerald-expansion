@@ -274,15 +274,13 @@ MauvilleCity_Gym_EventScript_GymStatue::
 MauvilleCity_Gym_Text_GymGuideAdvice:
 	.string "Laddie!\p"
 	.string "Ye made it tae MAUVILLE!\p"
-	.string "The THUNDER KING himself,\n"
-	.string "LEI SHEN, has risen from his throne\l"
-	.string "an' taken this GYM!\p"
-	.string "Watch yer WATER-types, laddie.\n"
-	.string "The lightnin' will fry 'em!\l"
-	.string "A GROUND-type'd be a fine friend\l"
-	.string "in there.\p"
-	.string "But I know 'ye can do it,\n"
-	.string "especially when there's loot!$"
+	.string "The THUNDER KING himself, LEI SHEN,\n"
+	.string "has risen from his throne an' taken\l"
+	.string "this GYM!\p"
+	.string "Watch yer WATER-types, laddie. The\n"
+	.string "lightnin' will fry 'em! A\l"
+	.string "GROUND-type'd be a fine friend in\l"
+	.string "there.$"
 
 MauvilleCity_Gym_Text_GymGuidePostVictory:
 	.string "Aye, ye shocked the THUNDER KING\n"

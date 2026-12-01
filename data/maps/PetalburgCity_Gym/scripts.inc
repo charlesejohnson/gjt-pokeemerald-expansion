@@ -1338,13 +1338,15 @@ PetalburgCity_Gym_Text_DadNoAmountOfTrainingIsEnough:
 
 PetalburgCity_Gym_Text_GymGuideAdvice:
 	.string "Hmm? CHAMPION?\p"
-	.string "Now, this one… Is that SCOTT?\n"
-	.string "In yer… faither?\p"
-	.string "I dinnae ken how that works.\n"
-	.string "I dinnae want tae ken.\p"
-	.string "Och, nae matter! Beat the TRAINERS tae\n"
-	.string "open the doors, an' just get in there.\p"
-	.string "Get the BADGE, an' we can move on, aye?$"
+	.string "Now, this one… Is that SCOTT? In\n"
+	.string "yer… faither?\p"
+	.string "I dinnae ken how that works. I\n"
+	.string "dinnae want tae.\p"
+	.string "Och, nae matter! Beat the TRAINERS\n"
+	.string "tae open the doors, an' just get in\l"
+	.string "there.\p"
+	.string "Get the BADGE, an' we can move on,\n"
+	.string "aye?$"
 
 PetalburgCity_Gym_Text_GymGuidePostVictory:
 	.string "Aye! Ye beat yer ain faither!\n"
