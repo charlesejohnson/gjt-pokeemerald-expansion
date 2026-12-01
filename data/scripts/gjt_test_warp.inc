@@ -115,6 +115,7 @@ GJT_TestWarp_EventScript_Supplies::
 	additem ITEM_ZINC, 5
 	additem ITEM_IRON, 5
 	additem ITEM_CARBOS, 5
+	additem ITEM_SPECIALIZATION_STONE, 10
 	additem ITEM_PARCEL
 	additem ITEM_TM_ROCK_TOMB
 	additem ITEM_TM_BULK_UP
@@ -358,7 +359,7 @@ GJT_TestWarp_Text_GaveSupplies:
 	.string "Here, laddie! 10 MASTER BALLS,\n"
 	.string "99 RARE CANDIES, 5 each o' the\l"
 	.string "evolution stones an' vitamins,\l"
-	.string "an' the gym TMs!$"
+	.string "the gym TMs, an' 10 SPEC STONES!$"
 
 GJT_TestWarp_Text_GaveMons:
 	.string "A level 5 DEATH KNIGHT, MAGE,\n"
