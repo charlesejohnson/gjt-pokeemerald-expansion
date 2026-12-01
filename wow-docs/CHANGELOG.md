@@ -2,6 +2,9 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.78 (2026-12-01)
+- Test NPC: SUPPLIES now adds TM01-TM100; new EVOLVE PARTY (level/friendship evolutions, up to 4 steps) and BEST MOVES (resets each mon to its latest four level-up moves). Remove with the test NPC before release.
+
 ## v0.1.77 (2026-12-01)
 - Test NPC supplies now include 10 Spec Stones.
 

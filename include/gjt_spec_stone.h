@@ -4,5 +4,8 @@
 void GjtSpecStonePrepare(void);
 void GjtSpecStoneApply(void);
 void GjtSetPartyLevel100(void);
+void GjtEvolvePartyFully(void);
+void GjtBestMovesParty(void);
+void GjtGiveAllTMs(void);
 
 #endif // GUARD_GJT_SPEC_STONE_H

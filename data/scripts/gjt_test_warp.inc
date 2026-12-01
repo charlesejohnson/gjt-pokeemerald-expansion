@@ -16,6 +16,8 @@ GJT_TestWarp_EventScript_Guide::
 	dynmultipush GJT_TestWarp_Text_Sootopolis, 11
 	dynmultipush GJT_TestWarp_Text_ChampionRoom, 13
 	dynmultipush GJT_TestWarp_Text_Level100, 14
+	dynmultipush GJT_TestWarp_Text_EvolveParty, 15
+	dynmultipush GJT_TestWarp_Text_BestMoves, 16
 	dynmultipush GJT_TestWarp_Text_Supplies, 3
 	dynmultipush GJT_TestWarp_Text_WowMons, 4
 	dynmultipush GJT_TestWarp_Text_Badges, 5
@@ -34,6 +36,8 @@ GJT_TestWarp_EventScript_Guide::
 	case 11, GJT_TestWarp_EventScript_Sootopolis
 	case 13, GJT_TestWarp_EventScript_ChampionRoom
 	case 14, GJT_TestWarp_EventScript_Level100
+	case 15, GJT_TestWarp_EventScript_EvolveParty
+	case 16, GJT_TestWarp_EventScript_BestMoves
 	case 3, GJT_TestWarp_EventScript_Supplies
 	case 4, GJT_TestWarp_EventScript_WowMons
 	case 5, GJT_TestWarp_EventScript_Badges
@@ -99,7 +103,24 @@ GJT_TestWarp_EventScript_Level100::
 	release
 	end
 
+GJT_TestWarp_EventScript_EvolveParty::
+	special GjtEvolvePartyFully
+	playfanfare MUS_LEVEL_UP
+	msgbox GJT_TestWarp_Text_Evolved, MSGBOX_DEFAULT
+	waitfanfare
+	release
+	end
+
+GJT_TestWarp_EventScript_BestMoves::
+	special GjtBestMovesParty
+	playfanfare MUS_LEVEL_UP
+	msgbox GJT_TestWarp_Text_BestMovesDone, MSGBOX_DEFAULT
+	waitfanfare
+	release
+	end
+
 GJT_TestWarp_EventScript_Supplies::
+	special GjtGiveAllTMs
 	additem ITEM_MASTER_BALL, 10
 	additem ITEM_RARE_CANDY, 99
 	additem ITEM_FIRE_STONE, 5
@@ -346,6 +367,20 @@ GJT_TestWarp_Text_GaveLevel100:
 	.string "Yer whole party's level 100 an'\n"
 	.string "fully healed, laddie!$"
 
+GJT_TestWarp_Text_EvolveParty:
+	.string "EVOLVE PARTY$"
+
+GJT_TestWarp_Text_BestMoves:
+	.string "BEST MOVES$"
+
+GJT_TestWarp_Text_Evolved:
+	.string "Yer party's evolved as far as it\n"
+	.string "will go, laddie!$"
+
+GJT_TestWarp_Text_BestMovesDone:
+	.string "Each o' yer POKéMON now kens its\n"
+	.string "four latest level-up moves!$"
+
 GJT_TestWarp_Text_Supplies:
 	.string "SUPPLIES$"
 
@@ -359,7 +394,7 @@ GJT_TestWarp_Text_GaveSupplies:
 	.string "Here, laddie! 10 MASTER BALLS,\n"
 	.string "99 RARE CANDIES, 5 each o' the\l"
 	.string "evolution stones an' vitamins,\l"
-	.string "the gym TMs, an' 10 SPEC STONES!$"
+	.string "TMs 1 tae 100, an' 10 SPEC STONES!$"
 
 GJT_TestWarp_Text_GaveMons:
 	.string "A level 5 DEATH KNIGHT, MAGE,\n"

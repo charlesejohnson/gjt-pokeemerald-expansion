@@ -641,3 +641,6 @@ gSpecials::
 	def_special GjtSpecStonePrepare
 	def_special GjtSpecStoneApply
 	def_special GjtSetPartyLevel100
+	def_special GjtEvolvePartyFully
+	def_special GjtBestMovesParty
+	def_special GjtGiveAllTMs

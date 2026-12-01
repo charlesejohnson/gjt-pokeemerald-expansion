@@ -149,3 +149,53 @@ void GjtSetPartyLevel100(void)
         HealPokemon(mon);
     }
 }
+
+// GJT testing aid: evolve every party mon as far as its level/friendship evolutions allow.
+void GjtEvolvePartyFully(void)
+{
+    u32 i, n;
+
+    for (i = 0; i < gPlayerPartyCount; i++)
+    {
+        struct Pokemon *mon = &gPlayerParty[i];
+        u8 friendship = 255;
+
+        if (GetMonData(mon, MON_DATA_SPECIES) == SPECIES_NONE || GetMonData(mon, MON_DATA_IS_EGG))
+            continue;
+        SetMonData(mon, MON_DATA_FRIENDSHIP, &friendship);
+        for (n = 0; n < 4; n++)
+        {
+            bool32 canStop = FALSE;
+            enum Species target = GetEvolutionTargetSpecies(mon, EVO_MODE_NORMAL, ITEM_NONE, NULL, &canStop, DO_EVO);
+            if (target == SPECIES_NONE)
+                break;
+            SetMonData(mon, MON_DATA_SPECIES, &target);
+            CalculateMonStats(mon);
+        }
+        HealPokemon(mon);
+    }
+}
+
+// GJT testing aid: give every party mon the last four level-up moves its current form can know.
+void GjtBestMovesParty(void)
+{
+    u32 i;
+
+    for (i = 0; i < gPlayerPartyCount; i++)
+    {
+        struct Pokemon *mon = &gPlayerParty[i];
+        if (GetMonData(mon, MON_DATA_SPECIES) == SPECIES_NONE || GetMonData(mon, MON_DATA_IS_EGG))
+            continue;
+        GiveMonInitialMoveset(mon);
+        HealPokemon(mon);
+    }
+}
+
+// GJT testing aid: one of every TM (TM01-TM100) into the bag.
+void GjtGiveAllTMs(void)
+{
+    u32 item;
+
+    for (item = ITEM_TM01; item <= ITEM_TM100; item++)
+        AddBagItem(item, 1);
+}
