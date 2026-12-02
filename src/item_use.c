@@ -860,6 +860,21 @@ void ItemUseOutOfBattle_SpecStone(u8 taskId)
     SetUpItemUseOnFieldCallback(taskId);
 }
 
+// GJT: portable Move Relearner - runs the relearner menu as a script.
+extern const u8 GJT_EventScript_UseMoveRelearner[];
+static void ItemUseOnFieldCB_MoveRelearner(u8 taskId)
+{
+    LockPlayerFieldControls();
+    ScriptContext_SetupScript(GJT_EventScript_UseMoveRelearner);
+    DestroyTask(taskId);
+}
+
+void ItemUseOutOfBattle_MoveRelearner(u8 taskId)
+{
+    sItemUseOnFieldCB = ItemUseOnFieldCB_MoveRelearner;
+    SetUpItemUseOnFieldCallback(taskId);
+}
+
 void ItemUseOutOfBattle_Medicine(u8 taskId)
 {
     gItemUseCB = ItemUseCB_Medicine;

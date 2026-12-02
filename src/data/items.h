@@ -4296,6 +4296,22 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_ShinyStone,
     },
 
+    [ITEM_MOVE_RELEARNER] =
+    {
+        .name = ITEM_NAME("Move Relearner"),
+        .price = 0,
+        .importance = 1,
+        .description = COMPOUND_STRING(
+            "Remember old moves\n"
+            "or egg moves for a\n"
+            "Pokémon, anywhere."),
+        .pocket = POCKET_KEY_ITEMS,
+        .type = ITEM_USE_FIELD,
+        .fieldUseFunc = ItemUseOutOfBattle_MoveRelearner,
+        .iconPic = gItemIcon_TMCase,
+        .iconPalette = gItemIconPalette_TMCase,
+    },
+
     [ITEM_SWEET_APPLE] =
     {
         .name = ITEM_NAME("Sweet Apple"),

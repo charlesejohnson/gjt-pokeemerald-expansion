@@ -2,6 +2,9 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.80 (2026-12-02)
+- Portable Move Relearner key item (level-up and egg moves), given with the starter and in test SUPPLIES. Design notes in wow-docs/design/azerite-and-relearner.md.
+
 ## v0.1.79 (2026-12-01)
 - Torchic level-up learnset (gen 9) reverted to stock: removed the Arcane Blast/Missiles/Intellect/Orb, Polymorph, Ice Block and Frost Nova test moves.
 

@@ -137,6 +137,7 @@ GJT_TestWarp_EventScript_Supplies::
 	additem ITEM_IRON, 5
 	additem ITEM_CARBOS, 5
 	additem ITEM_SPECIALIZATION_STONE, 10
+	additem ITEM_MOVE_RELEARNER
 	additem ITEM_PARCEL
 	additem ITEM_TM_ROCK_TOMB
 	additem ITEM_TM_BULK_UP
