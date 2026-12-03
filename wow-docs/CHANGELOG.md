@@ -2,6 +2,9 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.89 (2026-12-03)
+- Freed-Steven line in the Champion room is now spoken by TONY (Steven is Tony in the story). Every other STEVEN label in the game (Granite Cave, Meteor Falls, Mossdeep, Sootopolis, Routes 118/120/128, Match Call, his trainer entry) is still STEVEN.
+
 ## v0.1.88 (2026-12-03)
 - Post-champion text now brings in the COREWAY: Steven's freed line says Dimensius was gnawing at it under the League, and the Hall of Fame lines frame recording names as pouring essence back into the COREWAY and restoring the essence of AZEROTH. Wording is a placeholder guess at COREWAY lore; edit freely.
 

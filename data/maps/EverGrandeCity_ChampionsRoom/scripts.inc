@@ -262,7 +262,7 @@ EverGrandeCity_ChampionsRoom_Text_VoidCollapse:
 	.string "light pours back through.$"
 
 EverGrandeCity_ChampionsRoom_Text_StevenFreed:
-	.string "STEVEN: Careful with that look,\n"
+	.string "TONY: Careful with that look,\n"
 	.string "WALLACE. They did all the work.\p"
 	.string "{PLAYER}, the COREWAY runs right\n"
 	.string "beneath this League. DIMENSIUS was\l"
