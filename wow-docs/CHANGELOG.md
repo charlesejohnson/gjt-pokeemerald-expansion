@@ -2,6 +2,10 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.84 (2026-12-02)
+- Consumption renamed from "Death Strike" (it clashed with the real Death Strike); Birch's TM68 entry updated.
+- Frost Nova description now says "frostbites and slows" (it was already 100% frostbite plus -1 Speed, single target). Sunder Armor left at -3 Defense.
+
 ## v0.1.83 (2026-12-02)
 - 50 new TMs (TM51-TM100) of our WoW moves, bought from Birch: weak (2 slivers, 15 TMs), medium (5, 20), strong (8, 15). Plan and species assignments in wow-docs/design/azerite-tm-plan.md; audit in azerite-tm-audit.md. 544 of 545 obtainable species keys get at least one, at most 6 per species.
 - all_learnables.json gained the six missing class keys (Warrior, Shaman, Druid, Monk, Paladin, Hunter), copied from the old hand-edited header, so teachable learnsets regenerate cleanly.

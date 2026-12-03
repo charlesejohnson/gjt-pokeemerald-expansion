@@ -24064,7 +24064,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     },
     [MOVE_CONSUMPTION] =
     {
-        .name = COMPOUND_STRING("Death Strike"),
+        .name = COMPOUND_STRING("Consumption"),
         .description = COMPOUND_STRING(
             "Cleaves through the targets,\n"
             "draining their life force."),
@@ -24357,7 +24357,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Frost Nova"),
         .description = COMPOUND_STRING(
             "A burst of freezing energy\n"
-            "that affects all targets."),
+            "that frostbites and slows."),
         .effect = EFFECT_HIT,
         .power = 0,
         .type = TYPE_ICE,

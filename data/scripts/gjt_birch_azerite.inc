@@ -1093,7 +1093,7 @@ GJT_Birch_Text_TM67:
 	.string "TM67 STEADY SHOT$"
 
 GJT_Birch_Text_TM68:
-	.string "TM68 DEATH STRIKE$"
+	.string "TM68 CONSUMPTION$"
 
 GJT_Birch_Text_TM69:
 	.string "TM69 LIGHTNING BOLT$"
