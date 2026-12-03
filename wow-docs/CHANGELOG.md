@@ -2,6 +2,9 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.85 (2026-12-02)
+- Frost Nova now hits all targets (foes and ally, spread) at 90% accuracy; still 100% frostbite plus -1 Speed. Description updated.
+
 ## v0.1.84 (2026-12-02)
 - Consumption renamed from "Death Strike" (it clashed with the real Death Strike); Birch's TM68 entry updated.
 - Frost Nova description now says "frostbites and slows" (it was already 100% frostbite plus -1 Speed, single target). Sunder Armor left at -3 Defense.

@@ -24356,14 +24356,14 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Frost Nova"),
         .description = COMPOUND_STRING(
-            "A burst of freezing energy\n"
-            "that frostbites and slows."),
+            "A freezing burst that frost-\n"
+            "bites and slows all targets."),
         .effect = EFFECT_HIT,
         .power = 0,
         .type = TYPE_ICE,
-        .accuracy = 100,
+        .accuracy = 90,
         .pp = 10,
-        .target = TARGET_SELECTED,
+        .target = TARGET_FOES_AND_ALLY,
         .priority = 0,
         .category = DAMAGE_CATEGORY_STATUS,
         .windMove = TRUE,
