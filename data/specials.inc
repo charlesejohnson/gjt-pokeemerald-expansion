@@ -644,3 +644,5 @@ gSpecials::
 	def_special GjtEvolvePartyFully
 	def_special GjtBestMovesParty
 	def_special GjtGiveAllTMs
+	def_special GjtBirchClassClaimed
+	def_special GjtBirchClassClaim

@@ -199,3 +199,14 @@ void GjtGiveAllTMs(void)
     for (item = ITEM_TM01; item <= ITEM_TM100; item++)
         AddBagItem(item, 1);
 }
+
+// GJT Birch Azerite trade-in: class claim bookkeeping (VAR_GJT_BIRCH_CLASSES bitmask, index in VAR_0x8004).
+void GjtBirchClassClaimed(void)
+{
+    gSpecialVar_Result = (VarGet(VAR_GJT_BIRCH_CLASSES) >> gSpecialVar_0x8004) & 1;
+}
+
+void GjtBirchClassClaim(void)
+{
+    VarSet(VAR_GJT_BIRCH_CLASSES, VarGet(VAR_GJT_BIRCH_CLASSES) | (1 << gSpecialVar_0x8004));
+}
