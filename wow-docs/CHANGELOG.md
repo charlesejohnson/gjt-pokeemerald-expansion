@@ -2,6 +2,9 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.88 (2026-12-03)
+- Post-champion text now brings in the COREWAY: Steven's freed line says Dimensius was gnawing at it under the League, and the Hall of Fame lines frame recording names as pouring essence back into the COREWAY and restoring the essence of AZEROTH. Wording is a placeholder guess at COREWAY lore; edit freely.
+
 ## v0.1.87 (2026-12-02)
 - Healthbox readout for rage and combo points: the level slot shows "R7" (rage, Warrior/Guardian) or "C3" (combo points, Feral) while the resource is above 0, and goes back to the level at 0. Refreshes with the existing rage/combo report messages (status-icon update also redraws the level slot). UNTESTED visually: no emulator here, so check width and clipping on both sides and in doubles.
 

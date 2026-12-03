@@ -81,15 +81,18 @@ EverGrandeCity_HallOfFame_Movement_WalkIntoHallOfFame2:
 
 EverGrandeCity_HallOfFame_Text_HereWeHonorLeagueChampions:
 	.string "WALLACE: This room…\p"
-	.string "This is where we keep records of\n"
-	.string "POKéMON that prevailed through\l"
-	.string "harsh battles.\p"
+	.string "The LEAGUE was built on the COREWAY\n"
+	.string "for a reason. Every champion's bond\l"
+	.string "with their POKéMON feeds it.\p"
 	.string "It is here that the LEAGUE CHAMPIONS\n"
 	.string "are honored.$"
 
 EverGrandeCity_HallOfFame_Text_LetsRecordYouAndYourPartnersNames:
-	.string "WALLACE: Come on, let's record your\n"
-	.string "name as a TRAINER who triumphed over\l"
-	.string "the POKéMON LEAGUE, and the names of\l"
-	.string "the partners who battled with you.$"
+	.string "WALLACE: Come on, let's link your\n"
+	.string "name and your partners' to the\l"
+	.string "LEAGUE.\p"
+	.string "Every name we record pours a little\n"
+	.string "essence back into the COREWAY.\p"
+	.string "Together, we restore the essence of\n"
+	.string "AZEROTH.$"
 

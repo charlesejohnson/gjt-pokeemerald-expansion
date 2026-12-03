@@ -264,10 +264,12 @@ EverGrandeCity_ChampionsRoom_Text_VoidCollapse:
 EverGrandeCity_ChampionsRoom_Text_StevenFreed:
 	.string "STEVEN: Careful with that look,\n"
 	.string "WALLACE. They did all the work.\p"
-	.string "I'd shake your hand, {PLAYER}, but I'm\n"
-	.string "still getting used to having hands.\p"
-	.string "Go on. We'll tidy up here. It's the\n"
-	.string "least we can do.$"
+	.string "{PLAYER}, the COREWAY runs right\n"
+	.string "beneath this League. DIMENSIUS was\l"
+	.string "gnawing at it from the inside.\p"
+	.string "You cut him loose. Now the essence of\n"
+	.string "AZEROTH can flow again.\p"
+	.string "Go on. We'll tidy up here.$"
 
 EverGrandeCity_ChampionsRoom_Text_MayAdvice:
 	.string "MAY: {PLAYER}{KUN}!\p"
