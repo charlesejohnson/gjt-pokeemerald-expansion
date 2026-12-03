@@ -4,6 +4,7 @@
 #include "pokemon.h"
 #include "battle_controllers.h"
 #include "battle_interface.h"
+#include "battle_util.h"
 #include "battle_z_move.h"
 #include "graphics.h"
 #include "sprite.h"
@@ -886,10 +887,27 @@ static void UpdateLvlInHealthbox(u8 healthboxSpriteId, u8 lvl)
     }
     else
     {
-        text[0] = CHAR_EXTRA_SYMBOL;
-        text[1] = CHAR_LV_2;
+        // GJT: while a Warrior/Guardian has rage or a Feral druid has combo points, the level
+        // slot shows the resource instead ("R7" = rage 7/10, "C3" = combo points 3/5).
+        u32 gjtRage = BattlerUsesRage(battler) ? gBattleMons[battler].volatiles.warriorRage : 0;
+        u32 gjtCombo = gBattleMons[battler].volatiles.comboPoints;
 
-        ConvertIntToDecimalStringN(text + 2, lvl, STR_CONV_MODE_LEFT_ALIGN, 3);
+        if (gjtRage > 0)
+        {
+            text[0] = CHAR_R;
+            ConvertIntToDecimalStringN(text + 1, gjtRage, STR_CONV_MODE_LEFT_ALIGN, 2);
+        }
+        else if (gjtCombo > 0)
+        {
+            text[0] = CHAR_C;
+            ConvertIntToDecimalStringN(text + 1, gjtCombo, STR_CONV_MODE_LEFT_ALIGN, 2);
+        }
+        else
+        {
+            text[0] = CHAR_EXTRA_SYMBOL;
+            text[1] = CHAR_LV_2;
+            ConvertIntToDecimalStringN(text + 2, lvl, STR_CONV_MODE_LEFT_ALIGN, 3);
+        }
         UpdateIndicatorVisibilityAndType(healthboxSpriteId, TRUE);
     }
 
@@ -2111,6 +2129,8 @@ void UpdateHealthboxAttribute(u8 healthboxSpriteId, struct Pokemon *mon, u8 elem
             UpdateNickInHealthbox(healthboxSpriteId, mon);
         if (elementId == HEALTHBOX_STATUS_ICON || elementId == HEALTHBOX_ALL)
             UpdateStatusIconInHealthbox(healthboxSpriteId);
+        if (elementId == HEALTHBOX_STATUS_ICON) // GJT: refresh the rage/combo readout in the level slot
+            UpdateLvlInHealthbox(healthboxSpriteId, GetMonData(mon, MON_DATA_LEVEL));
         if (elementId == HEALTHBOX_SAFARI_ALL_TEXT)
             UpdateSafariBallsTextOnHealthbox(healthboxSpriteId);
         if (elementId == HEALTHBOX_SAFARI_ALL_TEXT || elementId == HEALTHBOX_SAFARI_BALLS_TEXT)
@@ -2138,6 +2158,8 @@ void UpdateHealthboxAttribute(u8 healthboxSpriteId, struct Pokemon *mon, u8 elem
             UpdateNickInHealthbox(healthboxSpriteId, mon);
         if (elementId == HEALTHBOX_STATUS_ICON || elementId == HEALTHBOX_ALL)
             UpdateStatusIconInHealthbox(healthboxSpriteId);
+        if (elementId == HEALTHBOX_STATUS_ICON) // GJT: refresh the rage/combo readout in the level slot
+            UpdateLvlInHealthbox(healthboxSpriteId, GetMonData(mon, MON_DATA_LEVEL));
     }
 }
 

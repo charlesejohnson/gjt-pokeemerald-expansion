@@ -3864,6 +3864,14 @@ static enum MoveEndResult MoveEndWarriorRageReport(struct BattleCalcValues *cv)
                 gBattleScripting.moveendState++;
                 return MOVEEND_RESULT_RUN_SCRIPT;
             }
+            else
+            {
+                // GJT: points spent by a finisher: refresh the healthbox readout silently
+                gBattleScripting.battler = battler;
+                BattleScriptCall(BattleScript_ComboPointsClear);
+                gBattleScripting.moveendState++;
+                return MOVEEND_RESULT_RUN_SCRIPT;
+            }
         }
     }
 

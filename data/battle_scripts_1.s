@@ -6576,13 +6576,19 @@ BattleScript_VictoryRushHealEnd:
 	return
 
 BattleScript_WarriorRageReport::
+	updatestatusicon BS_SCRIPTING
 	printstring STRINGID_GJT_RAGE
 	waitmessage B_WAIT_TIME_MED
 	return
 
 BattleScript_ComboPointsReport::
+	updatestatusicon BS_SCRIPTING
 	printstring STRINGID_GJT_COMBO
 	waitmessage B_WAIT_TIME_MED
+	return
+
+BattleScript_ComboPointsClear::
+	updatestatusicon BS_SCRIPTING
 	return
 
 BattleScript_EffectCelestialAlignment::

@@ -330,6 +330,7 @@ extern const u8 BattleScript_HealingStreamHeal[];
 extern const u8 BattleScript_RiptideHeal[];
 extern const u8 BattleScript_WarriorRageReport[];
 extern const u8 BattleScript_ComboPointsReport[];
+extern const u8 BattleScript_ComboPointsClear[];
 extern const u8 BattleScript_EffectCelestialAlignment[];
 extern const u8 BattleScript_EffectRejuvenation[];
 extern const u8 BattleScript_EffectSwiftmend[];
