@@ -205,6 +205,12 @@ void ScriptCall(struct ScriptContext *ctx, const u8 *ptr)
     ctx->scriptPtr = ptr;
 }
 
+// GJT: queue a script to run when the paused global script resumes (e.g. after a trainer battle).
+void GjtScriptCallGlobal(const u8 *ptr)
+{
+    ScriptCall(&sGlobalScriptContext, ptr);
+}
+
 void ScriptReturn(struct ScriptContext *ctx)
 {
     ctx->scriptPtr = ScriptPop(ctx);

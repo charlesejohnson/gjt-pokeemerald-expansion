@@ -4312,6 +4312,23 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_TMCase,
     },
 
+    [ITEM_AZERITE_SLIVER] =
+    {
+        .name = ITEM_NAME("Azerite Sliver"),
+        .price = 0,
+        .description = COMPOUND_STRING(
+            "A sliver of void-\n"
+            "touched ore. Prof.\n"
+            "Birch wants these."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_SHARD,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Shard,
+        .iconPalette = gItemIconPalette_BlueShard,
+    },
+
     [ITEM_SWEET_APPLE] =
     {
         .name = ITEM_NAME("Sweet Apple"),

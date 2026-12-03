@@ -1053,6 +1053,7 @@ enum __attribute__((packed)) Item
     ITEM_GLIMMORANITE = 873,
     ITEM_SPECIALIZATION_STONE = 874, // GJT: class specialization / respec
     ITEM_MOVE_RELEARNER = 875, // GJT: portable move relearner (key item)
+    ITEM_AZERITE_SLIVER = 876, // GJT: dropped by possessed trainers, traded to Birch
 
     ITEMS_COUNT,
     ITEM_FIELD_ARROW = ITEMS_COUNT,

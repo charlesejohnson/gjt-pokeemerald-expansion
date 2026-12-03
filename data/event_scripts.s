@@ -1706,6 +1706,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/scripts/players_house.inc"
 	.include "data/scripts/gjt_test_warp.inc"
 	.include "data/scripts/gjt_relearner.inc"
+	.include "data/scripts/gjt_azerite.inc"
 	.include "data/scripts/gjt_druid_trainer.inc"
 	.include "data/scripts/berry_blender.inc"
 	.include "data/text/mauville_man.inc"

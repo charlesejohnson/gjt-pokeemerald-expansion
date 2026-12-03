@@ -1569,6 +1569,27 @@ static void HandleBattleVariantEndParty(void)
     FlagClear(B_FLAG_SKY_BATTLE);
 }
 
+#include "data/gjt_possessed_trainers.h"
+extern const u8 GJT_EventScript_AzeriteReward[];
+
+// GJT: the first win against a possessed (renamed) trainer drops an Azerite Sliver.
+static void GjtTryAzeriteReward(void)
+{
+    u32 i;
+    u16 id = TRAINER_BATTLE_PARAM.opponentA;
+
+    if (HasTrainerBeenFought(id))
+        return;
+    for (i = 0; i < ARRAY_COUNT(sGjtPossessedTrainers); i++)
+    {
+        if (sGjtPossessedTrainers[i] == id)
+        {
+            GjtScriptCallGlobal(GJT_EventScript_AzeriteReward);
+            return;
+        }
+    }
+}
+
 static void CB2_EndTrainerBattle(void)
 {
     HandleBattleVariantEndParty();
@@ -1625,6 +1646,7 @@ static void CB2_EndTrainerBattle(void)
         if (CurrentBattlePyramidLocation() == PYRAMID_LOCATION_NONE && !InTrainerHillChallenge())
         {
             RegisterTrainerInMatchCall();
+            GjtTryAzeriteReward();
             SetBattledTrainersFlags();
         }
     }
