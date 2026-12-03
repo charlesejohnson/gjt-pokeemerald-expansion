@@ -34,3 +34,6 @@ SaveBlock1 and 2 are nearly full, so new persistent data goes in SaveBlock3. Box
 ## Druid loadout cost (implemented v0.1.35)
 - Per Druid: 40 B (key 4 B, 12 move slots x 2 B, 12 PP bytes). 20 entries = 800 B + 1 B of SaveBlock3, leaving ~820 B for other classes. The pool of known moves is derived from the learnset, so only assignments and PP are stored.
 - Code: ~3 to 4 KB ROM (shift hook, auto-fill, menu).
+
+## Update v0.1.86
+- TM/HM pocket (112 slots x 4 B = 448 B) moved from SaveBlock1 to SaveBlock3. SaveBlock1 gained about 256 B free; SaveBlock3 lost 448 B of its free space (it was about 820 B before the move). Check the SaveBlock3FreeSpace static assert before adding more per-save data.

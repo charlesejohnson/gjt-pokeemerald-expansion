@@ -269,6 +269,12 @@ struct DruidLoadout
     u8 pp[DRUID_FORM_COUNT][DRUID_FORM_SLOTS];
 }; // 40 bytes
 
+struct ItemSlot
+{
+    enum Item itemId;
+    u16 quantity;
+};
+
 struct SaveBlock3
 {
 #if OW_USE_FAKE_RTC
@@ -286,6 +292,7 @@ struct SaveBlock3
     u8 dexNavChain;
     struct DruidLoadout druidLoadouts[DRUID_LOADOUT_COUNT]; // GJT: Druid form loadouts (gjt_druid.c)
     u8 druidLoadoutNext;
+    struct ItemSlot tmsHms[BAG_TMHM_COUNT]; // GJT: TM/HM bag pocket (was in struct Bag)
 #if APRICORN_TREE_COUNT > 0
     u8 apricornTrees[NUM_APRICORN_TREE_BYTES];
 #endif
@@ -688,12 +695,6 @@ struct WarpData
     s8 warpId;
     //u8 padding;
     s16 x, y;
-};
-
-struct ItemSlot
-{
-    enum Item itemId;
-    u16 quantity;
 };
 
 struct Pokeblock
@@ -1105,7 +1106,7 @@ struct Bag
     struct ItemSlot items[BAG_ITEMS_COUNT];
     struct ItemSlot keyItems[BAG_KEYITEMS_COUNT];
     struct ItemSlot pokeBalls[BAG_POKEBALLS_COUNT];
-    struct ItemSlot TMsHMs[BAG_TMHM_COUNT];
+    // GJT: the TM/HM pocket moved to SaveBlock3 (gSaveBlock3Ptr->tmsHms) to free SaveBlock1 space.
     struct ItemSlot berries[BAG_BERRIES_COUNT];
 };
 

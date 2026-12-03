@@ -2,6 +2,9 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.86 (2026-12-02)
+- TM/HM bag pocket raised from 64 to 112 slots (fits all 50 stock TMs, 8 HMs and 50 Azerite TMs). It overflowed SaveBlock1 (only about 60 B free), so the pocket now lives in SaveBlock3 (`gSaveBlock3Ptr->tmsHms`, 448 B). OLD SAVES WILL NOT LOAD CORRECTLY: start a new game.
+
 ## v0.1.85 (2026-12-02)
 - Frost Nova now hits all targets (foes and ally, spread) at 90% accuracy; still 100% frostbite plus -1 Speed. Description updated.
 

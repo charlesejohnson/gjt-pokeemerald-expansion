@@ -113,7 +113,7 @@ enum Language
 #define BAG_ITEMS_COUNT 30
 #define BAG_KEYITEMS_COUNT 30
 #define BAG_POKEBALLS_COUNT 16
-#define BAG_TMHM_COUNT 64
+#define BAG_TMHM_COUNT 112 // GJT: 50 stock TMs + 8 HMs + 50 Azerite TMs = 108, rounded up
 #define BAG_BERRIES_COUNT 46
 
 // Number of facilities for Ranking Hall.
