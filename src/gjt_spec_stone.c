@@ -191,12 +191,12 @@ void GjtBestMovesParty(void)
     }
 }
 
-// GJT testing aid: one of every TM (TM01-TM100) into the bag.
+// GJT testing aid: one of every TM (TM01-TM50) into the bag.
 void GjtGiveAllTMs(void)
 {
     u32 item;
 
-    for (item = ITEM_TM01; item <= ITEM_TM100; item++)
+    for (item = ITEM_TM01; item <= ITEM_TM50; item++)
         AddBagItem(item, 1);
 }
 

@@ -2,6 +2,12 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.83 (2026-12-02)
+- 50 new TMs (TM51-TM100) of our WoW moves, bought from Birch: weak (2 slivers, 15 TMs), medium (5, 20), strong (8, 15). Plan and species assignments in wow-docs/design/azerite-tm-plan.md; audit in azerite-tm-audit.md. 544 of 545 obtainable species keys get at least one, at most 6 per species.
+- all_learnables.json gained the six missing class keys (Warrior, Shaman, Druid, Monk, Paladin, Hunter), copied from the old hand-edited header, so teachable learnsets regenerate cleanly.
+- Test NPC: SUPPLIES gives TM01-TM50 only and 99 slivers.
+- NOT done: BAG_TMHM_COUNT is still 64 (needs about 112 to hold all TMs; changes save layout). Consumption still displays as Death Strike; Sunder Armor (-3 Def) and Frost Nova unchanged.
+
 ## v0.1.82 (2026-12-02)
 - Birch trade-in: talk to Birch with an Azerite Sliver and he offers a Spec Stone (5) or a new level 5 class (10, one of each class per save, tracked in VAR_GJT_BIRCH_CLASSES 0x409B). TM tiers (2/5/8) come next. Test SUPPLIES also gives 20 slivers.
 
