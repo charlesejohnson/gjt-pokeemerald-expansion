@@ -404,11 +404,19 @@ static bool32 NONNULL BagPocket_RemoveItem(struct BagPocket *pocket, enum Item i
     return totalQuantity >= count;
 }
 
+// GJT: set while tossing/selling so Quality of Life infinite items can't be sold for money.
+bool8 gGjtForceRemoveItem = FALSE;
+
 bool32 RemoveBagItem(enum Item itemId, u16 count)
 {
     itemId = SanitizeBagItemId(itemId);
     if (itemId == ITEM_NONE)
         return FALSE;
+
+    // GJT: Quality of Life mode = Rare Candy and Repels never run out.
+    if (!gGjtForceRemoveItem && FlagGet(FLAG_GJT_QOL_MODE)
+     && (itemId == ITEM_RARE_CANDY || itemId == ITEM_REPEL || itemId == ITEM_SUPER_REPEL || itemId == ITEM_MAX_REPEL))
+        return TRUE;
 
     // check Battle Pyramid Bag
     if (CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE || FlagGet(FLAG_STORING_ITEMS_IN_PYRAMID_BAG) == TRUE)

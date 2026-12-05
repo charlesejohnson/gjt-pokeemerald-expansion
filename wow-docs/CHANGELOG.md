@@ -2,6 +2,9 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.99 (2026-12-05)
+- Game modes, stages 2-3. QoL: Rare Candy, Repel, Super Repel and Max Repel never get used up (RemoveBagItem skips them; tossing/selling still removes so no infinite money). Adventure: the Fallarbor move tutor now charges 1000 yen instead of a Heart Scale; in QoL he teaches for free.
+
 ## v0.1.98 (2026-12-05)
 - Game modes, stage 1: walking into your new house the first time asks Adventure or Quality of Life (flag FLAG_GJT_QOL_MODE, 0x30). QoL = whole party shares Exp (the old toggle behaviour, now always on). Adventure = only battlers get Exp.
 - Exp. Share is now a regular held item (Gen 5 style) for everyone, not a key item.

@@ -12,9 +12,17 @@ FallarborTown_MoveRelearnersHouse_EventScript_MoveRelearner::
 	end
 
 FallarborTown_MoveRelearnersHouse_EventScript_AskTeachMove::
-	checkitem ITEM_HEART_SCALE
-	goto_if_eq VAR_RESULT, FALSE, FallarborTown_MoveRelearnersHouse_EventScript_ComeBackWithHeartScale
-	msgbox FallarborTown_MoveRelearnersHouse_Text_ThatsAHeartScaleWantMeToTeachMove, MSGBOX_YESNO
+	goto_if_set FLAG_GJT_QOL_MODE, FallarborTown_MoveRelearnersHouse_EventScript_FreeTeach
+	checkmoney 1000
+	goto_if_eq VAR_RESULT, FALSE, FallarborTown_MoveRelearnersHouse_EventScript_NeedMoney
+	msgbox FallarborTown_MoveRelearnersHouse_Text_Costs1000, MSGBOX_YESNO
+	switch VAR_RESULT
+	case NO, FallarborTown_MoveRelearnersHouse_EventScript_ComeBackWithHeartScale
+	goto FallarborTown_MoveRelearnersHouse_EventScript_ChooseMon
+	end
+
+FallarborTown_MoveRelearnersHouse_EventScript_FreeTeach::
+	msgbox FallarborTown_MoveRelearnersHouse_Text_FreeTeach, MSGBOX_YESNO
 	switch VAR_RESULT
 	case NO, FallarborTown_MoveRelearnersHouse_EventScript_ComeBackWithHeartScale
 	goto FallarborTown_MoveRelearnersHouse_EventScript_ChooseMon
@@ -37,9 +45,15 @@ FallarborTown_MoveRelearnersHouse_EventScript_ChooseMove::
 	msgbox FallarborTown_MoveRelearnersHouse_Text_TeachWhichMove, MSGBOX_DEFAULT
 	special TeachMoveRelearnerMove
 	goto_if_eq VAR_RESULT, FALSE, FallarborTown_MoveRelearnersHouse_EventScript_ChooseMon
-	msgbox FallarborTown_MoveRelearnersHouse_Text_HandedOverHeartScale, MSGBOX_DEFAULT
-	removeitem ITEM_HEART_SCALE
+	goto_if_set FLAG_GJT_QOL_MODE, FallarborTown_MoveRelearnersHouse_EventScript_ComeBackWithHeartScale
+	removemoney 1000
+	msgbox FallarborTown_MoveRelearnersHouse_Text_Paid1000, MSGBOX_DEFAULT
 	goto FallarborTown_MoveRelearnersHouse_EventScript_ComeBackWithHeartScale
+	end
+
+FallarborTown_MoveRelearnersHouse_EventScript_NeedMoney::
+	msgbox FallarborTown_MoveRelearnersHouse_Text_NeedMoney, MSGBOX_DEFAULT
+	releaseall
 	end
 
 FallarborTown_MoveRelearnersHouse_EventScript_NoMoveToTeachMon::
@@ -96,3 +110,18 @@ FallarborTown_MoveRelearnersHouse_Text_CantTeachEgg:
 	.string "Hunh? There isn't a single move that\n"
 	.string "I can teach an EGG.$"
 
+
+FallarborTown_MoveRelearnersHouse_Text_Costs1000:
+	.string "I'll remind a POKéMON of a move for\n"
+	.string "¥1000. Deal?$"
+
+FallarborTown_MoveRelearnersHouse_Text_FreeTeach:
+	.string "On the house! Want me to remind a\n"
+	.string "POKéMON of a move?$"
+
+FallarborTown_MoveRelearnersHouse_Text_Paid1000:
+	.string "Pleasure doing business! ¥1000 it is.$"
+
+FallarborTown_MoveRelearnersHouse_Text_NeedMoney:
+	.string "Lessons cost ¥1000, kid. Come back\n"
+	.string "when you've got the cash.$"

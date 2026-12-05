@@ -2009,7 +2009,9 @@ static void Task_RemoveItemFromBag(u8 taskId)
     if (JOY_NEW(A_BUTTON | B_BUTTON))
     {
         PlaySE(SE_SELECT);
+        gGjtForceRemoveItem = TRUE;
         RemoveBagItem(gSpecialVar_ItemId, tItemCount);
+        gGjtForceRemoveItem = FALSE;
         DestroyListMenuTask(tListTaskId, scrollPos, cursorPos);
         UpdatePocketItemList(gBagPosition.pocket);
         UpdatePocketListPosition(gBagPosition.pocket);
@@ -2297,7 +2299,9 @@ static void SellItem(u8 taskId)
     u16 *cursorPos = &gBagPosition.cursorPosition[gBagPosition.pocket];
 
     PlaySE(SE_SHOP);
+    gGjtForceRemoveItem = TRUE;
     RemoveBagItem(gSpecialVar_ItemId, tItemCount);
+    gGjtForceRemoveItem = FALSE;
     AddMoney(&gSaveBlock1Ptr->money, GetItemSellPrice(gSpecialVar_ItemId) * tItemCount);
     DestroyListMenuTask(tListTaskId, scrollPos, cursorPos);
     UpdatePocketItemList(gBagPosition.pocket);
