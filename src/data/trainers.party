@@ -1549,22 +1549,74 @@ IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 - Tail Whip
 - Surf
 
-=== TRAINER_SIMON ===
-Name: SIMON
-Class: Tuber M
-Pic: Tuber M
+=== TRAINER_DRAFT_AUSTIN ===
+Name: AUSTIN
+Class: Cooltrainer
+Pic: Cooltrainer M
 Gender: Male
-Music: Girl
+Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Smart Mon Choices
 
-Azurill
-Level: 12
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Dusknoir @ Leftovers
+Level: 50
+Ability: Frisk
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Sneak
+- Will-O-Wisp
+- Pain Split
+- Earthquake
 
-Marill
-Level: 12
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Weavile @ Choice Band
+Level: 50
+Ability: Pressure
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Knock Off
+- Icicle Crash
+- Ice Shard
+- Low Kick
+
+Chandelure @ Choice Scarf
+Level: 50
+Ability: Flash Fire
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Ball
+- Fire Blast
+- Energy Ball
+- Trick
+
+Hatterene @ Life Orb
+Level: 50
+Ability: Magic Bounce
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psyshock
+- Dazzling Gleam
+- Mystical Fire
+- Trick Room
+
+Snorlax @ Sitrus Berry
+Level: 50
+Ability: Thick Fat
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Body Slam
+- Earthquake
+- Crunch
+- Rest
+
+Magnezone @ Choice Specs
+Level: 50
+Ability: Magnet Pull
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Flash Cannon
+- Volt Switch
+- Tri Attack
 
 === TRAINER_CHARLIE ===
 Name: CHARLIE
@@ -11565,26 +11617,74 @@ Tentacruel @ Sitrus Berry
 Level: 33
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
-=== TRAINER_DWAYNE ===
-Name: DWAYNE
-Class: Sailor
-Pic: Sailor
+=== TRAINER_DRAFT_SAM ===
+Name: SAM
+Class: Cooltrainer
+Pic: Cooltrainer M
 Gender: Male
 Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Smart Mon Choices
 
-Wingull
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Garchomp @ Life Orb
+Level: 50
+Ability: Rough Skin
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Outrage
+- Swords Dance
+- Fire Fang
 
-Machop
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Salamence @ Choice Scarf
+Level: 50
+Ability: Intimidate
+Nature: Naive
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Draco Meteor
+- Hydro Pump
+- Flamethrower
+- Hurricane
 
-Tentacool
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Cloyster @ Focus Sash
+Level: 50
+Ability: Skill Link
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Icicle Spear
+- Rock Blast
+- Shell Smash
+- Ice Shard
+
+Dragalge @ Black Sludge
+Level: 50
+Ability: Adaptability
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Draco Meteor
+- Sludge Bomb
+- Focus Blast
+- Toxic Spikes
+
+Miltank @ Leftovers
+Level: 50
+Ability: Scrappy
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Body Slam
+- Milk Drink
+- Heal Bell
+- Earthquake
+
+Lanturn @ Leftovers
+Level: 50
+Ability: Volt Absorb
+Nature: Calm
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Scald
+- Volt Switch
+- Ice Beam
+- Heal Pulse
 
 === TRAINER_PHILLIP ===
 Name: PHILLIP
@@ -15081,18 +15181,74 @@ Luvdisc @ Leftovers
 Level: 39
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
-=== TRAINER_JOHANNA ===
-Name: JOHANNA
-Class: Beauty
-Pic: Beauty
+=== TRAINER_DRAFT_MEG ===
+Name: MEG
+Class: Cooltrainer
+Pic: Cooltrainer F
 Gender: Female
 Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Smart Mon Choices
 
-Goldeen
-Level: 13
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Porygon-Z @ Life Orb
+Level: 50
+Ability: Adaptability
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Tri Attack
+- Shadow Ball
+- Nasty Plot
+- Recover
+
+Typhlosion @ Choice Specs
+Level: 50
+Ability: Blaze
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Eruption
+- Focus Blast
+- Fire Blast
+- Shadow Ball
+
+Scrafty @ Leftovers
+Level: 50
+Ability: Intimidate
+Nature: Careful
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Drain Punch
+- Knock Off
+- Bulk Up
+- Rest
+
+Volbeat @ Leftovers
+Level: 50
+Ability: Prankster
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Roost
+- Baton Pass
+- Tail Glow
+- Thunder Wave
+
+Jynx @ Focus Sash
+Level: 50
+Ability: Dry Skin
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ice Beam
+- Psychic
+- Lovely Kiss
+- Nasty Plot
+
+Frosmoth @ Leftovers
+Level: 50
+Ability: Ice Scales
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Quiver Dance
+- Ice Beam
+- Bug Buzz
+- Hurricane
 
 === TRAINER_GERALD ===
 Name: GERALD
@@ -19695,7 +19851,7 @@ IVs: 22 HP / 22 Atk / 22 Def / 22 SpA / 22 SpD / 22 Spe
 - Sunny Day
 
 === TRAINER_STEVEN ===
-Name: STEVEN
+Name: TONY
 Class: Rival
 Pic: Steven
 Gender: Male
@@ -20754,4 +20910,487 @@ Double Battle: No
 Kyogre
 Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_DRAFT_TONY ===
+Name: TONY
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer / Smart Mon Choices
+
+Indeedee @ Psychic Seed
+Level: 50
+Ability: Psychic Surge
+Nature: Calm
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Follow Me
+- Helping Hand
+- Protect
+
+Primarina @ Leftovers
+Level: 50
+Ability: Liquid Voice
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hyper Voice
+- Moonblast
+- Sparkling Aria
+- Calm Mind
+
+Skeledirge @ Leftovers
+Level: 50
+Ability: Unaware
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Torch Song
+- Shadow Ball
+- Slack Off
+- Will-O-Wisp
+
+Eevee @ Eviolite
+Level: 50
+Ability: Adaptability
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Wish
+- Protect
+- Baby-Doll Eyes
+- Last Resort
+
+Ampharos @ Sitrus Berry
+Level: 50
+Ability: Static
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Thunder Wave
+
+Parasect @ Focus Sash
+Level: 50
+Ability: Dry Skin
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Spore
+- Seed Bomb
+- X-Scissor
+- Leech Life
+
+=== TRAINER_DRAFT_CHARLIE ===
+Name: CHARLIE
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer / Smart Mon Choices
+
+Gyarados @ Leftovers
+Level: 50
+Ability: Intimidate
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Waterfall
+- Dragon Dance
+- Earthquake
+- Ice Fang
+
+Honchkrow @ Choice Band
+Level: 50
+Ability: Moxie
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Brave Bird
+- Sucker Punch
+- Heat Wave
+- Superpower
+
+Slowbro @ Leftovers
+Level: 50
+Ability: Regenerator
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Scald
+- Slack Off
+- Psychic
+- Thunder Wave
+
+Magmortar @ Life Orb
+Level: 50
+Ability: Flame Body
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Thunderbolt
+- Focus Blast
+- Earthquake
+
+Rhyperior @ Weakness Policy
+Level: 50
+Ability: Solid Rock
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Rock Blast
+- Megahorn
+- Stealth Rock
+
+Nidoqueen @ Black Sludge
+Level: 50
+Ability: Poison Point
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earth Power
+- Sludge Wave
+- Ice Beam
+- Toxic Spikes
+
+=== TRAINER_DRAFT_TIM ===
+Name: TIM
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer / Smart Mon Choices
+
+Tinkaton @ Leftovers
+Level: 50
+Ability: Mold Breaker
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Gigaton Hammer
+- Play Rough
+- Stealth Rock
+- Encore
+
+Slaking @ Choice Band
+Level: 50
+Ability: Truant
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Return
+- Earthquake
+- Fire Punch
+- Giga Impact
+
+Ludicolo @ Life Orb
+Level: 50
+Ability: Swift Swim
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hydro Pump
+- Giga Drain
+- Ice Beam
+- Rain Dance
+
+Marowak-Alola @ Thick Club
+Level: 50
+Ability: Lightning Rod
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Shadow Bone
+- Flare Blitz
+- Earthquake
+- Swords Dance
+
+Blissey @ Leftovers
+Level: 50
+Ability: Natural Cure
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Soft-Boiled
+- Seismic Toss
+- Toxic
+- Heal Bell
+
+Mandibuzz @ Leftovers
+Level: 50
+Ability: Overcoat
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Foul Play
+- Roost
+- Defog
+- Toxic
+
+=== TRAINER_DRAFT_ZOEY ===
+Name: ZOEY
+Class: Cooltrainer
+Pic: Cooltrainer F
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer / Smart Mon Choices
+
+Incineroar @ Sitrus Berry
+Level: 50
+Ability: Intimidate
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flare Blitz
+- Knock Off
+- Fake Out
+- U-turn
+
+Azumarill @ Sitrus Berry
+Level: 50
+Ability: Huge Power
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Aqua Jet
+- Play Rough
+- Belly Drum
+- Superpower
+
+Salazzle @ Life Orb
+Level: 50
+Ability: Corrosion
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sludge Wave
+- Flamethrower
+- Nasty Plot
+- Protect
+
+Sandslash @ Leftovers
+Level: 50
+Ability: Sand Rush
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Spikes
+- Rapid Spin
+- Knock Off
+
+Gardevoir @ Choice Specs
+Level: 50
+Ability: Trace
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Moonblast
+- Psyshock
+- Shadow Ball
+- Focus Blast
+
+Klefki @ Leftovers
+Level: 50
+Ability: Prankster
+Nature: Calm
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Spikes
+- Thunder Wave
+- Foul Play
+- Play Rough
+
+=== TRAINER_DRAFT_VEL ===
+Name: VEL
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer / Smart Mon Choices
+
+Venusaur @ Black Sludge
+Level: 50
+Ability: Chlorophyll
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Giga Drain
+- Sludge Bomb
+- Sleep Powder
+- Synthesis
+
+Weezing @ Black Sludge
+Level: 50
+Ability: Levitate
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sludge Bomb
+- Will-O-Wisp
+- Pain Split
+- Fire Blast
+
+Sinistcha @ Leftovers
+Level: 50
+Ability: Hospitality
+Nature: Calm
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Matcha Gotcha
+- Shadow Ball
+- Strength Sap
+- Rest
+
+Breloom @ Life Orb
+Level: 50
+Ability: Technician
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Mach Punch
+- Bullet Seed
+- Spore
+- Rock Tomb
+
+Swampert @ Leftovers
+Level: 50
+Ability: Torrent
+Nature: Relaxed
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Waterfall
+- Earthquake
+- Stealth Rock
+- Flip Turn
+
+Greninja @ Life Orb
+Level: 50
+Ability: Protean
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hydro Pump
+- Dark Pulse
+- Ice Beam
+- Gunk Shot
+
+=== TRAINER_DRAFT_MALCOLM ===
+Name: MALCOLM
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer / Smart Mon Choices
+
+Dragonite @ Lum Berry
+Level: 50
+Ability: Multiscale
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Extreme Speed
+- Dragon Dance
+- Earthquake
+- Fire Punch
+
+Hitmontop @ Leftovers
+Level: 50
+Ability: Intimidate
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Close Combat
+- Fake Out
+- Rapid Spin
+- Helping Hand
+
+Noivern @ Choice Specs
+Level: 50
+Ability: Infiltrator
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Hurricane
+- Draco Meteor
+- Flamethrower
+- Boomburst
+
+Alakazam @ Focus Sash
+Level: 50
+Ability: Magic Guard
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Shadow Ball
+- Focus Blast
+- Energy Ball
+
+Clodsire @ Leftovers
+Level: 50
+Ability: Unaware
+Nature: Careful
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Recover
+- Toxic
+- Stealth Rock
+
+Avalugg @ Leftovers
+Level: 50
+Ability: Sturdy
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Avalanche
+- Recover
+- Earthquake
+- Rapid Spin
+
+=== TRAINER_DRAFT_ADAM ===
+Name: ADAM
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer / Smart Mon Choices
+
+Tyranitar @ Choice Band
+Level: 50
+Ability: Sand Stream
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Stone Edge
+- Crunch
+- Earthquake
+- Superpower
+
+Excadrill @ Life Orb
+Level: 50
+Ability: Sand Rush
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Iron Head
+- Rock Slide
+- Rapid Spin
+
+Corviknight @ Leftovers
+Level: 50
+Ability: Pressure
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Brave Bird
+- Roost
+- Defog
+- U-turn
+
+Froslass @ Focus Sash
+Level: 50
+Ability: Cursed Body
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Ice Beam
+- Shadow Ball
+- Spikes
+- Will-O-Wisp
+
+Togedemaru @ Light Ball
+Level: 50
+Ability: Lightning Rod
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Spiky Shield
+- Wild Charge
+- Zing Zap
+- Nuzzle
+
+Quagsire @ Leftovers
+Level: 50
+Ability: Unaware
+Nature: Relaxed
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earthquake
+- Recover
+- Toxic
+- Spikes
 

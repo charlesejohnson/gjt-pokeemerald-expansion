@@ -2,6 +2,12 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.90 (2026-12-05)
+- STEVEN is now TONY everywhere player-facing (all map text, Match Call, Pokenav, his trainer and partner entries). Internal constant names (PARTNER_STEVEN, OBJ_EVENT_GFX_STEVEN, etc.) are unchanged.
+- Draft League at the Route 109 Seashore ("soda") House: Sam, Meg, Austin, Tony, Charlie, Tim, Zoey, Vel, Malcolm and Adam, each with their six-mon draft team at level 50 (teams from "Draft league sheet (in-depth)", Draft Simulator tab; movesets, items and natures are Claude's picks). Beating all ten still earns the Soda Pop reward. Dialogue lines are PLACEHOLDERS for Charlie to rewrite.
+- Trainer slots: reused TRAINER_DWAYNE/JOHANNA/SIMON (renamed TRAINER_DRAFT_SAM/MEG/AUSTIN) plus seven new ids 857-863, so TRAINERS_COUNT_EMERALD is now 864 = MAX (trainer flag space is FULL; no more trainers without shifting flags). Draft friends do not drop Azerite Slivers (excluded in wow-tools/gen_possessed_trainers.py). Teams live in wow-tools/gen_draft_friends.py.
+- Test NPC: new DRAFT HOUSE teleport, placed after Dewford so all teleports run in progression order, with the tools (level 100, evolve, moves, supplies...) below.
+
 ## v0.1.89 (2026-12-03)
 - Freed-Steven line in the Champion room is now spoken by TONY (Steven is Tony in the story). Every other STEVEN label in the game (Granite Cave, Meteor Falls, Mossdeep, Sootopolis, Routes 118/120/128, Match Call, his trainer entry) is still STEVEN.
 

@@ -61,7 +61,7 @@ Courtney is not in this game.
 | Sam | Magma (Maxie) | Blood Death Knight; Retribution Paladin in the final showdown | Loves Dragon types. Draft team: Garchomp, Salamence, Cloyster, Dragalge, Miltank |
 | Ed | Aqua (Archie) | Brewmaster Monk; Arms Warrior in the final showdown | Loves "meta" picks |
 | Vel | Bounces between teams | Frost Mage (switches spec every fight); Enhancement Shaman later | Unown. Already partly done (Velithe). Draft team: Venusaur, Weezing, Sinistcha, Breloom, Swampert |
-| Tony | Neutral, replaces Steven (no team) | Marksmanship Hunter | Draft team: Indeedee, Primarina, Skeledirge, Eevee, Ampharos |
+| Tony | Neutral, is Steven (renamed everywhere, no team) | Marksmanship Hunter | Draft team: Indeedee, Primarina, Skeledirge, Eevee, Ampharos |
 | Scott | Norman (done); joins Aqua later for the hideout | Beast Mastery Hunter + a pet (doubles fight is fine) | Already cast as Norman |
 | Flynn | Magma | Arcane Mage | Gigalith, Swoobat, Leavanny |
 | Div | Aqua (with Alms) | Paladin that later becomes Holy Paladin | Already partly done (Slateport museum pair) |
@@ -147,13 +147,13 @@ Stage: **E** = early (caps 15-19), **M** = middle (caps 24-33), **L** = late (ca
 | Scott (Norman) | NORMAN_1 | M | Petalburg Gym | existing | done |
 | Scott | Aqua Hideout cameo | M | Aqua Hideout | pre, win | later |
 | Tony (Steven) | STEVEN | L | Meteor Falls Steven's Cave | pre, win, post | planned |
-| Austin, Charlie, Zoey, Malcolm, Adam | Draft-league venue (instead of the Slateport beach challenge room) | L | TBD | pre, win each | later |
+| Sam, Meg, Austin, Tony, Charlie, Tim, Zoey, Vel, Malcolm, Adam | Draft League at the Route 109 Seashore House (L50, draft teams) | M | Route 109 Seashore House | pre, win, post each | built, lines are placeholders |
 
 ## Decisions (Charlie, 2026-11-21)
 - Slot assignment above is **approved**.
 - Teams for the friends not in the draft table: Claude builds them (class mon plus favorites, rounded out).
 - **Postgame area (later):** every friend appears there at their strongest.
-- **Draft league place (later):** Austin and the other unlisted draft league members (Charlie, Zoey, Malcolm, Adam, others) get a slot in an in-game draft league venue. Candidate location: replace the Slateport beach challenge room. Not implemented yet.
+- **Draft league place (DONE v0.1.90, Route 109 Seashore House):** Austin and the other unlisted draft league members (Charlie, Zoey, Malcolm, Adam, others) get a slot in an in-game draft league venue. Candidate location: replace the Slateport beach challenge room. Not implemented yet.
 
 ## Mapping: Maxie (Sam) and Archie (Ed)
 Ed also loves the **Blastoise line**, so Archie's ace is Blastoise. Levels below keep each fight's current level curve. Species names follow the repo (`SPECIES_DEATHKNIGHT_BLOOD`, `SPECIES_MONK_BREWMASTER`, ...). Teams are Claude's draft.

@@ -8,6 +8,7 @@ GJT_TestWarp_EventScript_Guide::
 	waitmessage
 	dynmultipush GJT_TestWarp_Text_Rustboro, 0
 	dynmultipush GJT_TestWarp_Text_Dewford, 1
+	dynmultipush GJT_TestWarp_Text_DraftHouse, 17
 	dynmultipush GJT_TestWarp_Text_Mauville, 2
 	dynmultipush GJT_TestWarp_Text_Lavaridge, 7
 	dynmultipush GJT_TestWarp_Text_Petalburg, 8
@@ -28,6 +29,7 @@ GJT_TestWarp_EventScript_Guide::
 	switch VAR_RESULT
 	case 0, GJT_TestWarp_EventScript_Rustboro
 	case 1, GJT_TestWarp_EventScript_Dewford
+	case 17, GJT_TestWarp_EventScript_DraftHouse
 	case 2, GJT_TestWarp_EventScript_Mauville
 	case 7, GJT_TestWarp_EventScript_Lavaridge
 	case 8, GJT_TestWarp_EventScript_Petalburg
@@ -52,6 +54,11 @@ GJT_TestWarp_EventScript_Rustboro::
 
 GJT_TestWarp_EventScript_Dewford::
 	warp MAP_DEWFORD_TOWN_GYM, 8, 26
+	waitstate
+	end
+
+GJT_TestWarp_EventScript_DraftHouse::
+	warp MAP_ROUTE109_SEASHORE_HOUSE, 6, 8
 	waitstate
 	end
 
@@ -349,6 +356,9 @@ GJT_TestWarp_Text_Sootopolis:
 
 GJT_TestWarp_Text_Lavaridge:
 	.string "LAVARIDGE GYM$"
+
+GJT_TestWarp_Text_DraftHouse:
+	.string "DRAFT HOUSE$"
 
 GJT_TestWarp_Text_Mauville:
 	.string "MAUVILLE GYM$"

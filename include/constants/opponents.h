@@ -69,7 +69,7 @@
 #define TRAINER_LOLA_4                       62
 #define TRAINER_LOLA_5                       63
 #define TRAINER_RICKY_1                      64
-#define TRAINER_SIMON                        65
+#define TRAINER_DRAFT_AUSTIN                        65
 #define TRAINER_CHARLIE                      66
 #define TRAINER_RICKY_2                      67
 #define TRAINER_RICKY_3                      68
@@ -497,7 +497,7 @@
 #define TRAINER_HUEY                        490
 #define TRAINER_EDMOND                      491
 #define TRAINER_ERNEST_1                    492
-#define TRAINER_DWAYNE                      493
+#define TRAINER_DRAFT_SAM                      493
 #define TRAINER_PHILLIP                     494
 #define TRAINER_LEONARD                     495
 #define TRAINER_DUNCAN                      496
@@ -651,7 +651,7 @@
 #define TRAINER_KIRA_AND_DAN_3              644
 #define TRAINER_KIRA_AND_DAN_4              645
 #define TRAINER_KIRA_AND_DAN_5              646
-#define TRAINER_JOHANNA                     647
+#define TRAINER_DRAFT_MEG                     647
 #define TRAINER_GERALD                      648
 #define TRAINER_VIVIAN                      649
 #define TRAINER_DANIELLE                    650
@@ -861,12 +861,19 @@
 #define TRAINER_MAY_PLACEHOLDER             854
 #define TRAINER_ARCHIE_SLATEPORT            855
 #define TRAINER_ARCHIE_METEOR_FALLS         856
+#define TRAINER_DRAFT_TONY                       857
+#define TRAINER_DRAFT_CHARLIE                    858
+#define TRAINER_DRAFT_TIM                        859
+#define TRAINER_DRAFT_ZOEY                       860
+#define TRAINER_DRAFT_VEL                        861
+#define TRAINER_DRAFT_MALCOLM                    862
+#define TRAINER_DRAFT_ADAM                       863
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 9 additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT_EMERALD     857
+#define TRAINERS_COUNT_EMERALD     864
 #define MAX_TRAINERS_COUNT_EMERALD 864
 
 #if IS_FRLG

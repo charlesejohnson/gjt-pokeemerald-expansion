@@ -74,25 +74,67 @@ Route109_SeashoreHouse_EventScript_NotEnoughSpace::
 	release
 	end
 
-Route109_SeashoreHouse_EventScript_Dwayne::
-	trainerbattle_single TRAINER_DWAYNE, Route109_SeashoreHouse_Text_DwayneIntro, Route109_SeashoreHouse_Text_DwayneDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
-	msgbox Route109_SeashoreHouse_Text_DwaynePostBattle, MSGBOX_AUTOCLOSE
+Route109_SeashoreHouse_EventScript_Sam::
+	trainerbattle_single TRAINER_DRAFT_SAM, Route109_SeashoreHouse_Text_SamIntro, Route109_SeashoreHouse_Text_SamDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	msgbox Route109_SeashoreHouse_Text_SamPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route109_SeashoreHouse_EventScript_Johanna::
-	trainerbattle_single TRAINER_JOHANNA, Route109_SeashoreHouse_Text_JohannaIntro, Route109_SeashoreHouse_Text_JohannaDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
-	msgbox Route109_SeashoreHouse_Text_JohannaPostBattle, MSGBOX_AUTOCLOSE
+Route109_SeashoreHouse_EventScript_Meg::
+	trainerbattle_single TRAINER_DRAFT_MEG, Route109_SeashoreHouse_Text_MegIntro, Route109_SeashoreHouse_Text_MegDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	msgbox Route109_SeashoreHouse_Text_MegPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route109_SeashoreHouse_EventScript_Simon::
-	trainerbattle_single TRAINER_SIMON, Route109_SeashoreHouse_Text_SimonIntro, Route109_SeashoreHouse_Text_SimonDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
-	msgbox Route109_SeashoreHouse_Text_SimonPostBattle, MSGBOX_AUTOCLOSE
+Route109_SeashoreHouse_EventScript_Austin::
+	trainerbattle_single TRAINER_DRAFT_AUSTIN, Route109_SeashoreHouse_Text_AustinIntro, Route109_SeashoreHouse_Text_AustinDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	msgbox Route109_SeashoreHouse_Text_AustinPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_SeashoreHouse_EventScript_Tony::
+	trainerbattle_single TRAINER_DRAFT_TONY, Route109_SeashoreHouse_Text_TonyIntro, Route109_SeashoreHouse_Text_TonyDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	msgbox Route109_SeashoreHouse_Text_TonyPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_SeashoreHouse_EventScript_Charlie::
+	trainerbattle_single TRAINER_DRAFT_CHARLIE, Route109_SeashoreHouse_Text_CharlieIntro, Route109_SeashoreHouse_Text_CharlieDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	msgbox Route109_SeashoreHouse_Text_CharliePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_SeashoreHouse_EventScript_Tim::
+	trainerbattle_single TRAINER_DRAFT_TIM, Route109_SeashoreHouse_Text_TimIntro, Route109_SeashoreHouse_Text_TimDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	msgbox Route109_SeashoreHouse_Text_TimPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_SeashoreHouse_EventScript_Zoey::
+	trainerbattle_single TRAINER_DRAFT_ZOEY, Route109_SeashoreHouse_Text_ZoeyIntro, Route109_SeashoreHouse_Text_ZoeyDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	msgbox Route109_SeashoreHouse_Text_ZoeyPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_SeashoreHouse_EventScript_Vel::
+	trainerbattle_single TRAINER_DRAFT_VEL, Route109_SeashoreHouse_Text_VelIntro, Route109_SeashoreHouse_Text_VelDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	msgbox Route109_SeashoreHouse_Text_VelPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_SeashoreHouse_EventScript_Malcolm::
+	trainerbattle_single TRAINER_DRAFT_MALCOLM, Route109_SeashoreHouse_Text_MalcolmIntro, Route109_SeashoreHouse_Text_MalcolmDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	msgbox Route109_SeashoreHouse_Text_MalcolmPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_SeashoreHouse_EventScript_Adam::
+	trainerbattle_single TRAINER_DRAFT_ADAM, Route109_SeashoreHouse_Text_AdamIntro, Route109_SeashoreHouse_Text_AdamDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	msgbox Route109_SeashoreHouse_Text_AdamPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route109_SeashoreHouse_EventScript_CheckTrainersCompletion::
-	goto_if_not_defeated TRAINER_DWAYNE, Route109_SeashoreHouse_EventScript_TrainersNotCompleted
-	goto_if_not_defeated TRAINER_JOHANNA, Route109_SeashoreHouse_EventScript_TrainersNotCompleted
-	goto_if_not_defeated TRAINER_SIMON, Route109_SeashoreHouse_EventScript_TrainersNotCompleted
+	goto_if_not_defeated TRAINER_DRAFT_SAM, Route109_SeashoreHouse_EventScript_TrainersNotCompleted
+	goto_if_not_defeated TRAINER_DRAFT_MEG, Route109_SeashoreHouse_EventScript_TrainersNotCompleted
+	goto_if_not_defeated TRAINER_DRAFT_AUSTIN, Route109_SeashoreHouse_EventScript_TrainersNotCompleted
+	goto_if_not_defeated TRAINER_DRAFT_TONY, Route109_SeashoreHouse_EventScript_TrainersNotCompleted
+	goto_if_not_defeated TRAINER_DRAFT_CHARLIE, Route109_SeashoreHouse_EventScript_TrainersNotCompleted
+	goto_if_not_defeated TRAINER_DRAFT_TIM, Route109_SeashoreHouse_EventScript_TrainersNotCompleted
+	goto_if_not_defeated TRAINER_DRAFT_ZOEY, Route109_SeashoreHouse_EventScript_TrainersNotCompleted
+	goto_if_not_defeated TRAINER_DRAFT_VEL, Route109_SeashoreHouse_EventScript_TrainersNotCompleted
+	goto_if_not_defeated TRAINER_DRAFT_MALCOLM, Route109_SeashoreHouse_EventScript_TrainersNotCompleted
+	goto_if_not_defeated TRAINER_DRAFT_ADAM, Route109_SeashoreHouse_EventScript_TrainersNotCompleted
 	setflag FLAG_DEFEATED_SEASHORE_HOUSE
 	release
 	end
@@ -107,8 +149,9 @@ Route109_SeashoreHouse_Text_SeashoreHouseIntro:
 	.string "What I love above all is to see hot\n"
 	.string "POKéMON battles.\p"
 	.string "Let me see that your heart burns hot!\p"
-	.string "If you can defeat all the TRAINERS\n"
-	.string "here, I'll reward your efforts.$"
+	.string "Today the DRAFT LEAGUE is in town!\p"
+	.string "If you can defeat all ten of them,\n"
+	.string "I'll reward your efforts.$"
 
 Route109_SeashoreHouse_Text_ShowMeSomeHotMatches:
 	.string "Show me some hot matches!\p"
@@ -143,40 +186,113 @@ Route109_SeashoreHouse_Text_ThatsTooBad:
 	.string "No?\n"
 	.string "That's too bad.$"
 
-Route109_SeashoreHouse_Text_DwayneIntro:
-	.string "If you're looking for a battle in the\n"
-	.string "SEASHORE HOUSE, you'll find no\l"
-	.string "hotter TRAINER than me, matey!$"
+Route109_SeashoreHouse_Text_SamIntro:
+	.string "Dragons only. It's a lifestyle and also a\n"
+	.string "budget problem.$"
 
-Route109_SeashoreHouse_Text_DwayneDefeated:
-	.string "That was a hot battle!\n"
-	.string "I can accept that loss, matey!$"
+Route109_SeashoreHouse_Text_SamDefeated:
+	.string "Fine. The dragons are tired anyway.$"
 
-Route109_SeashoreHouse_Text_DwaynePostBattle:
-	.string "Whenever I'm in SLATEPORT, I enjoy\n"
-	.string "hot battles and ice-cold SODA POP!$"
+Route109_SeashoreHouse_Text_SamPostBattle:
+	.string "Garchomp wants a rematch. Garchomp always wants a rematch.$"
 
-Route109_SeashoreHouse_Text_JohannaIntro:
-	.string "Boring battles aren't worth the effort.\p"
-	.string "Fiery hot battles are what toughen up\n"
-	.string "TRAINERS and POKéMON!$"
+Route109_SeashoreHouse_Text_MegIntro:
+	.string "Welcome to my draft! Please do not\n"
+	.string "look at the Jynx.$"
 
-Route109_SeashoreHouse_Text_JohannaDefeated:
-	.string "That's hot!$"
+Route109_SeashoreHouse_Text_MegDefeated:
+	.string "Okay, the Jynx was a mistake.$"
 
-Route109_SeashoreHouse_Text_JohannaPostBattle:
-	.string "Whew, I'm all thirsty.\n"
-	.string "Maybe I'll have a SODA POP.$"
+Route109_SeashoreHouse_Text_MegPostBattle:
+	.string "Next draft I'm picking Porygon-Z\n"
+	.string "twice. Is that legal?$"
 
-Route109_SeashoreHouse_Text_SimonIntro:
-	.string "I'm going to show you how great\n"
-	.string "my POKéMON are, but don't cry!$"
+Route109_SeashoreHouse_Text_AustinIntro:
+	.string "The ghosts and I have been waiting.\n"
+	.string "Snorlax is also waiting, asleep.$"
 
-Route109_SeashoreHouse_Text_SimonDefeated:
-	.string "…I lost, but I won't cry…$"
+Route109_SeashoreHouse_Text_AustinDefeated:
+	.string "Even Snorlax saw that coming.$"
 
-Route109_SeashoreHouse_Text_SimonPostBattle:
-	.string "If one of my POKéMON knew the move\n"
-	.string "for carrying me across water on its\l"
-	.string "back, I could get rid of this inner tube.$"
+Route109_SeashoreHouse_Text_AustinPostBattle:
+	.string "Snorlax is a very good point sponge.$"
 
+Route109_SeashoreHouse_Text_TonyIntro:
+	.string "Eevee is the best pick. I will not\n"
+	.string "take questions.$"
+
+Route109_SeashoreHouse_Text_TonyDefeated:
+	.string "Eevee, you were great. Ampharos, not so much.$"
+
+Route109_SeashoreHouse_Text_TonyPostBattle:
+	.string "Parasect is carrying more of this team\n"
+	.string "than anyone knows.$"
+
+Route109_SeashoreHouse_Text_CharlieIntro:
+	.string "This is my team. Please be gentle.\n"
+	.string "Or don't, that's more fun.$"
+
+Route109_SeashoreHouse_Text_CharlieDefeated:
+	.string "Honchkrow, you had one job.$"
+
+Route109_SeashoreHouse_Text_CharliePostBattle:
+	.string "I wrote the game you're playing.\n"
+	.string "I still lose to Rhyperior drops.$"
+
+Route109_SeashoreHouse_Text_TimIntro:
+	.string "Slaking is not lazy. Slaking is\n"
+	.string "conserving energy.$"
+
+Route109_SeashoreHouse_Text_TimDefeated:
+	.string "Slaking was conserving energy.\n"
+	.string "On the wrong turn.$"
+
+Route109_SeashoreHouse_Text_TimPostBattle:
+	.string "Blissey says hi. Blissey also says\n"
+	.string "no.$"
+
+Route109_SeashoreHouse_Text_ZoeyIntro:
+	.string "Incineroar's got my back. Mostly\n"
+	.string "by standing in front of me.$"
+
+Route109_SeashoreHouse_Text_ZoeyDefeated:
+	.string "Azumarill carried and still lost.$"
+
+Route109_SeashoreHouse_Text_ZoeyPostBattle:
+	.string "Klefki has too many keys and not\n"
+	.string "enough turns.$"
+
+Route109_SeashoreHouse_Text_VelIntro:
+	.string "Frogs, mushrooms and a ghost tea\n"
+	.string "set. Respect the vibes.$"
+
+Route109_SeashoreHouse_Text_VelDefeated:
+	.string "The vibes were not enough.$"
+
+Route109_SeashoreHouse_Text_VelPostBattle:
+	.string "Sinistcha was a ghost, not a drink.\n"
+	.string "Or both.$"
+
+Route109_SeashoreHouse_Text_MalcolmIntro:
+	.string "I drafted Dragonite. Obviously.\n"
+	.string "The rest is decoration.$"
+
+Route109_SeashoreHouse_Text_MalcolmDefeated:
+	.string "Dragonite did its best. Clodsire did\n"
+	.string "its best at doing nothing.$"
+
+Route109_SeashoreHouse_Text_MalcolmPostBattle:
+	.string "Avalugg is slow. Avalugg is also\n"
+	.string "an ice cube. Respect it.$"
+
+Route109_SeashoreHouse_Text_AdamIntro:
+	.string "Sand, steel and a hedgehog that\n"
+	.string "bites back. Try me.$"
+
+Route109_SeashoreHouse_Text_AdamDefeated:
+	.string "Quagsire never panics. Quagsire\n"
+	.string "was also not there.$"
+
+Route109_SeashoreHouse_Text_AdamPostBattle:
+	.string "Togedemaru deserves a better\n"
+	.string "draft position.$"
