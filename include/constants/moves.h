@@ -1026,8 +1026,9 @@ enum __attribute__((packed)) Move
     MOVE_MONGOOSE_BITE = 965,
     MOVE_CHIMAERA_SHOT = 966,
     MOVE_TAME_BEAST = 967,
+    MOVE_HAMMER_OF_JUSTICE = 968,
 
-    MOVES_COUNT = MOVE_TAME_BEAST + 1, // includes custom moves (was MOVES_COUNT_GEN9)
+    MOVES_COUNT = MOVE_HAMMER_OF_JUSTICE + 1, // includes custom moves (was MOVES_COUNT_GEN9)
 
     // Z Moves
     FIRST_Z_MOVE = MOVES_COUNT,
