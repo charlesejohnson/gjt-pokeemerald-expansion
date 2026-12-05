@@ -2,6 +2,11 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.93 (2026-12-05)
+- Blood Death Knight now learns Blood Boil at level 14 (it was in no learnset). Blood Boil stays Dark special 35 power, both foes, plague effect.
+- Moonfire stays at 20 power by decision (always-burn is strong); the design note saying 40 is superseded.
+- Judgement's sleep bonus (Seal of Command, target asleep) left as is: seal ids are 1 Light, 2 Command, 3 Justice, and it is unclear whether the bonus was meant for Justice. Decide before promoting seals.
+
 ## v0.1.92 (2026-12-05)
 - Beating all ten Draft League friends now awards 5 each of HP Up, Protein, Iron, Calcium, Zinc and Carbos instead of the 6 Soda Pops (Soda Pop is still sold by Mr. Sea afterwards). Reward only fires if the bag has room for all six stacks; otherwise he holds them until you come back.
 
