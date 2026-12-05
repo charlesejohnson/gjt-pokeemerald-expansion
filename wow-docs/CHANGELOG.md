@@ -2,6 +2,9 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.95 (2026-12-05)
+- Fishing: the reel-in window after a bite is now about 2 seconds (120/110/100 frames for Old/Good/Super Rod, was 36/33/30), so it works on fast-forward.
+
 ## v0.1.94 (2026-12-05)
 - New move Hammer of Justice (id 968): Fairy status, 100% accuracy, 2 PP, puts the target to sleep (Hypnosis rules, Magic Coat affected). All four Paladin learnsets get it at level 30. Reuses the Hypnosis animation. MOVES_COUNT is now 969.
 
