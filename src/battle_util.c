@@ -9801,10 +9801,8 @@ bool32 MoveEffectIsGuaranteed(enum BattlerId battler, enum Ability battlerAbilit
 
 bool32 IsGen6ExpShareEnabled(void)
 {
-    if (I_EXP_SHARE_FLAG <= TEMP_FLAGS_END)
-        return FALSE;
-
-    return FlagGet(I_EXP_SHARE_FLAG);
+    // GJT: Quality of Life mode = whole party shares Exp. Adventure = only held Exp. Share / participants.
+    return FlagGet(FLAG_GJT_QOL_MODE);
 }
 
 bool32 MoveHasAdditionalEffect(enum Move move, enum MoveEffect moveEffect)

@@ -1705,6 +1705,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/scripts/flash.inc"
 	.include "data/scripts/players_house.inc"
 	.include "data/scripts/gjt_test_warp.inc"
+	.include "data/scripts/gjt_mode.inc"
 	.include "data/scripts/gjt_relearner.inc"
 	.include "data/scripts/gjt_azerite.inc"
 	.include "data/scripts/gjt_birch_azerite.inc"
