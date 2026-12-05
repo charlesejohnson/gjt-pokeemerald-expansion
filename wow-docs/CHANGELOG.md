@@ -2,6 +2,9 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.92 (2026-12-05)
+- Beating all ten Draft League friends now awards 5 each of HP Up, Protein, Iron, Calcium, Zinc and Carbos instead of the 6 Soda Pops (Soda Pop is still sold by Mr. Sea afterwards). Reward only fires if the bag has room for all six stacks; otherwise he holds them until you come back.
+
 ## v0.1.91 (2026-12-05)
 - All ten Draft League friends now drop an Azerite Sliver on their first defeat (added to the possessed list via wow-tools/gen_possessed_trainers.py; reverses the v0.1.90 exclusion).
 

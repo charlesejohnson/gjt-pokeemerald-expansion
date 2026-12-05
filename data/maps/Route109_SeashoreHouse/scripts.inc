@@ -24,8 +24,24 @@ Route109_SeashoreHouse_EventScript_AlreadyGaveIntroduction::
 
 Route109_SeashoreHouse_EventScript_DefeatedTrainers::
 	msgbox Route109_SeashoreHouse_Text_TakeTheseSodaPopBottles, MSGBOX_DEFAULT
-	giveitem ITEM_SODA_POP, 6
+	checkitemspace ITEM_HP_UP, 5
 	goto_if_eq VAR_RESULT, FALSE, Route109_SeashoreHouse_EventScript_BagFull
+	checkitemspace ITEM_PROTEIN, 5
+	goto_if_eq VAR_RESULT, FALSE, Route109_SeashoreHouse_EventScript_BagFull
+	checkitemspace ITEM_IRON, 5
+	goto_if_eq VAR_RESULT, FALSE, Route109_SeashoreHouse_EventScript_BagFull
+	checkitemspace ITEM_CALCIUM, 5
+	goto_if_eq VAR_RESULT, FALSE, Route109_SeashoreHouse_EventScript_BagFull
+	checkitemspace ITEM_ZINC, 5
+	goto_if_eq VAR_RESULT, FALSE, Route109_SeashoreHouse_EventScript_BagFull
+	checkitemspace ITEM_CARBOS, 5
+	goto_if_eq VAR_RESULT, FALSE, Route109_SeashoreHouse_EventScript_BagFull
+	giveitem ITEM_HP_UP, 5
+	giveitem ITEM_PROTEIN, 5
+	giveitem ITEM_IRON, 5
+	giveitem ITEM_CALCIUM, 5
+	giveitem ITEM_ZINC, 5
+	giveitem ITEM_CARBOS, 5
 	setflag FLAG_RECEIVED_6_SODA_POP
 	release
 	end
@@ -159,12 +175,11 @@ Route109_SeashoreHouse_Text_ShowMeSomeHotMatches:
 	.string "that reason alone!$"
 
 Route109_SeashoreHouse_Text_TakeTheseSodaPopBottles:
-	.string "You're scorching hot!\n"
-	.string "Those battles blazed!\l"
-	.string "I'm more than just satisfied!\p"
-	.string "As thanks for showing me your hot\n"
-	.string "streak, I want you to take these.\p"
-	.string "It's half a dozen bottles of SODA POP!$"
+	.string "You beat the whole DRAFT LEAGUE!\n"
+	.string "Those battles blazed!\p"
+	.string "As thanks for the show, take these.\n"
+	.string "Five of every VITAMIN, for your\l"
+	.string "POKéMON to grow up big and strong!$"
 
 Route109_SeashoreHouse_Text_BagFull:
 	.string "Oh, but hey, your BAG's jammed full.\n"
