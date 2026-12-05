@@ -2,6 +2,9 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.96 (2026-12-05)
+- Druid Bear Form had no usable moves until Guardian-only levels 18-28. Maul (Rock 70, spends 3 rage) is now learned at level 10 and Mangle (Rock 45, +2 rage) at level 12 by every Druid spec, so Bear Form is playable right away. Guardian's own Maul 18 and Mangle 28 entries were removed. Vine Whip stays allowed in Bear Form.
+
 ## v0.1.95 (2026-12-05)
 - Fishing: the reel-in window after a bite is now about 2 seconds (120/110/100 frames for Old/Good/Super Rod, was 36/33/30), so it works on fast-forward.
 
