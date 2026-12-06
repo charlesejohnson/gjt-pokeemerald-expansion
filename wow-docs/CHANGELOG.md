@@ -2,6 +2,11 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.104 (2026-12-06)
+- Druid forms audit. Cat Form had the same empty-moves problem Bear Form did (only Feral learned Rake/Shred). All five Druids now learn Rake at 18 and Shred at 20, usable only in Cat Form (they never take a base move slot).
+- Safety net: any Druid form that would otherwise have zero moves (Tree Form before Rejuvenation at 14, Owlkin before Wrath at 6, etc.) now fills with the already-learned moves that form is allowed to use (Moonfire, Vine Whip, Leech Seed, Growl...).
+- Teaching moves to a form was already restricted to that form's allowed list.
+
 ## v0.1.103 (2026-12-06)
 - Test NPC: new teleport "CALVIN (TRAINER TEST)" to Route 102 in front of Calvin, for checking the no-register trainer flow.
 

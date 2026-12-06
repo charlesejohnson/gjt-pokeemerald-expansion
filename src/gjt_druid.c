@@ -167,6 +167,30 @@ static void AutoFill(struct Pokemon *mon, struct DruidLoadout *entry)
             }
         }
     }
+
+    // A form with nothing at all (e.g. Tree Form before Rejuvenation) borrows the learned moves that form may use.
+    for (u32 f = 1; f <= DRUID_FORM_COUNT; f++)
+    {
+        u32 filled = 0;
+        u32 s;
+
+        for (s = 0; s < DRUID_FORM_SLOTS; s++)
+        {
+            if (entry->moves[f - 1][s] != MOVE_NONE)
+                filled++;
+        }
+        if (filled != 0)
+            continue;
+        s = 0;
+        for (u32 i = 0; learnset[i].move != LEVEL_UP_MOVE_END && s < DRUID_FORM_SLOTS; i++)
+        {
+            if (learnset[i].level == 0 || learnset[i].level > level || !IsMoveAllowedInDruidForm(learnset[i].move, f))
+                continue;
+            entry->moves[f - 1][s] = learnset[i].move;
+            entry->pp[f - 1][s] = DRUID_PP_FULL;
+            s++;
+        }
+    }
 }
 
 static struct Pokemon *GetMonOfBattler(enum BattlerId battler)
