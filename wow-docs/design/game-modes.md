@@ -6,8 +6,7 @@ Chosen once on first entering the player's house (data/scripts/gjt_mode.inc). Fl
 |---|---|---|
 | Exp | only battlers (+ held Exp. Share) | whole party (IsGen6ExpShareEnabled returns the flag) |
 | Exp. Share | regular held item | regular held item (redundant) |
-| Rare Candy | normal | infinite (done v0.1.99) |
-| Repel | normal | infinite (done v0.1.99) |
-| Move relearning | Fallarbor tutor, 1000 yen per move (done v0.1.99) | free (Fallarbor tutor, free) |
+| Rare Candy / Repel | normal items | plus key items Infinite Candy and Infinite Repel (toggle, FLAG_GJT_INFINITE_REPEL 0x31) |
+| Move Relearner | key item, free, everyone | same |
 
-Stages: 1 flag+prompt+Exp (done v0.1.98), 2 infinite candy/repel, 3 paid relearner NPC.
+Implemented v0.1.98 to v0.1.100.

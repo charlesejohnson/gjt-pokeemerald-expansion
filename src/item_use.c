@@ -272,6 +272,34 @@ void ItemUseOutOfBattle_ExpShare(u8 taskId)
 #endif
 }
 
+static const u8 sText_InfiniteRepelOn[] = _("The Infinite Repel is on.{PAUSE_UNTIL_PRESS}");
+static const u8 sText_InfiniteRepelOff[] = _("The Infinite Repel is off.{PAUSE_UNTIL_PRESS}");
+
+// GJT: toggles a permanent Repel (held at 250 steps and never counted down, see UpdateRepelCounter).
+void ItemUseOutOfBattle_InfiniteRepel(u8 taskId)
+{
+    const u8 *msg;
+
+    if (FlagGet(FLAG_GJT_INFINITE_REPEL))
+    {
+        FlagClear(FLAG_GJT_INFINITE_REPEL);
+        VarSet(VAR_REPEL_STEP_COUNT, 0);
+        PlaySE(SE_PC_OFF);
+        msg = sText_InfiniteRepelOff;
+    }
+    else
+    {
+        FlagSet(FLAG_GJT_INFINITE_REPEL);
+        VarSet(VAR_REPEL_STEP_COUNT, 250);
+        PlaySE(SE_EXP_MAX);
+        msg = sText_InfiniteRepelOn;
+    }
+    if (!gTasks[taskId].data[2])
+        DisplayItemMessageOnField(taskId, msg, Task_CloseCantUseKeyItemMessage);
+    else
+        DisplayItemMessage(taskId, FONT_NORMAL, msg, CloseItemMessage);
+}
+
 void ItemUseOutOfBattle_Bike(u8 taskId)
 {
     s16 *data = gTasks[taskId].data;

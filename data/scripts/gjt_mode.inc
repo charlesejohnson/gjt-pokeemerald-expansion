@@ -16,6 +16,8 @@ GJT_Mode_EventScript_Choose::
 
 GJT_Mode_EventScript_QoL::
 	setflag FLAG_GJT_QOL_MODE
+	additem ITEM_INFINITE_CANDY
+	additem ITEM_INFINITE_REPEL
 	msgbox GJT_Mode_Text_ChoseQoL, MSGBOX_DEFAULT
 	return
 
@@ -28,12 +30,10 @@ GJT_Mode_Text_Intro:
 	.string "Before you settle in...\n"
 	.string "how do you want to play?\p"
 	.string "ADVENTURE: only Pokémon that battle\n"
-	.string "earn Exp. Relearning moves costs\l"
-	.string "money. A tougher road.\p"
+	.string "earn Exp. A tougher road.\p"
 	.string "QUALITY OF LIFE: the whole party\n"
-	.string "shares Exp., Rare Candies and\l"
-	.string "Repels never run out, relearning\l"
-	.string "moves is free.$"
+	.string "shares Exp., plus you get an\l"
+	.string "Infinite Candy and Infinite Repel.$"
 
 GJT_Mode_Text_Which:
 	.string "Which will it be?$"

@@ -2,6 +2,10 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.100 (2026-12-06)
+- Modes rework per feedback: the Move Relearner key item stays for everyone, Fallarbor tutor back to Heart Scale, nothing is paid. Regular Rare Candy/Repel are normal again.
+- New QoL key items (given when you pick Quality of Life): Infinite Candy (a Rare Candy that never runs out, still respects the level cap) and Infinite Repel (use it to toggle a permanent Repel; flag 0x31).
+
 ## v0.1.99 (2026-12-05)
 - Game modes, stages 2-3. QoL: Rare Candy, Repel, Super Repel and Max Repel never get used up (RemoveBagItem skips them; tossing/selling still removes so no infinite money). Adventure: the Fallarbor move tutor now charges 1000 yen instead of a Heart Scale; in QoL he teaches for free.
 

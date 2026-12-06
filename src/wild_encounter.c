@@ -1041,6 +1041,12 @@ bool8 UpdateRepelCounter(void)
     if (InUnionRoom() == TRUE)
         return FALSE;
 
+    if (FlagGet(FLAG_GJT_INFINITE_REPEL))
+    {
+        VarSet(VAR_REPEL_STEP_COUNT, 250);
+        return FALSE;
+    }
+
     if (steps != 0)
     {
         steps--;
