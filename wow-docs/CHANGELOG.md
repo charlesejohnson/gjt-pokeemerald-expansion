@@ -2,6 +2,9 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.101 (2026-12-06)
+- Roxanne prep, fossil reward: after you save the Devon researcher in Petalburg Woods he tells you to visit him in the Devon Corp lobby (Rustboro). He waits there (east side, row below the entrance aisle) and lets you pick ONE level-8 fossil Pokemon: Anorith or Kabuto (Battle Armor, crit-immune), Shieldon, or Cranidos (Rock). Flag FLAG_GJT_GOT_FOSSIL_MON (0x32). Before the rescue he just says he's waiting for a colleague.
+
 ## v0.1.100 (2026-12-06)
 - Modes rework per feedback: the Move Relearner key item stays for everyone, Fallarbor tutor back to Heart Scale, nothing is paid. Regular Rare Candy/Repel are normal again.
 - New QoL key items (given when you pick Quality of Life): Infinite Candy (a Rare Candy that never runs out, still respects the level cap) and Infinite Repel (use it to toggle a permanent Repel; flag 0x31).

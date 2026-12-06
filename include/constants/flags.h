@@ -69,7 +69,7 @@
 #define FLAG_HIDE_CHAMPIONS_ROOM_STEVEN    0x2F // GJT: freed Steven in the Champion room (was FLAG_UNUSED_0x02F)
 #define FLAG_GJT_QOL_MODE    0x30 // GJT: set = Quality of Life mode, clear = Adventure mode
 #define FLAG_GJT_INFINITE_REPEL 0x31 // GJT: Infinite Repel key item is switched on
-#define FLAG_UNUSED_0x032    0x32 // Unused Flag
+#define FLAG_GJT_GOT_FOSSIL_MON 0x32 // GJT: took a fossil Pokemon from the Devon researcher
 #define FLAG_UNUSED_0x033    0x33 // Unused Flag
 #define FLAG_UNUSED_0x034    0x34 // Unused Flag
 #define FLAG_UNUSED_0x035    0x35 // Unused Flag

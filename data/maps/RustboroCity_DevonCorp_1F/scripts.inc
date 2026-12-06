@@ -142,3 +142,116 @@ RustboroCity_DevonCorp_1F_Text_ProductDisplay:
 	.string "tools for POKéMON TRAINERS, including\l"
 	.string "POKé BALLS and POKéNAV systems.”$"
 
+
+RustboroCity_DevonCorp_1F_EventScript_FossilResearcher::
+	lock
+	faceplayer
+	goto_if_set FLAG_GJT_GOT_FOSSIL_MON, RustboroCity_DevonCorp_1F_EventScript_FossilAlreadyGave
+	compare VAR_PETALBURG_WOODS_STATE, 1
+	goto_if_ne RustboroCity_DevonCorp_1F_EventScript_FossilNotYet
+	msgbox RustboroCity_DevonCorp_1F_Text_FossilThere, MSGBOX_DEFAULT
+	message RustboroCity_DevonCorp_1F_Text_FossilPick
+	waitmessage
+	dynmultipush RustboroCity_DevonCorp_1F_Text_Anorith, 0
+	dynmultipush RustboroCity_DevonCorp_1F_Text_Kabuto, 1
+	dynmultipush RustboroCity_DevonCorp_1F_Text_Shieldon, 2
+	dynmultipush RustboroCity_DevonCorp_1F_Text_Cranidos, 3
+	dynmultipush RustboroCity_DevonCorp_1F_Text_NotNow, 4
+	dynmultistack 0, 0, FALSE, 5, 0, 0, DYN_MULTICHOICE_CB_NONE
+	switch VAR_RESULT
+	case 0, RustboroCity_DevonCorp_1F_EventScript_GiveAnorith
+	case 1, RustboroCity_DevonCorp_1F_EventScript_GiveKabuto
+	case 2, RustboroCity_DevonCorp_1F_EventScript_GiveShieldon
+	case 3, RustboroCity_DevonCorp_1F_EventScript_GiveCranidos
+	msgbox RustboroCity_DevonCorp_1F_Text_FossilLater, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_DevonCorp_1F_EventScript_GiveAnorith::
+	givemon SPECIES_ANORITH, 8
+	goto_if_eq VAR_RESULT, MON_CANT_GIVE, Common_EventScript_NoMoreRoomForPokemon
+	bufferspeciesname STR_VAR_1, SPECIES_ANORITH
+	goto RustboroCity_DevonCorp_1F_EventScript_FossilGiven
+	end
+
+RustboroCity_DevonCorp_1F_EventScript_GiveKabuto::
+	givemon SPECIES_KABUTO, 8
+	goto_if_eq VAR_RESULT, MON_CANT_GIVE, Common_EventScript_NoMoreRoomForPokemon
+	bufferspeciesname STR_VAR_1, SPECIES_KABUTO
+	goto RustboroCity_DevonCorp_1F_EventScript_FossilGiven
+	end
+
+RustboroCity_DevonCorp_1F_EventScript_GiveShieldon::
+	givemon SPECIES_SHIELDON, 8
+	goto_if_eq VAR_RESULT, MON_CANT_GIVE, Common_EventScript_NoMoreRoomForPokemon
+	bufferspeciesname STR_VAR_1, SPECIES_SHIELDON
+	goto RustboroCity_DevonCorp_1F_EventScript_FossilGiven
+	end
+
+RustboroCity_DevonCorp_1F_EventScript_GiveCranidos::
+	givemon SPECIES_CRANIDOS, 8
+	goto_if_eq VAR_RESULT, MON_CANT_GIVE, Common_EventScript_NoMoreRoomForPokemon
+	bufferspeciesname STR_VAR_1, SPECIES_CRANIDOS
+	goto RustboroCity_DevonCorp_1F_EventScript_FossilGiven
+	end
+
+RustboroCity_DevonCorp_1F_EventScript_FossilGiven::
+	setflag FLAG_GJT_GOT_FOSSIL_MON
+	playfanfare MUS_OBTAIN_ITEM
+	msgbox RustboroCity_DevonCorp_1F_Text_FossilGot, MSGBOX_DEFAULT
+	waitfanfare
+	release
+	end
+
+RustboroCity_DevonCorp_1F_EventScript_FossilNotYet::
+	msgbox RustboroCity_DevonCorp_1F_Text_FossilNotYet, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_DevonCorp_1F_EventScript_FossilAlreadyGave::
+	msgbox RustboroCity_DevonCorp_1F_Text_FossilAlreadyGave, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_DevonCorp_1F_Text_FossilThere:
+	.string "You made it! Thanks again for the\n"
+	.string "rescue in PETALBURG WOODS.\p"
+	.string "Our lab revived a few ancient\n"
+	.string "POKéMON from fossils. Please pick\l"
+	.string "one. Think of it as a thank you.$"
+
+RustboroCity_DevonCorp_1F_Text_FossilPick:
+	.string "Which one would you like?$"
+
+RustboroCity_DevonCorp_1F_Text_Anorith:
+	.string "Anorith$"
+
+RustboroCity_DevonCorp_1F_Text_Kabuto:
+	.string "Kabuto$"
+
+RustboroCity_DevonCorp_1F_Text_Shieldon:
+	.string "Shieldon$"
+
+RustboroCity_DevonCorp_1F_Text_Cranidos:
+	.string "Cranidos$"
+
+RustboroCity_DevonCorp_1F_Text_NotNow:
+	.string "Not now$"
+
+RustboroCity_DevonCorp_1F_Text_FossilLater:
+	.string "Take your time. They're not\n"
+	.string "going anywhere. Literally.$"
+
+RustboroCity_DevonCorp_1F_Text_FossilGot:
+	.string "{PLAYER} received {STR_VAR_1}!\p"
+	.string "Take good care of it. It's been\n"
+	.string "asleep for a very long time.$"
+
+RustboroCity_DevonCorp_1F_Text_FossilNotYet:
+	.string "I'm waiting for a colleague who got\n"
+	.string "held up on the way here.\p"
+	.string "He's... a bit scatterbrained.$"
+
+RustboroCity_DevonCorp_1F_Text_FossilAlreadyGave:
+	.string "Enjoying your fossil POKéMON?\n"
+	.string "Ancient and adorable.$"

@@ -99,6 +99,7 @@ PetalburgWoods_EventScript_BagFull::
 	end
 
 PetalburgWoods_EventScript_DevonResearcherFinish::
+	msgbox PetalburgWoods_Text_ComeSeeMeAtDevon, MSGBOX_DEFAULT
 	msgbox PetalburgWoods_Text_TeamAquaAfterSomethingInRustboro, MSGBOX_DEFAULT
 	applymovement LOCALID_PETALBURG_WOODS_DEVON_EMPLOYEE, PetalburgWoods_Movement_DevonResearcherStartExit
 	waitmovement 0
@@ -366,6 +367,12 @@ PetalburgWoods_Text_ThatWasAwfullyClose:
 	.string "these important papers.\p"
 	.string "I know, I'll give you a GREAT BALL as\n"
 	.string "my thanks!$"
+
+PetalburgWoods_Text_ComeSeeMeAtDevon:
+	.string "A GREAT BALL hardly covers it!\p"
+	.string "Come see me at the DEVON CORP. lobby\n"
+	.string "in RUSTBORO. I'll have a proper\l"
+	.string "reward waiting for you!$"
 
 PetalburgWoods_Text_TeamAquaAfterSomethingInRustboro:
 	.string "Didn't that TEAM AQUA idiot say\n"
