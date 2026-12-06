@@ -2,6 +2,10 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.102 (2026-12-06)
+- Name policy: only STEVEN himself (his speaker labels, "My name is TONY", his letter signature and his trainer name) and the Aqua/Magma/draft friends call him TONY. Everyone else (Wallace and Mr. Stone calls, Devon/Dewford/Mossdeep/Granite Cave/Fortree NPCs, the Hall of Fame readout, his rock-collection sign) says STEVEN again.
+- Pokenav: regular trainers no longer offer to register (all 62 trainer scripts that did, plus the repeat-talk register prompts). Gym leaders and other important contacts are untouched. Side effect: regular trainers don't phone for rematches anymore.
+
 ## v0.1.101 (2026-12-06)
 - Roxanne prep, fossil reward: after you save the Devon researcher in Petalburg Woods he tells you to visit him in the Devon Corp lobby (Rustboro). He waits there (east side, row below the entrance aisle) and lets you pick ONE level-8 fossil Pokemon: Anorith or Kabuto (Battle Armor, crit-immune), Shieldon, or Cranidos (Rock). Flag FLAG_GJT_GOT_FOSSIL_MON (0x32). Before the rescue he just says he's waiting for a colleague.
 
