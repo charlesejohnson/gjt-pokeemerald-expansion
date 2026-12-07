@@ -2,6 +2,9 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.109 (2026-12-06)
+- TM47 is now Stone Edge instead of Steel Wing (swapped in tms_hms.h; teachable lists regenerate on build, 252 species can learn it). Tony's Granite Cave reward gives it and he calls Stone Edge his favorite move. Steel Wing is no longer a TM.
+
 ## v0.1.108 (2026-12-06)
 - Battle tents (Slateport, Verdanturf, Fallarbor): the 3-win prize is now one random vitamin (HP Up, Protein, Iron, Calcium, Zinc or Carbos) instead of Full Heal / Nest Ball / Hyper Potion.
 
