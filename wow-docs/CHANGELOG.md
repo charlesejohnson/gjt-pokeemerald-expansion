@@ -2,6 +2,9 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.118 (2026-12-07)
+- Mauville City rocks now use temporary flags (FLAG_TEMP_11 to 18): a smashed rock stays gone while you are in Mauville, including after a rock smash battle, and comes back the next time you enter the map (normal respawn). Replaces the permanent flags from v0.1.116 (0x34-0x3B are free again).
+
 ## v0.1.117 (2026-12-07)
 - Steve at Meteor Falls: levels lowered (now Pelipper 29, Poliwrath 29, Hariyama 30, Paladin Retribution 31) and a fourth Pokemon added (Poliwrath). Sam at Mt. Chimney already sits at the same tier (30-32, five Pokemon).
 

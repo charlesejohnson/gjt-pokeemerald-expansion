@@ -71,14 +71,14 @@
 #define FLAG_GJT_INFINITE_REPEL 0x31 // GJT: Infinite Repel key item is switched on
 #define FLAG_GJT_GOT_FOSSIL_MON 0x32 // GJT: took a fossil Pokemon from the Devon researcher
 #define FLAG_GJT_DOUBLES_MODE 0x33 // GJT: set = Doubles mode, every trainer with 2+ Pokemon fights as a double battle
-#define FLAG_GJT_MAUVILLE_ROCK_0    0x34 // GJT: Mauville City smashed rock 0 stays gone
-#define FLAG_GJT_MAUVILLE_ROCK_1    0x35 // GJT: Mauville City smashed rock 1 stays gone
-#define FLAG_GJT_MAUVILLE_ROCK_2    0x36 // GJT: Mauville City smashed rock 2 stays gone
-#define FLAG_GJT_MAUVILLE_ROCK_3    0x37 // GJT: Mauville City smashed rock 3 stays gone
-#define FLAG_GJT_MAUVILLE_ROCK_4    0x38 // GJT: Mauville City smashed rock 4 stays gone
-#define FLAG_GJT_MAUVILLE_ROCK_5    0x39 // GJT: Mauville City smashed rock 5 stays gone
-#define FLAG_GJT_MAUVILLE_ROCK_6    0x3A // GJT: Mauville City smashed rock 6 stays gone
-#define FLAG_GJT_MAUVILLE_ROCK_7    0x3B // GJT: Mauville City smashed rock 7 stays gone
+#define FLAG_UNUSED_0x034    0x34 // Unused Flag
+#define FLAG_UNUSED_0x035    0x35 // Unused Flag
+#define FLAG_UNUSED_0x036    0x36 // Unused Flag
+#define FLAG_UNUSED_0x037    0x37 // Unused Flag
+#define FLAG_UNUSED_0x038    0x38 // Unused Flag
+#define FLAG_UNUSED_0x039    0x39 // Unused Flag
+#define FLAG_UNUSED_0x03A    0x3A // Unused Flag
+#define FLAG_UNUSED_0x03B    0x3B // Unused Flag
 #define FLAG_GJT_HIDE_LAVARIDGE_STAGHELM 0x3C // GJT: Staghelm defeated, leaves the corridor to Ragnaros
 #define FLAG_UNUSED_0x03D    0x3D // Unused Flag
 #define FLAG_UNUSED_0x03E    0x3E // Unused Flag
