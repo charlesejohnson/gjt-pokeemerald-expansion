@@ -260,34 +260,39 @@ MeteorFalls_1F_1R_Text_BeSeeingYouTeamAqua:
 	.string "AQUA dingbats!$"
 
 MeteorFalls_1F_1R_Text_ArchieSeenYouBefore:
-	.string "ED: Didn't I see you before?\n"
+	.string "STEVE: Hey, didn't I see you before?\n"
 	.string "At SLATEPORT's MUSEUM?\p"
-	.string "Ah, so your name is {PLAYER}.\p"
-	.string "At the time, I thought you were one\n"
-	.string "of TEAM MAGMA's goons.\p"
-	.string "Humph…\n"
-	.string "You're one odd kid.\p"
-	.string "TEAM MAGMA is a dangerous group of\n"
-	.string "total fanatics.\p"
-	.string "They engage in destruction, claiming\n"
-	.string "to expand the land mass.\p"
-	.string "They are the rivals to us,\n"
-	.string "the sea-loving TEAM AQUA!$"
+	.string "{PLAYER}, right? Yeah.\n"
+	.string "I thought you were one of MAGMA's\l"
+	.string "goons.\p"
+	.string "Turns out you're just some kid who\n"
+	.string "keeps showing up. Respect.\p"
+	.string "But listen. TEAM MAGMA is a bunch of\n"
+	.string "weed-brained lunatics.\p"
+	.string "They wanna make MORE land and cook\n"
+	.string "the planet doing it.\p"
+	.string "Us? We're TEAM AQUA. We like the\n"
+	.string "sea, the rain, and a drizzle on\l"
+	.string "the grill. Not complicated.$"
+
 
 MeteorFalls_1F_1R_Text_BossWeShouldChaseMagma:
 	.string "BOSS, we should give chase to\n"
 	.string "TEAM MAGMA…$"
 
 MeteorFalls_1F_1R_Text_ArchieYesNoTellingWhatMagmaWillDo:
-	.string "ED: Yes, yes, we must!\n"
-	.string "We've got to hurry.\p"
-	.string "There's no telling what TEAM MAGMA\n"
-	.string "will do at MT. CHIMNEY!$"
+	.string "STEVE: Yeah, yeah, we gotta go!\n"
+	.string "The boys have been standing around\l"
+	.string "for twenty minutes.\p"
+	.string "No telling what MAGMA will do at\n"
+	.string "MT. CHIMNEY. Probably set their own\l"
+	.string "cheeks on fire.$"
 
 MeteorFalls_1F_1R_Text_ArchieFarewell:
-	.string "ED: {PLAYER}, you should keep\n"
-	.string "an eye out for TEAM MAGMA, too.\p"
-	.string "Farewell!$"
+	.string "STEVE: {PLAYER}, keep an eye out for\n"
+	.string "TEAM MAGMA, too.\p"
+	.string "If they torch the place, I'm not\n"
+	.string "cleaning it up. Cheers!$"
 
 MeteorFalls_1F_1R_Text_MeetProfCozmo:
 	.string "I… I'm COZMO…\n"
@@ -310,5 +315,5 @@ MeteorFalls_1F_1R_Text_WhatsTeamMagmaDoingAtMtChimney:
 	.string "METEORITE at MT. CHIMNEY?$"
 
 MeteorFalls_1F_1R_Text_ArchieDefeat:
-	.string "ED: Hmm…\n"
-	.string "You really are one odd kid.$"
+	.string "STEVE: Huh. Not bad.\n"
+	.string "You hit like a cold shower, kid.$"

@@ -1587,24 +1587,24 @@ SootopolisCity_Text_AfterAllOurScheming:
 	.string "Fuhahaha…$"
 
 SootopolisCity_Text_KyogreCalmDown:
-	.string "ED: KYOGRE! What's wrong?!\n"
+	.string "STEVE: KYOGRE! Buddy! What's wrong?!\n"
 	.string "Look over here! It's the RED ORB!\l"
-	.string "Calm down! KYOGRE!\p"
-	.string "… … … … … …\n"
-	.string "… … … … … …\p"
-	.string "It's no good!\n"
-	.string "It's not responding at all!$"
+	.string "Chill! Sit! KYOGRE!\p"
+	.string "... ... ... ... ... ...\n"
+	.string "... ... ... ... ... ...\p"
+	.string "It's not working!\n"
+	.string "It's not listening at all!$"
 
 SootopolisCity_Text_TryingMeaninglessToPokemon:
-	.string "ED: KYOGRE and GROUDON both\n"
-	.string "flew off to who knows where.\p"
-	.string "The weather in HOENN has returned\n"
-	.string "to its normal state…\p"
-	.string "Haha…\n"
-	.string "Hahaha…\p"
-	.string "Maybe what we were trying to do was\n"
-	.string "something small, even meaningless,\l"
-	.string "to POKéMON…$"
+	.string "STEVE: KYOGRE and GROUDON both took\n"
+	.string "off to who knows where.\p"
+	.string "The weather in HOENN's back to\n"
+	.string "normal...\p"
+	.string "Ha...\n"
+	.string "Hahaha...\p"
+	.string "Maybe what we were doing was small.\n"
+	.string "Maybe meaningless to POKéMON...\p"
+	.string "...I need a drink.$"
 
 SootopolisCity_Text_InvolvedWithCrisisComeWithMe:
 	.string "TONY: Those POKéMON fighting…\n"
@@ -1653,7 +1653,7 @@ SootopolisCity_Text_SoThatsRayquaza:
 
 SootopolisCity_Text_MaxieArchieLeft:
 	.string "TONY: It looks like both SAM and\n"
-	.string "ED have gone away somewhere.\p"
+	.string "STEVE have gone away somewhere.\p"
 	.string "Perhaps they've gone to MT. PYRE to\n"
 	.string "return those ORBS…$"
 

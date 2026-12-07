@@ -725,7 +725,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MATT ===
-Name: MATT
+Name: ED
 Class: Aqua Admin
 Pic: Aqua Admin M
 Gender: Male
@@ -734,16 +734,22 @@ Items: Super Potion
 Double Battle: No
 AI: Basic Trainer
 
-Mightyena
+Pelipper
+Level: 33
+Ability: Drizzle
+IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+
+Monk Brewmaster
 Level: 34
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
-Golbat
+Barraskewda
 Level: 34
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Sharpedo
+Wartortle
 Level: 34
+Ability: Rain Dish
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_ZANDER ===
@@ -812,7 +818,7 @@ Level: 37
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_ARCHIE ===
-Name: ED
+Name: STEVE
 Class: Aqua Leader
 Pic: Aqua Leader Archie
 Gender: Male
@@ -826,25 +832,24 @@ Level: 41
 Ability: Drizzle
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-Kingdra
+Poliwrath
 Level: 42
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-Barraskewda
+Hariyama
 Level: 42
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-Monk Brewmaster
-Level: 42
+Conkeldurr
+Level: 43
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-Blastoise
+Paladin Retribution
 Level: 44
-Ability: Rain Dish
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_ARCHIE_SLATEPORT ===
-Name: ED
+Name: STEVE
 Class: Aqua Leader
 Pic: Aqua Leader Archie
 Gender: Male
@@ -853,18 +858,21 @@ Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer
 
+Makuhita
+Level: 25
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+
 Pelipper
 Level: 25
 Ability: Drizzle
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-Wartortle
+Paladin Retribution
 Level: 27
-Ability: Rain Dish
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_ARCHIE_METEOR_FALLS ===
-Name: ED
+Name: STEVE
 Class: Aqua Leader
 Pic: Aqua Leader Archie
 Gender: Male
@@ -878,13 +886,12 @@ Level: 31
 Ability: Drizzle
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-Barraskewda
+Hariyama
 Level: 32
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-Wartortle
+Paladin Retribution
 Level: 34
-Ability: Rain Dish
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_LEAH ===

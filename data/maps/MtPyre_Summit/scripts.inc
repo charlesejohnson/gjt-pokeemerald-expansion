@@ -482,14 +482,14 @@ MtPyre_Summit_Text_Grunt4PostBattle:
 	.string "with us members and our leader.$"
 
 MtPyre_Summit_Text_ArchieWeGotTheOrbLetsGo:
-	.string "ED: TEAM MAGMA's SAM got ahead\n"
-	.string "of us, but we also got what we wanted.\p"
-	.string "The RED ORB preserved at MT. PYRE…\n"
-	.string "I, ED, now have it in my possession!\p"
-	.string "Fufufu… Now we can bring our ultimate\n"
-	.string "objective to fruition!\p"
-	.string "Okay, TEAM!\n"
-	.string "We're pulling out!$"
+	.string "STEVE: TEAM MAGMA's SAM got there\n"
+	.string "first, but we got what we came for.\p"
+	.string "The RED ORB from MT. PYRE...\n"
+	.string "I've got it right here! Me! STEVE!\p"
+	.string "Hehehe... Now we can do the big\n"
+	.string "thing. Rain, right? It's rain.\p"
+	.string "Okay, TEAM! We're pulling out!\n"
+	.string "Tighten those cheeks, let's move!$"
 
 MtPyre_Summit_Text_BothOrbsTakenMagmaLeftThis:
 	.string "Oh, no…\n"

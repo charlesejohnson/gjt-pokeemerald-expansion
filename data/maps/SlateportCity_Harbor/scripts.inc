@@ -448,15 +448,17 @@ SlateportCity_Harbor_Text_SameThugsTriedToRobAtMuseum:
 	.string "the DEVON GOODS at the MUSEUM.$"
 
 SlateportCity_Harbor_Text_ArchieYouAgainHideoutInLilycove:
-	.string "ED: Oh?\n"
-	.string "Not you again…\p"
-	.string "You are tenacious to track us here,\n"
-	.string "that much I will give you.\p"
-	.string "But now…\n"
-	.string "No one can stop us! No one!\p"
-	.string "Or, will you follow us back to our\n"
-	.string "HIDEOUT in LILYCOVE CITY?\p"
-	.string "Fwahahahaha…$"
+	.string "STEVE: Oh, come ON.\n"
+	.string "You again?\p"
+	.string "You're like a wet sock, kid.\n"
+	.string "I just can't shake you off.\p"
+	.string "Fine! Nobody stops TEAM AQUA!\n"
+	.string "Nobody! Ever! ...Hehehe.\p"
+	.string "Or you can follow us back to the\n"
+	.string "HIDEOUT in LILYCOVE CITY. We got\l"
+	.string "a keg.\p"
+	.string "Fwahaha... no, I'm bad at the laugh.\n"
+	.string "Moving on.$"
 
 SlateportCity_Harbor_Text_CaptSternWhyStealMySubmarine:
 	.string "CAPT. STERN: Why…\p"
@@ -542,10 +544,12 @@ SlateportCity_Harbor_Text_ThisWillHelpResearch:
 	.string "This will help our research a lot!$"
 
 SlateportCity_Harbor_Text_ArchieDefeat:
-	.string "ED: Hmph…\n"
-	.string "The tide turned on me, just this once.$"
+	.string "STEVE: Ha! Okay. Okay!\n"
+	.string "You got me, kid. Tide turned\l"
+	.string "right in the cheeks.$"
 
 SlateportCity_Harbor_Text_ArchieAfterDefeat:
-	.string "ED: Fine, then.\p"
-	.string "Follow us if you dare.\n"
-	.string "Our HIDEOUT in LILYCOVE awaits.$"
+	.string "STEVE: Look, I gotta get back to the\n"
+	.string "boys before they break something.\p"
+	.string "LILYCOVE HIDEOUT. Come find us.\n"
+	.string "Bring snacks.$"

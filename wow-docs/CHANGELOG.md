@@ -2,6 +2,11 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.107 (2026-12-06)
+- Steve is the Aqua leader (casting fix): the three Archie battles (Slateport Harbor, Meteor Falls, Seafloor Cavern) and every Archie cutscene line are now STEVE, rewritten in his voice (super for work, drinks, "cheeks", weed-brained SAM, "I need a drink"). Sam's mentions of him say STEVE. First-draft lines for Charlie to edit; the museum lines were already his.
+- Steve's team (placeholder until Charlie picks): Makuhita, Pelipper (Drizzle), Paladin Retribution at Slateport; Pelipper, Hariyama, Paladin Retribution at Meteor Falls; Pelipper, Poliwrath, Hariyama, Conkeldurr, Paladin Retribution at the cavern.
+- Ed moves to the Aqua Hideout B2F admin slot (was MATT): Pelipper, Monk Brewmaster, Barraskewda, Wartortle, L33-34. His lines there are still the old Matt text.
+
 ## v0.1.106 (2026-12-06)
 - Draft League house: all ten drafters are now DOUBLE battles (generator and scripts; "need two Pokemon" text if you only have one). The girl outside and Mr. Sea explain it: draft league in town, doubles, level 50, level up first.
 - Brawly to Slateport level gap (the Aqua fight at Slateport Harbor is 25/27, the player arrives around the 19 cap): low in-between trainers raised: Ned 19, Elliot 18/15/18, Route 109 Chandler/Huey/Lola 21, Edmond/Hailey/Ricky 22. Dewford grass +6 (16-19), Slateport city grass was level 5 placeholder, now 18-20. Higher trainers (Routes 106-109 at 24-27) untouched. Slateport fight itself not toned down. Route 110 low trainers (14-16) not touched since they are after Slateport.

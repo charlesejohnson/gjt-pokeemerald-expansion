@@ -188,3 +188,6 @@ Trainer names and speaker tags are now **SAM** and **ED** (other characters' dia
 - Ed (rain): Seafloor Cavern L41-44 Pelipper (Drizzle), Kingdra, Barraskewda, Brew Monk, Blastoise (Rain Dish).
 - New Ed battles: Slateport Harbor (`TRAINER_ARCHIE_SLATEPORT`, Pelipper 25, Wartortle 27) and Meteor Falls (`TRAINER_ARCHIE_METEOR_FALLS`, Pelipper 31, Barraskewda 32, Wartortle 34). Trainer flag space has 7 spare ids left.
 - Ed's meta picks (Kingdra, Barraskewda) are my guesses. Swap them if he has real favorites. Arms Warrior and Retribution Paladin are for the final showdown.
+
+## Correction (2026-12-06): Steve is Archie
+Steve leads Team Aqua (all Archie battles and cutscenes, see v0.1.107). Ed is now the Aqua Hideout B2F admin (the old MATT slot, Brewmaster Monk, Blastoise-line rain team). Earlier tables above that say "Archie = Ed" and "Matt = Steve" are superseded. Draft Steve lines in the Archie scenes are Claude's, for Charlie to edit.

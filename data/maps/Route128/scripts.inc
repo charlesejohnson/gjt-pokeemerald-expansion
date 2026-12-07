@@ -242,9 +242,11 @@ Route128_EventScript_Carlee::
 	end
 
 Route128_Text_ArchieWhatHappened:
-	.string "ED: What happened…\n"
-	.string "What is this wretched scene…\p"
-	.string "Did I…make a horrible mistake?$"
+	.string "STEVE: What the... What is this?\n"
+	.string "This is not the cozy drizzle I\l"
+	.string "ordered.\p"
+	.string "Did I... screw up?\n"
+	.string "Like, bad?$"
 
 Route128_Text_ArchieIOnlyWanted:
 	.string "I…\n"
@@ -252,7 +254,7 @@ Route128_Text_ArchieIOnlyWanted:
 
 Route128_Text_MaxieDoYouUnderstandNow:
 	.string "SAM: Do you understand now,\n"
-	.string "ED?\p"
+	.string "STEVE?\p"
 	.string "Do you finally see how disastrous\n"
 	.string "your dream turned out to be?\p"
 	.string "We have to hurry! We have to do\n"
@@ -262,14 +264,14 @@ Route128_Text_MaxieDoYouUnderstandNow:
 Route128_Text_MaxieResposibilityFallsToArchieAndMe:
 	.string "SAM: {PLAYER}, don't say anything.\p"
 	.string "I know that I have no right to be\n"
-	.string "critical of ED…\p"
+	.string "critical of STEVE…\p"
 	.string "But the way things are now, I doubt\n"
 	.string "that we humans will be capable of\l"
 	.string "doing anything about it.\p"
 	.string "But neither can we stand by and\n"
 	.string "just watch helplessly.\p"
 	.string "The responsibility for putting an end\n"
-	.string "to this falls to ED and me…$"
+	.string "to this falls to STEVE and me…$"
 
 Route128_Text_MaxieThisDefiesBelief:
 	.string "SAM: This defies belief…\p"
