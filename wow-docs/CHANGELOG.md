@@ -2,6 +2,9 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.108 (2026-12-06)
+- Battle tents (Slateport, Verdanturf, Fallarbor): the 3-win prize is now one random vitamin (HP Up, Protein, Iron, Calcium, Zinc or Carbos) instead of Full Heal / Nest Ball / Hyper Potion.
+
 ## v0.1.107 (2026-12-06)
 - Steve is the Aqua leader (casting fix): the three Archie battles (Slateport Harbor, Meteor Falls, Seafloor Cavern) and every Archie cutscene line are now STEVE, rewritten in his voice (super for work, drinks, "cheeks", weed-brained SAM, "I need a drink"). Sam's mentions of him say STEVE. First-draft lines for Charlie to edit; the museum lines were already his.
 - Steve's team (placeholder until Charlie picks): Makuhita, Pelipper (Drizzle), Paladin Retribution at Slateport; Pelipper, Hariyama, Paladin Retribution at Meteor Falls; Pelipper, Poliwrath, Hariyama, Conkeldurr, Paladin Retribution at the cavern.
