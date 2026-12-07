@@ -1157,6 +1157,9 @@ static u32 GetActiveMatchCallTrainerId(u32 activeMatchCallId)
 */
 bool32 TryStartMatchCall(void)
 {
+    // GJT: no random incoming calls. Scripted calls (StartMatchCallFromScript) and calling from the Pokenav still work.
+    return FALSE;
+
     if (FlagGet(FLAG_HAS_MATCH_CALL)
         && UpdateMatchCallStepCounter()
         && UpdateMatchCallMinutesCounter()
