@@ -2,6 +2,10 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.112 (2026-12-07)
+- Linking Cord (trade evolutions) is now sold at Fortree Mart and Lilycove Dept Store 3F, 5,000 each.
+- Audit: 23 catchable species have an evolution item that is not obtainable anywhere (Charcadet armors, Ice/Dusk Stone, Razor Claw, Reaper Cloth, Electirizer, Magmarizer, Protector, Prism Scale, Sachet, Black Augurite, Peat Block, Galarica items, Applin apples). Pending a shop decision.
+
 ## v0.1.111 (2026-12-07)
 - Lei Shen lead Raikou moveset is now Snarl / Thunderbolt / Shock Wave / Protect (original set with Volt Switch swapped for Thunderbolt).
 
