@@ -39,6 +39,24 @@ ProfBirch_EventScript_RatePokedexOrRegister::
 	goto_if_unset FLAG_ENABLE_PROF_BIRCH_MATCH_CALL, EventScript_RegisterProfBirch
 
 ProfBirch_EventScript_AskRatePokedex::
+	random 4
+	switch VAR_RESULT
+	case 0, ProfBirch_EventScript_Flavor0
+	case 1, ProfBirch_EventScript_Flavor1
+	case 2, ProfBirch_EventScript_Flavor2
+	goto ProfBirch_EventScript_Flavor3
+ProfBirch_EventScript_Flavor0::
+	msgbox ProfBirch_Text_Flavor0, MSGBOX_DEFAULT
+	goto ProfBirch_EventScript_AskRatePokedex2
+ProfBirch_EventScript_Flavor1::
+	msgbox ProfBirch_Text_Flavor1, MSGBOX_DEFAULT
+	goto ProfBirch_EventScript_AskRatePokedex2
+ProfBirch_EventScript_Flavor2::
+	msgbox ProfBirch_Text_Flavor2, MSGBOX_DEFAULT
+	goto ProfBirch_EventScript_AskRatePokedex2
+ProfBirch_EventScript_Flavor3::
+	msgbox ProfBirch_Text_Flavor3, MSGBOX_DEFAULT
+ProfBirch_EventScript_AskRatePokedex2::
 	msgbox gBirchDexRatingText_AreYouCurious, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, ProfBirch_EventScript_DeclineRating
 	call ProfBirch_EventScript_RatePokedex
@@ -76,3 +94,30 @@ ProfBirch_EventScript_RatePokedex::
 	buffernumberstring STR_VAR_2, VAR_0x8009  @ Num National caught
 	msgbox gBirchDexRatingText_OnANationwideBasis, MSGBOX_DEFAULT
 	return
+
+ProfBirch_Text_Flavor0:
+	.string "KHADGAR: Ah, {PLAYER}{KUN}.\n"
+	.string "Forgive the mess. Archmage habit.\p"
+	.string "I used to levitate the books back\n"
+	.string "onto the shelves. This body's\l"
+	.string "mana pool is... very small.$"
+
+ProfBirch_Text_Flavor1:
+	.string "KHADGAR: I borrowed this lab coat\n"
+	.string "from my host. It has pockets.\p"
+	.string "So many pockets!\n"
+	.string "Why did nobody tell me about\l"
+	.string "pockets?$"
+
+ProfBirch_Text_Flavor2:
+	.string "KHADGAR: Back home I studied\n"
+	.string "demons and portals.\p"
+	.string "Here I study... rats in grass.\n"
+	.string "Oddly, the rats are better\l"
+	.string "behaved.$"
+
+ProfBirch_Text_Flavor3:
+	.string "KHADGAR: The Guardian would be\n"
+	.string "appalled that I'm cataloguing\l"
+	.string "ZIGZAGOON.\p"
+	.string "But science is science!$"

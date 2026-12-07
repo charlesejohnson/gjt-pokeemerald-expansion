@@ -2,6 +2,14 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.110 (2026-12-07)
+- Post-Slateport playtest batch. Illegal abilities fixed: Qwilfish (Derek, Tortos) now Intimidate; Lei Shen's Raichu Lightning Rod, Raikou Pressure. Lei Shen's lead Raikou now runs Thunderbolt / Volt Switch / Extrasensory / Protect (was Snarl-heavy, no real Electric STAB).
+- Ra-den: Iron Hands moved to the last slot (ace).
+- Rival Route 110 fights (all six variants): +4 levels and higher IVs (~20% harder).
+- Mauville gym youngster (Ben) is now text only, no fight.
+- Gym vitamin loot is now given by the boss defeat script (Roxanne, Wattson) like the others, not by the gym guide; guide text trimmed.
+- Prof Birch (Khadgar) has four random flavour lines before the Pokedex rating prompt.
+
 ## v0.1.109 (2026-12-06)
 - TM47 is now Stone Edge instead of Steel Wing (swapped in tms_hms.h; teachable lists regenerate on build, 252 species can learn it). Tony's Granite Cave reward gives it and he calls Stone Edge his favorite move. Steel Wing is no longer a TM.
 

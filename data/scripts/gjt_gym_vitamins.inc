@@ -1,6 +1,26 @@
 @ GJT gym vitamin rewards. Totals per gym: 10,10,10,15,20,25,30,30 (150 total, 25 of each type).
 @ See wow-docs/design/vitamins-and-rewards.md
 
+GJT_EventScript_GymVitamins1::
+	msgbox GJT_Text_GymVitamins, MSGBOX_DEFAULT
+	giveitem ITEM_HP_UP 2
+	giveitem ITEM_PROTEIN 2
+	giveitem ITEM_IRON 2
+	giveitem ITEM_CALCIUM 2
+	giveitem ITEM_ZINC 1
+	giveitem ITEM_CARBOS 1
+	return
+
+GJT_EventScript_GymVitamins3::
+	msgbox GJT_Text_GymVitamins, MSGBOX_DEFAULT
+	giveitem ITEM_HP_UP 1
+	giveitem ITEM_PROTEIN 1
+	giveitem ITEM_IRON 2
+	giveitem ITEM_CALCIUM 2
+	giveitem ITEM_ZINC 2
+	giveitem ITEM_CARBOS 2
+	return
+
 GJT_EventScript_GymVitamins2::
 	msgbox GJT_Text_GymVitamins, MSGBOX_DEFAULT
 	giveitem ITEM_HP_UP 2

@@ -22,6 +22,7 @@ RustboroCity_Gym_EventScript_RoxanneDefeated::
 	setvar VAR_0x8008, 1
 	call Common_EventScript_SetGymTrainers
 	call_if_eq VAR_PETALBURG_GYM_STATE, 6, Common_EventScript_ReadyPetalburgGymForBattle
+	call GJT_EventScript_GymVitamins1
 	goto RustboroCity_Gym_EventScript_GiveRockTomb
 	end
 
@@ -73,14 +74,6 @@ RustboroCity_Gym_EventScript_GymGuide::
 	end
 
 RustboroCity_Gym_EventScript_GymGuidePostVictory::
-	goto_if_set FLAG_RECEIVED_RUSTBORO_GUIDE_LOOT, RustboroCity_Gym_EventScript_GymGuideLootGiven
-	giveitem ITEM_HP_UP 2
-	giveitem ITEM_PROTEIN 2
-	giveitem ITEM_IRON 2
-	giveitem ITEM_CALCIUM 2
-	giveitem ITEM_ZINC 1
-	giveitem ITEM_CARBOS 1
-	setflag FLAG_RECEIVED_RUSTBORO_GUIDE_LOOT
 RustboroCity_Gym_EventScript_GymGuideLootGiven::
 	msgbox RustboroCity_Gym_Text_GymGuidePostVictory, MSGBOX_DEFAULT
 	release
@@ -151,10 +144,7 @@ RustboroCity_Gym_Text_GymGuidePostVictory:
 	.string "Great!\n"
 	.string "Check your TRAINER CARD.\p"
 	.string "The STONE BADGE you got should be\n"
-	.string "properly recorded on it.\p"
-	.string "Additionally, I picked this loot off\n"
-	.string "the bosses you defeated. \p"
-	.string "Use them to raise your stats!$"
+	.string "properly recorded on it.$"
 
 RustboroCity_Gym_Text_JoshIntro:
 	.string "I'm VEK'NILASH,\n"

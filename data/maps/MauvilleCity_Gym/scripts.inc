@@ -99,6 +99,7 @@ MauvilleCity_Gym_EventScript_WattsonDefeated::
 	special MauvilleGymDeactivatePuzzle
 	special DrawWholeMapView
 	playse SE_UNLOCK
+	call GJT_EventScript_GymVitamins3
 	call MauvilleCity_Gym_EventScript_GiveShockWave
 	closemessage
 	delay 30
@@ -213,8 +214,7 @@ MauvilleCity_Gym_EventScript_Shawn::
 	end
 
 MauvilleCity_Gym_EventScript_Ben::
-	trainerbattle_single TRAINER_BEN, MauvilleCity_Gym_Text_BenIntro, MauvilleCity_Gym_Text_BenDefeat
-	msgbox MauvilleCity_Gym_Text_BenPostBattle, MSGBOX_AUTOCLOSE
+	msgbox MauvilleCity_Gym_Text_BenIntro, MSGBOX_NPC
 	end
 
 MauvilleCity_Gym_EventScript_Vivian::
@@ -236,14 +236,6 @@ MauvilleCity_Gym_EventScript_GymGuide::
 	end
 
 MauvilleCity_Gym_EventScript_GymGuidePostVictory::
-	goto_if_set FLAG_RECEIVED_MAUVILLE_GUIDE_LOOT, MauvilleCity_Gym_EventScript_GymGuideLootGiven
-	giveitem ITEM_HP_UP 1
-	giveitem ITEM_PROTEIN 1
-	giveitem ITEM_IRON 2
-	giveitem ITEM_CALCIUM 2
-	giveitem ITEM_ZINC 2
-	giveitem ITEM_CARBOS 2
-	setflag FLAG_RECEIVED_MAUVILLE_GUIDE_LOOT
 MauvilleCity_Gym_EventScript_GymGuideLootGiven::
 	msgbox MauvilleCity_Gym_Text_GymGuidePostVictory, MSGBOX_DEFAULT
 	release
@@ -285,10 +277,7 @@ MauvilleCity_Gym_Text_GymGuideAdvice:
 MauvilleCity_Gym_Text_GymGuidePostVictory:
 	.string "Aye, ye shocked the THUNDER KING\n"
 	.string "right oot o' WATTSON!\p"
-	.string "KHADGAR'll be proud o' ye, laddie!\p"
-	.string "I picked this loot off the bosses\n"
-	.string "ye defeated.\l"
-	.string "Use it tae raise yer stats!$"
+	.string "KHADGAR'll be proud o' ye, laddie!$"
 
 MauvilleCity_Gym_Text_KirkIntro:
 	.string "Da Thunder King give me power!\n"
@@ -321,16 +310,11 @@ MauvilleCity_Gym_Text_BenIntro:
 	.string "WATTSON changed... and then all\n"
 	.string "the GYM trainers!\p"
 	.string "They told me I was a sacrifice\n"
-	.string "and stuffed me in this corner!$"
-MauvilleCity_Gym_Text_BenDefeat:
-	.string "No fair!\n"
-	.string "I'm not even a boss!$"
-
-MauvilleCity_Gym_Text_BenPostBattle:
+	.string "and stuffed me in this corner!\p"
+	.string "No fair! I'm not even a boss!\p"
 	.string "WATTSON's eyes went all blue\n"
-	.string "and sparky.\p"
-	.string "I think he's still in there\n"
-	.string "somewhere.$"
+	.string "and sparky. I think he's still in\l"
+	.string "there somewhere.$"
 
 MauvilleCity_Gym_Text_VivianIntro:
 	.string "With my charm and my POKéMON's moves,\n"
