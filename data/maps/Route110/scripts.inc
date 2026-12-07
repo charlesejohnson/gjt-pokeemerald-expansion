@@ -625,6 +625,8 @@ Route110_EventScript_BirchScene::
 	delay 30
 	setflag FLAG_ENABLE_PROF_BIRCH_MATCH_CALL
 	msgbox Route110_Text_KeepAnEyeOutForRival, MSGBOX_DEFAULT
+	giveitem ITEM_HEARTHSTONE
+	msgbox Route110_Text_HearthstoneHow, MSGBOX_DEFAULT
 	closemessage
 	call_if_eq VAR_0x8008, 1, Route110_EventScript_BirchExit1
 	call_if_eq VAR_0x8008, 2, Route110_EventScript_BirchExit2
@@ -960,8 +962,11 @@ Route110_Text_ThereIsNoRecord:
 	.string "challenge. There is no record…$"
 
 Route110_Text_ImagineSeeingYouHere:
-	.string "PROF. BIRCH: Oh, {PLAYER}{KUN}!\n"
-	.string "Imagine seeing you here!\p"
+	.string "KHADGAR: Ah! {PLAYER}{KUN}!\n"
+	.string "Fancy meeting you out here.\p"
+	.string "I was following a mana trail that\n"
+	.string "turned out to be a very large\l"
+	.string "ZIGZAGOON. Embarrassing.\p"
 	.string "And where might my {RIVAL} be?$"
 
 Route110_Text_HeardYouInstallMatchCall:
@@ -974,16 +979,32 @@ Route110_Text_HeardYouInstallMatchCall:
 	.string "my POKéNAV as well.\p"
 	.string "That way, even when we're apart,\n"
 	.string "I can rate your POKéDEX anytime.\p"
-	.string "… … … … … …$"
+	.string "... ... ... ... ... ...$"
 
 Route110_Text_RegisteredBirchInPokenav:
 	.string "Registered PROF. BIRCH\n"
 	.string "in the POKéNAV.$"
 
 Route110_Text_KeepAnEyeOutForRival:
-	.string "PROF. BIRCH: {PLAYER}{KUN}…\p"
+	.string "KHADGAR: {PLAYER}{KUN}...\p"
 	.string "Please keep an eye out for my {RIVAL}.\n"
-	.string "… … … … … …\p"
+	.string "... ... ... ... ... ...\p"
+	.string "Now, a serious matter.\p"
+	.string "Those blue crystal SLIVERS dropping\n"
+	.string "off the possessed? It's AZERITE.\p"
+	.string "The stuff of AZEROTH itself. It's\n"
+	.string "leaking into this world.\p"
+	.string "Bring every SLIVER you find to my\n"
+	.string "LAB in LITTLEROOT. I can turn them\l"
+	.string "into TMs and other useful things.\p"
+	.string "Here, take this. A HEARTHSTONE.\n"
+	.string "It binds you to LITTLEROOT.$"
+
+Route110_Text_HearthstoneHow:
+	.string "KHADGAR: Use it from your bag and\n"
+	.string "you'll step through to LITTLEROOT.\p"
+	.string "Use it again there and it carries\n"
+	.string "you back where you left off.\p"
 	.string "Well, I had better get going.\n"
 	.string "See you again, {PLAYER}{KUN}!$"
 

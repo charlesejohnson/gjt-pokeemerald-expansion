@@ -23,6 +23,12 @@ FortreeCity_Mart_Pokemart:
 	.2byte ITEM_REVIVE
 	.2byte ITEM_SUPER_REPEL
 	.2byte ITEM_LINKING_CORD
+	.2byte ITEM_DUSK_STONE
+	.2byte ITEM_ICE_STONE
+	.2byte ITEM_DAWN_STONE
+	.2byte ITEM_SHINY_STONE
+	.2byte ITEM_SUN_STONE
+	.2byte ITEM_MOON_STONE
 	.2byte ITEM_WOOD_MAIL
 	pokemartlistend
 

@@ -2,6 +2,12 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.113 (2026-12-07)
+- Hearthstone key item (new, id 879): use from the bag to teleport to Littleroot (5,9), saving your spot (vars 0x4083/0x408B/0x4091); use it in Littleroot to return to that spot. Given by Khadgar in the Route 110 scene. Code: `src/gjt_hearthstone.c`, `data/scripts/gjt_hearthstone.inc`.
+- Route 110 Khadgar scene rewritten: Azerite slivers go to the Littleroot lab, then the Hearthstone.
+- Evolution items flattened into stones: Charcadet Fire Stone (Armarouge) / Dusk Stone (Ceruledge); Applin Leaf (Flapple) / Sun (Appletun) / Shiny (Dipplin); Ursaring Moon (Ursaluna); Scyther Dawn (Kleavor); Galarian Slowpoke Water (Slowbro) / Shiny (Slowking). Trade-item evolutions already worked with the Linking Cord (EVO_TRADE).
+- Fortree Mart and Lilycove 3F now sell Dusk, Ice, Dawn, Shiny, Sun and Moon Stones.
+
 ## v0.1.112 (2026-12-07)
 - Linking Cord (trade evolutions) is now sold at Fortree Mart and Lilycove Dept Store 3F, 5,000 each.
 - Audit: 23 catchable species have an evolution item that is not obtainable anywhere (Charcadet armors, Ice/Dusk Stone, Razor Claw, Reaper Cloth, Electirizer, Magmarizer, Protector, Prism Scale, Sachet, Black Augurite, Peat Block, Galarica items, Applin apples). Pending a shop decision.

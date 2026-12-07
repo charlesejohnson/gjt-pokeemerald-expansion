@@ -4344,6 +4344,22 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_Repel,
     },
 
+    [ITEM_HEARTHSTONE] =
+    {
+        .name = ITEM_NAME("Hearthstone"),
+        .price = 0,
+        .importance = 1,
+        .description = COMPOUND_STRING(
+            "Teleports you to\n"
+            "LITTLEROOT. Use it\n"
+            "again to go back."),
+        .pocket = POCKET_KEY_ITEMS,
+        .type = ITEM_USE_FIELD,
+        .fieldUseFunc = ItemUseOutOfBattle_Hearthstone,
+        .iconPic = gItemIcon_ShinyStone,
+        .iconPalette = gItemIconPalette_ShinyStone,
+    },
+
     [ITEM_AZERITE_SLIVER] =
     {
         .name = ITEM_NAME("Azerite Sliver"),

@@ -646,3 +646,5 @@ gSpecials::
 	def_special GjtGiveAllTMs
 	def_special GjtBirchClassClaimed
 	def_special GjtBirchClassClaim
+	def_special GjtHearthstoneMode
+	def_special GjtHearthstoneWarp

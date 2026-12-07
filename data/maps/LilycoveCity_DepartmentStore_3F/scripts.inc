@@ -14,6 +14,12 @@ LilycoveCity_DepartmentStore_3F_EventScript_ClerkLeft::
 	.align 2
 LilycoveCity_DepartmentStore_3F_Pokemart_Vitamins:
 	.2byte ITEM_LINKING_CORD
+	.2byte ITEM_DUSK_STONE
+	.2byte ITEM_ICE_STONE
+	.2byte ITEM_DAWN_STONE
+	.2byte ITEM_SHINY_STONE
+	.2byte ITEM_SUN_STONE
+	.2byte ITEM_MOON_STONE
 	.2byte ITEM_SPECIALIZATION_STONE
 	.2byte ITEM_LONELY_MINT
 	.2byte ITEM_ADAMANT_MINT

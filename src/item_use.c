@@ -897,6 +897,21 @@ static void ItemUseOnFieldCB_MoveRelearner(u8 taskId)
     DestroyTask(taskId);
 }
 
+// GJT: Hearthstone - runs the teleport script.
+extern const u8 GJT_EventScript_UseHearthstone[];
+static void ItemUseOnFieldCB_Hearthstone(u8 taskId)
+{
+    LockPlayerFieldControls();
+    ScriptContext_SetupScript(GJT_EventScript_UseHearthstone);
+    DestroyTask(taskId);
+}
+
+void ItemUseOutOfBattle_Hearthstone(u8 taskId)
+{
+    sItemUseOnFieldCB = ItemUseOnFieldCB_Hearthstone;
+    SetUpItemUseOnFieldCallback(taskId);
+}
+
 void ItemUseOutOfBattle_MoveRelearner(u8 taskId)
 {
     sItemUseOnFieldCB = ItemUseOnFieldCB_MoveRelearner;

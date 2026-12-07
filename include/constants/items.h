@@ -1056,6 +1056,7 @@ enum __attribute__((packed)) Item
     ITEM_AZERITE_SLIVER = 876, // GJT: dropped by possessed trainers, traded to Birch
     ITEM_INFINITE_CANDY = 877, // GJT: QoL key item, a Rare Candy that never runs out
     ITEM_INFINITE_REPEL = 878, // GJT: QoL key item, toggles a permanent Repel
+    ITEM_HEARTHSTONE = 879, // GJT: key item, teleports to Littleroot and back
 
     ITEMS_COUNT,
     ITEM_FIELD_ARROW = ITEMS_COUNT,
