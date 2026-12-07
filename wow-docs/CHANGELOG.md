@@ -2,6 +2,9 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.117 (2026-12-07)
+- Steve at Meteor Falls: levels lowered (now Pelipper 29, Poliwrath 29, Hariyama 30, Paladin Retribution 31) and a fourth Pokemon added (Poliwrath). Sam at Mt. Chimney already sits at the same tier (30-32, five Pokemon).
+
 ## v0.1.116 (2026-12-07)
 Post-Mauville playtest batch.
 - Firelands (Lavaridge gym) rebuilt as one floor (18x23, generator `wow-tools`-style script at `wow-docs/tools/lavaridge_new.py`): entrance corridor with Ryolith's two feet (always a double battle), a hall, side rooms for Beth'Tilac (left) and Alysrazor (right, talk to fight), and Ragnaros's platform room at the top. Staghelm blocks the corridor to Ragnaros and only fights once Ryolith, Beth'Tilac and Alysrazor are beaten (flag `FLAG_GJT_HIDE_LAVARIDGE_STAGHELM` 0x3C). Hot-spring pits, buried trainers and the B1F floor are no longer used (B1F map still exists, unreachable). Needs on-screen check: tile look and walkability.
