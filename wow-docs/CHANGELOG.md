@@ -2,6 +2,10 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.106 (2026-12-06)
+- Draft League house: all ten drafters are now DOUBLE battles (generator and scripts; "need two Pokemon" text if you only have one). The girl outside and Mr. Sea explain it: draft league in town, doubles, level 50, level up first.
+- Brawly to Slateport level gap (the Aqua fight at Slateport Harbor is 25/27, the player arrives around the 19 cap): low in-between trainers raised: Ned 19, Elliot 18/15/18, Route 109 Chandler/Huey/Lola 21, Edmond/Hailey/Ricky 22. Dewford grass +6 (16-19), Slateport city grass was level 5 placeholder, now 18-20. Higher trainers (Routes 106-109 at 24-27) untouched. Slateport fight itself not toned down. Route 110 low trainers (14-16) not touched since they are after Slateport.
+
 ## v0.1.105 (2026-12-06)
 - Playtest (Dewford): Nazgrim's Falinks now Brave (was Jolly) and Iron Defense replaces Endure, so Reversal no longer sweeps. Evasion now counts only up to +2 in the accuracy formula (all battlers). Dewford gym darkness: only 4 lieutenants stand there but the lights counted 6, so it never fully brightened; now each of the 4 visibly brightens the room and the 4th lights it fully. Illegal abilities fixed: Blackfuse Magnemite Sturdy, Zaela Hakamo-o Bulletproof, Vivian Combee Hustle. Garrosh: Machop holds Assault Vest, plus a 5th mon, Pawniard (Dark/Steel, immune to Psychic, 4x resists Fairy). Left for you to decide: Lei Shen's Raichu (Electric Surge), Raikou (Volt Absorb) and Jaina's Articuno (Snow Warning) are non-legal abilities, assumed intentional boss tricks.
 

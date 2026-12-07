@@ -516,7 +516,12 @@ Route109_Text_ChillAtMyPapasSpot:
 	.string "Yo, TRAINERS!\n"
 	.string "Whether you're hot to trot,\l"
 	.string "or cool cat not,\l"
-	.string "chill at my papa's spot!$"
+	.string "chill at my papa's spot!\p"
+	.string "Fair warning, though! The DRAFT\n"
+	.string "LEAGUE is in town. Ten drafters\l"
+	.string "inside, all DOUBLE BATTLES.\p"
+	.string "Their POKéMON are all LV. 50, so\n"
+	.string "don't go in cold. Level up first!$"
 
 Route109_Text_LittleKidsDartAround:
 	.string "Little kids can dart around so quickly…\p"

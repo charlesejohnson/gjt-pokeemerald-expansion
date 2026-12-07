@@ -91,52 +91,52 @@ Route109_SeashoreHouse_EventScript_NotEnoughSpace::
 	end
 
 Route109_SeashoreHouse_EventScript_Sam::
-	trainerbattle_single TRAINER_DRAFT_SAM, Route109_SeashoreHouse_Text_SamIntro, Route109_SeashoreHouse_Text_SamDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	trainerbattle_double TRAINER_DRAFT_SAM, Route109_SeashoreHouse_Text_SamIntro, Route109_SeashoreHouse_Text_SamDefeated, Route109_SeashoreHouse_Text_NeedTwoMons, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
 	msgbox Route109_SeashoreHouse_Text_SamPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route109_SeashoreHouse_EventScript_Meg::
-	trainerbattle_single TRAINER_DRAFT_MEG, Route109_SeashoreHouse_Text_MegIntro, Route109_SeashoreHouse_Text_MegDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	trainerbattle_double TRAINER_DRAFT_MEG, Route109_SeashoreHouse_Text_MegIntro, Route109_SeashoreHouse_Text_MegDefeated, Route109_SeashoreHouse_Text_NeedTwoMons, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
 	msgbox Route109_SeashoreHouse_Text_MegPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route109_SeashoreHouse_EventScript_Austin::
-	trainerbattle_single TRAINER_DRAFT_AUSTIN, Route109_SeashoreHouse_Text_AustinIntro, Route109_SeashoreHouse_Text_AustinDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	trainerbattle_double TRAINER_DRAFT_AUSTIN, Route109_SeashoreHouse_Text_AustinIntro, Route109_SeashoreHouse_Text_AustinDefeated, Route109_SeashoreHouse_Text_NeedTwoMons, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
 	msgbox Route109_SeashoreHouse_Text_AustinPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route109_SeashoreHouse_EventScript_Tony::
-	trainerbattle_single TRAINER_DRAFT_TONY, Route109_SeashoreHouse_Text_TonyIntro, Route109_SeashoreHouse_Text_TonyDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	trainerbattle_double TRAINER_DRAFT_TONY, Route109_SeashoreHouse_Text_TonyIntro, Route109_SeashoreHouse_Text_TonyDefeated, Route109_SeashoreHouse_Text_NeedTwoMons, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
 	msgbox Route109_SeashoreHouse_Text_TonyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route109_SeashoreHouse_EventScript_Charlie::
-	trainerbattle_single TRAINER_DRAFT_CHARLIE, Route109_SeashoreHouse_Text_CharlieIntro, Route109_SeashoreHouse_Text_CharlieDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	trainerbattle_double TRAINER_DRAFT_CHARLIE, Route109_SeashoreHouse_Text_CharlieIntro, Route109_SeashoreHouse_Text_CharlieDefeated, Route109_SeashoreHouse_Text_NeedTwoMons, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
 	msgbox Route109_SeashoreHouse_Text_CharliePostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route109_SeashoreHouse_EventScript_Tim::
-	trainerbattle_single TRAINER_DRAFT_TIM, Route109_SeashoreHouse_Text_TimIntro, Route109_SeashoreHouse_Text_TimDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	trainerbattle_double TRAINER_DRAFT_TIM, Route109_SeashoreHouse_Text_TimIntro, Route109_SeashoreHouse_Text_TimDefeated, Route109_SeashoreHouse_Text_NeedTwoMons, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
 	msgbox Route109_SeashoreHouse_Text_TimPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route109_SeashoreHouse_EventScript_Zoey::
-	trainerbattle_single TRAINER_DRAFT_ZOEY, Route109_SeashoreHouse_Text_ZoeyIntro, Route109_SeashoreHouse_Text_ZoeyDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	trainerbattle_double TRAINER_DRAFT_ZOEY, Route109_SeashoreHouse_Text_ZoeyIntro, Route109_SeashoreHouse_Text_ZoeyDefeated, Route109_SeashoreHouse_Text_NeedTwoMons, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
 	msgbox Route109_SeashoreHouse_Text_ZoeyPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route109_SeashoreHouse_EventScript_Vel::
-	trainerbattle_single TRAINER_DRAFT_VEL, Route109_SeashoreHouse_Text_VelIntro, Route109_SeashoreHouse_Text_VelDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	trainerbattle_double TRAINER_DRAFT_VEL, Route109_SeashoreHouse_Text_VelIntro, Route109_SeashoreHouse_Text_VelDefeated, Route109_SeashoreHouse_Text_NeedTwoMons, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
 	msgbox Route109_SeashoreHouse_Text_VelPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route109_SeashoreHouse_EventScript_Malcolm::
-	trainerbattle_single TRAINER_DRAFT_MALCOLM, Route109_SeashoreHouse_Text_MalcolmIntro, Route109_SeashoreHouse_Text_MalcolmDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	trainerbattle_double TRAINER_DRAFT_MALCOLM, Route109_SeashoreHouse_Text_MalcolmIntro, Route109_SeashoreHouse_Text_MalcolmDefeated, Route109_SeashoreHouse_Text_NeedTwoMons, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
 	msgbox Route109_SeashoreHouse_Text_MalcolmPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 Route109_SeashoreHouse_EventScript_Adam::
-	trainerbattle_single TRAINER_DRAFT_ADAM, Route109_SeashoreHouse_Text_AdamIntro, Route109_SeashoreHouse_Text_AdamDefeated, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
+	trainerbattle_double TRAINER_DRAFT_ADAM, Route109_SeashoreHouse_Text_AdamIntro, Route109_SeashoreHouse_Text_AdamDefeated, Route109_SeashoreHouse_Text_NeedTwoMons, Route109_SeashoreHouse_EventScript_CheckTrainersCompletion
 	msgbox Route109_SeashoreHouse_Text_AdamPostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -164,10 +164,19 @@ Route109_SeashoreHouse_Text_SeashoreHouseIntro:
 	.string "But you can call me MR. SEA!\p"
 	.string "What I love above all is to see hot\n"
 	.string "POKéMON battles.\p"
-	.string "Let me see that your heart burns hot!\p"
 	.string "Today the DRAFT LEAGUE is in town!\p"
-	.string "If you can defeat all ten of them,\n"
-	.string "I'll reward your efforts.$"
+	.string "Ten drafters, ten hand-built teams.\n"
+	.string "Every match is a DOUBLE BATTLE, and\l"
+	.string "their POKéMON are all LV. 50.\p"
+	.string "That's a tall order, so come back\n"
+	.string "when you're strong enough.\p"
+	.string "Defeat all ten and I'll reward your\n"
+	.string "efforts.$"
+
+Route109_SeashoreHouse_Text_NeedTwoMons:
+	.string "Draft matches are DOUBLE BATTLES.\n"
+	.string "Come back with two POKéMON that can\l"
+	.string "fight.$"
 
 Route109_SeashoreHouse_Text_ShowMeSomeHotMatches:
 	.string "Show me some hot matches!\p"

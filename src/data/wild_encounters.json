@@ -12728,63 +12728,63 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 10,
-                "max_level": 12,
+                "min_level": 16,
+                "max_level": 18,
                 "species": "SPECIES_TYROGUE"
               },
               {
-                "min_level": 10,
-                "max_level": 12,
+                "min_level": 16,
+                "max_level": 18,
                 "species": "SPECIES_TYROGUE"
               },
               {
-                "min_level": 10,
-                "max_level": 12,
+                "min_level": 16,
+                "max_level": 18,
                 "species": "SPECIES_TYROGUE"
               },
               {
-                "min_level": 10,
-                "max_level": 13,
+                "min_level": 16,
+                "max_level": 19,
                 "species": "SPECIES_TYROGUE"
               },
               {
-                "min_level": 10,
-                "max_level": 13,
+                "min_level": 16,
+                "max_level": 19,
                 "species": "SPECIES_TYROGUE"
               },
               {
-                "min_level": 10,
-                "max_level": 11,
+                "min_level": 16,
+                "max_level": 17,
                 "species": "SPECIES_MACHOP"
               },
               {
-                "min_level": 10,
-                "max_level": 11,
+                "min_level": 16,
+                "max_level": 17,
                 "species": "SPECIES_MACHOP"
               },
               {
-                "min_level": 10,
-                "max_level": 12,
+                "min_level": 16,
+                "max_level": 18,
                 "species": "SPECIES_RIOLU"
               },
               {
-                "min_level": 12,
-                "max_level": 13,
+                "min_level": 18,
+                "max_level": 19,
                 "species": "SPECIES_CHIMCHAR"
               },
               {
-                "min_level": 12,
-                "max_level": 13,
+                "min_level": 18,
+                "max_level": 19,
                 "species": "SPECIES_ROWLET"
               },
               {
-                "min_level": 12,
-                "max_level": 13,
+                "min_level": 18,
+                "max_level": 19,
                 "species": "SPECIES_CHIMCHAR"
               },
               {
-                "min_level": 12,
-                "max_level": 13,
+                "min_level": 18,
+                "max_level": 19,
                 "species": "SPECIES_ROWLET"
               }
             ]
@@ -12882,63 +12882,63 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 18,
+                "max_level": 18,
                 "species": "SPECIES_SANDSHREW"
               },
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 18,
+                "max_level": 18,
                 "species": "SPECIES_PHANPY"
               },
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 18,
+                "max_level": 18,
                 "species": "SPECIES_SANDSHREW"
               },
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 18,
+                "max_level": 18,
                 "species": "SPECIES_STUNFISK_GALAR"
               },
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 18,
+                "max_level": 18,
                 "species": "SPECIES_PHANPY"
               },
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 19,
+                "max_level": 19,
                 "species": "SPECIES_SHELLOS"
               },
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 19,
+                "max_level": 19,
                 "species": "SPECIES_SHELLOS"
               },
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 19,
+                "max_level": 19,
                 "species": "SPECIES_TYMPOLE"
               },
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 19,
+                "max_level": 19,
                 "species": "SPECIES_TYMPOLE"
               },
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 20,
+                "max_level": 20,
                 "species": "SPECIES_TRAPINCH"
               },
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 20,
+                "max_level": 20,
                 "species": "SPECIES_CUBONE"
               },
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 20,
+                "max_level": 20,
                 "species": "SPECIES_CUBONE"
               }
             ]

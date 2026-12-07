@@ -1407,11 +1407,11 @@ Double Battle: No
 AI: Check Bad Move
 
 Azurill
-Level: 16
+Level: 21
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 Azurill
-Level: 16
+Level: 21
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_AUSTINA ===
@@ -1542,7 +1542,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Zigzagoon
-Level: 17
+Level: 22
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 - Sand Attack
 - Headbutt
@@ -1555,7 +1555,7 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Smart Mon Choices
 
 Dusknoir @ Leftovers
@@ -8386,15 +8386,15 @@ Double Battle: No
 AI: Check Bad Move
 
 Magikarp
-Level: 14
+Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Tentacool
-Level: 11
+Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Magikarp
-Level: 14
+Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_NED ===
@@ -8407,7 +8407,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Tentacool
-Level: 15
+Level: 19
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_DALE ===
@@ -11586,11 +11586,11 @@ Double Battle: No
 AI: Check Bad Move
 
 Wingull
-Level: 16
+Level: 21
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 Machop
-Level: 16
+Level: 21
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_EDMOND ===
@@ -11603,7 +11603,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Wingull
-Level: 17
+Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ERNEST_1 ===
@@ -11633,7 +11633,7 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Smart Mon Choices
 
 Garchomp @ Life Orb
@@ -15197,7 +15197,7 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Female
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Smart Mon Choices
 
 Porygon-Z @ Life Orb
@@ -16558,7 +16558,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Marill
-Level: 17
+Level: 22
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_CHANDLER ===
@@ -16571,11 +16571,11 @@ Double Battle: No
 AI: Check Bad Move
 
 Tentacool
-Level: 16
+Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Tentacool
-Level: 16
+Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KALEB ===
@@ -20927,7 +20927,7 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Smart Mon Choices
 
 Indeedee @ Psychic Seed
@@ -20996,7 +20996,7 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Smart Mon Choices
 
 Gyarados @ Leftovers
@@ -21065,7 +21065,7 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Smart Mon Choices
 
 Tinkaton @ Leftovers
@@ -21134,7 +21134,7 @@ Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
 Music: Female
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Smart Mon Choices
 
 Incineroar @ Sitrus Berry
@@ -21203,7 +21203,7 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Smart Mon Choices
 
 Venusaur @ Black Sludge
@@ -21272,7 +21272,7 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Smart Mon Choices
 
 Dragonite @ Lum Berry
@@ -21341,7 +21341,7 @@ Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer / Smart Mon Choices
 
 Tyranitar @ Choice Band
@@ -21403,4 +21403,3 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Recover
 - Toxic
 - Spikes
-

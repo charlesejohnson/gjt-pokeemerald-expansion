@@ -81,7 +81,7 @@ def tid(k): return ID.get(k, 'TRAINER_DRAFT_'+k)
 def block(k):
     g, pic, team = F[k]
     o = [f'=== {tid(k)} ===', f'Name: {k}', 'Class: Cooltrainer', f'Pic: {pic}', f'Gender: {g}',
-         'Music: Male' if g=='Male' else 'Music: Female', 'Double Battle: No',
+         'Music: Male' if g=='Male' else 'Music: Female', 'Double Battle: Yes',
          'AI: Basic Trainer / Smart Mon Choices', '']
     for sp, it, nat, ab, mv in team:
         o += [f'{sp} @ {it}', 'Level: 50', f'Ability: {ab}', f'Nature: {nat}',
