@@ -80,7 +80,7 @@
 #define FLAG_UNUSED_0x03A    0x3A // Unused Flag
 #define FLAG_UNUSED_0x03B    0x3B // Unused Flag
 #define FLAG_GJT_HIDE_LAVARIDGE_STAGHELM 0x3C // GJT: Staghelm defeated, leaves the corridor to Ragnaros
-#define FLAG_UNUSED_0x03D    0x3D // Unused Flag
+#define FLAG_GJT_HIDE_LAVARIDGE_FLANNERY_PC 0x3D // GJT: Flannery sprite in the Lavaridge Pokemon Center after the gym
 #define FLAG_UNUSED_0x03E    0x3E // Unused Flag
 #define FLAG_UNUSED_0x03F    0x3F // Unused Flag
 #define FLAG_UNUSED_0x040    0x40 // Unused Flag

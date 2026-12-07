@@ -8,11 +8,13 @@ LavaridgeTown_PokemonCenter_1F_OnTransition:
 	setrespawn HEAL_LOCATION_LAVARIDGE_TOWN
 	call Common_EventScript_UpdateBrineyLocation
 	setflag FLAG_GJT_HIDE_LAVARIDGE_MAGNI
+	setflag FLAG_GJT_HIDE_LAVARIDGE_FLANNERY_PC
 	call_if_eq VAR_GJT_LAVARIDGE_SCENE, 1, LavaridgeTown_PokemonCenter_1F_EventScript_ShowMagni
 	end
 
 LavaridgeTown_PokemonCenter_1F_EventScript_ShowMagni::
 	clearflag FLAG_GJT_HIDE_LAVARIDGE_MAGNI
+	clearflag FLAG_GJT_HIDE_LAVARIDGE_FLANNERY_PC
 	return
 
 LavaridgeTown_PokemonCenter_1F_OnFrame:
@@ -28,7 +30,7 @@ LavaridgeTown_PokemonCenter_1F_EventScript_FlannerySaved::
 	fadescreen FADE_TO_BLACK
 	delay 60
 	fadescreen FADE_FROM_BLACK
-	applymovement LOCALID_LAVARIDGE_MAGNI, Common_Movement_FacePlayer
+	applymovement OBJ_EVENT_ID_PLAYER, LavaridgeTown_PokemonCenter_1F_Movement_PlayerToMagni
 	waitmovement 0
 	msgbox LavaridgeTown_PokemonCenter_1F_Text_MagniFlanneryIsStable, MSGBOX_DEFAULT
 	closemessage
@@ -62,10 +64,22 @@ LavaridgeTown_PokemonCenter_1F_EventScript_FlannerySaved::
 	setvar VAR_GJT_LAVARIDGE_SCENE, 2
 	msgbox LavaridgeTown_PokemonCenter_1F_Text_MagniParting, MSGBOX_DEFAULT
 	closemessage
-	setflag FLAG_GJT_HIDE_LAVARIDGE_MAGNI
-	removeobject LOCALID_LAVARIDGE_MAGNI
+	@ Magni and Flannery stay until the map is reloaded (OnTransition hides them once the scene var is 2).
 	releaseall
 	end
+
+LavaridgeTown_PokemonCenter_1F_Movement_PlayerToMagni:
+	face_left
+	step_end
+
+LavaridgeTown_PokemonCenter_1F_EventScript_FlanneryPC::
+	msgbox LavaridgeTown_PokemonCenter_1F_Text_FlanneryResting, MSGBOX_NPC
+	end
+
+LavaridgeTown_PokemonCenter_1F_Text_FlanneryResting:
+	.string "FLANNERY: ...mm. Still smells\n"
+	.string "like smoke in here.\p"
+	.string "Go on, I'll be fine.$"
 
 LavaridgeTown_PokemonCenter_1F_EventScript_Magni::
 	msgbox LavaridgeTown_PokemonCenter_1F_Text_MagniParting, MSGBOX_NPC
