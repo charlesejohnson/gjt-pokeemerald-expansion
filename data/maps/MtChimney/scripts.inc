@@ -592,22 +592,19 @@ MtChimney_Text_MaxieYouHaventSeenLastOfMagma:
 	.string "obtain that ORB… Fufufu…$"
 
 MtChimney_Text_TabithaIntro:
-	.string "Hehehe!\p"
-	.string "So you've come all the way here!\p"
-	.string "But you're too late!\n"
-	.string "I've already delivered the METEORITE\l"
-	.string "from METEOR FALLS to the BOSS!$"
-
+	.string "FLYNN: Hehehe! So you made it here.\p"
+	.string "The METEORITE is already with the\n"
+	.string "BOSS. You're too late!\p"
+	.string "Also my bugs are very, very ready.\n"
+	.string "Mostly the leaf one.$"
 MtChimney_Text_TabithaDefeat:
-	.string "Hehehe…\p"
-	.string "Even though I've lost, if our leader\n"
-	.string "awakens that thing…$"
-
+	.string "FLYNN: Hehehe... fine.\p"
+	.string "The BOSS will awaken that thing\n"
+	.string "anyway. Probably.$"
 MtChimney_Text_TabithaPostBattle:
-	.string "BOSS, hurry!\n"
+	.string "FLYNN: BOSS, hurry!\n"
 	.string "Give it the METEORITE's energy!\p"
-	.string "Hehehe…$"
-
+	.string "I need a nap. Hehehe...$"
 MtChimney_Text_Grunt2Intro:
 	.string "We of TEAM MAGMA are working hard for\n"
 	.string "everyone's sake.\p"
@@ -626,17 +623,15 @@ MtChimney_Text_Grunt2PostBattle:
 	.string "in our way?$"
 
 MtChimney_Text_Grunt1Intro:
-	.string "If there were more land, I'd be able\n"
-	.string "to get a big house of my own!\p"
-	.string "I'm going to build it on hardened lava!$"
-
+	.string "MARKUS: If there were more land,\n"
+	.string "I'd get a big house of my own!\p"
+	.string "And a pond. For the frog.\n"
+	.string "Which is a crocodile.$"
 MtChimney_Text_Grunt1Defeat:
-	.string "My dream of a big house…$"
-
+	.string "MARKUS: My dream of a big house...$"
 MtChimney_Text_Grunt1PostBattle:
-	.string "A kid like you, you ought to be\n"
+	.string "MARKUS: A kid like you ought to be\n"
 	.string "splashing about in the waves!$"
-
 MtChimney_Text_TeamAquaAlwaysMessingWithPlans:
 	.string "That annoying TEAM AQUA…\n"
 	.string "They always mess with our plans!$"

@@ -284,9 +284,13 @@ MeteorFalls_1F_1R_Text_ArchieYesNoTellingWhatMagmaWillDo:
 	.string "STEVE: Yeah, yeah, we gotta go!\n"
 	.string "The boys have been standing around\l"
 	.string "for twenty minutes.\p"
-	.string "No telling what MAGMA will do at\n"
-	.string "MT. CHIMNEY. Probably set their own\l"
-	.string "cheeks on fire.$"
+	.string "But hang on. You've been at the\n"
+	.string "MUSEUM, and now you're at the one\l"
+	.string "spot MAGMA wanted.\p"
+	.string "Either you're the unluckiest kid\n"
+	.string "alive, or you're working for them.\p"
+	.string "Only one way to find out.\n"
+	.string "Settle it like men. Cheeks up!$"
 
 MeteorFalls_1F_1R_Text_ArchieFarewell:
 	.string "STEVE: {PLAYER}, keep an eye out for\n"

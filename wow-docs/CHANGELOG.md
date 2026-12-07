@@ -2,6 +2,16 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.116 (2026-12-07)
+Post-Mauville playtest batch.
+- Firelands (Lavaridge gym) rebuilt as one floor (18x23, generator `wow-tools`-style script at `wow-docs/tools/lavaridge_new.py`): entrance corridor with Ryolith's two feet (always a double battle), a hall, side rooms for Beth'Tilac (left) and Alysrazor (right, talk to fight), and Ragnaros's platform room at the top. Staghelm blocks the corridor to Ragnaros and only fights once Ryolith, Beth'Tilac and Alysrazor are beaten (flag `FLAG_GJT_HIDE_LAVARIDGE_STAGHELM` 0x3C). Hot-spring pits, buried trainers and the B1F floor are no longer used (B1F map still exists, unreachable). Needs on-screen check: tile look and walkability.
+- Gym 4 fog removed (it was summoning Misty Terrain in every battle).
+- Ragnaros gets a fifth Pokemon (Volcarona 28, Quiver Dance).
+- Meteor Falls: Steve's pre-fight text now explains why he fights you.
+- Mt. Chimney: Sam's team rebuilt (Gabite 30, Cloyster 30, Miltank 31, Torkoal 31, Shelgon 32); friend cameos Flynn (Tabitha slot, Swoobat/Leavanny/Gigalith) and Markus (grunt 1, Croconaw/Grovyle); other Chimney trainers +6.
+- Levels: Route 111 +6, 112 +8, 113 +8, 114 +9, Jagged Pass +5 for trainers; wild on Routes 111-114, Jagged Pass and Fiery Path +5.
+- Mauville City: the 8 smashable rocks now stay gone (flags 0x34-0x3B); rock smash encounters there are level 18-20 (were 5). Other maps' rocks still respawn when the map reloads (vanilla behavior).
+
 ## v0.1.115 (2026-12-07)
 - Random incoming Match Calls are off (`TryStartMatchCall` returns FALSE). Scripted calls and calling people from the Pokenav still work.
 

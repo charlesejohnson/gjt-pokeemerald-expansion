@@ -1,35 +1,5 @@
 LavaridgeTown_Gym_1F_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, LavaridgeTown_Gym_1F_OnTransition
 	.byte 0
-
-LavaridgeTown_Gym_1F_OnTransition:
-	call LavaridgeTown_Gym_1F_EventScript_SetTrainerTempVars
-	call LavaridgeTown_Gym_1F_EventScript_CheckBuryTrainers
-	end
-
-@ Cole, Gerald removed (Firelands redesign). Temp vars D/E kept for Axle/Danielle.
-LavaridgeTown_Gym_1F_EventScript_SetTrainerTempVars::
-	setvar VAR_TEMP_B, 0
-	setvar VAR_TEMP_C, 0
-	setvar VAR_TEMP_D, 0
-	setvar VAR_TEMP_E, 0
-	setvar VAR_TEMP_F, 0
-	goto_if_defeated TRAINER_AXLE, LavaridgeTown_Gym_1F_EventScript_SetDanielleTempVar
-	setvar VAR_TEMP_D, 1
-LavaridgeTown_Gym_1F_EventScript_SetDanielleTempVar::
-	goto_if_defeated TRAINER_DANIELLE, LavaridgeTown_Gym_1F_EventScript_EndSetTrainerTempVars
-	setvar VAR_TEMP_E, 1
-LavaridgeTown_Gym_1F_EventScript_EndSetTrainerTempVars::
-	return
-
-LavaridgeTown_Gym_1F_EventScript_CheckBuryTrainers::
-	goto_if_defeated TRAINER_AXLE, LavaridgeTown_Gym_1F_EventScript_CheckBuryDanielle
-	setobjectmovementtype LOCALID_AXLE, MOVEMENT_TYPE_BURIED
-LavaridgeTown_Gym_1F_EventScript_CheckBuryDanielle::
-	goto_if_defeated TRAINER_DANIELLE, LavaridgeTown_Gym_1F_EventScript_EndCheckBuryTrainers
-	setobjectmovementtype LOCALID_DANIELLE, MOVEMENT_TYPE_BURIED
-LavaridgeTown_Gym_1F_EventScript_EndCheckBuryTrainers::
-	return
 
 LavaridgeTown_Gym_1F_EventScript_Flannery::
 	trainerbattle_single TRAINER_FLANNERY_1, LavaridgeTown_Gym_1F_Text_FlanneryIntro, LavaridgeTown_Gym_1F_Text_FlanneryDefeat, LavaridgeTown_Gym_1F_EventScript_FlanneryDefeated, NO_MUSIC
@@ -77,25 +47,33 @@ LavaridgeTown_Gym_1F_EventScript_FlanneryRematchDone::
 	release
 	end
 
-LavaridgeTown_Gym_EventScript_CheckTrainerScript::
-	call LavaridgeTown_Gym_1F_EventScript_SetTrainerTempVars
+LavaridgeTown_Gym_1F_EventScript_Axle::
+	lock
+	faceplayer
+	goto_if_not_defeated TRAINER_JACE, LavaridgeTown_Gym_1F_EventScript_StaghelmSealed
+	goto_if_not_defeated TRAINER_ELI, LavaridgeTown_Gym_1F_EventScript_StaghelmSealed
+	goto_if_not_defeated TRAINER_KEEGAN, LavaridgeTown_Gym_1F_EventScript_StaghelmSealed
+	goto_if_not_defeated TRAINER_DANIELLE, LavaridgeTown_Gym_1F_EventScript_StaghelmSealed
+	trainerbattle_single TRAINER_AXLE, LavaridgeTown_Gym_1F_Text_AxleIntro, LavaridgeTown_Gym_1F_Text_AxleDefeat
+	msgbox LavaridgeTown_Gym_1F_Text_AxlePostBattle, MSGBOX_DEFAULT
+	closemessage
+	setflag FLAG_GJT_HIDE_LAVARIDGE_STAGHELM
+	removeobject LOCALID_AXLE
 	release
-	special ShouldTryGetTrainerScript
-	goto_if_eq VAR_RESULT, 1, EventScript_GotoTrainerScript
 	end
 
-LavaridgeTown_Gym_1F_EventScript_Axle::
-	trainerbattle_lavaridge LOCALID_AXLE, TRAINER_AXLE, LavaridgeTown_Gym_1F_Text_AxleIntro, LavaridgeTown_Gym_1F_Text_AxleDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript
-	msgbox LavaridgeTown_Gym_1F_Text_AxlePostBattle, MSGBOX_AUTOCLOSE
+LavaridgeTown_Gym_1F_EventScript_StaghelmSealed::
+	msgbox LavaridgeTown_Gym_1F_Text_StaghelmSealed, MSGBOX_DEFAULT
+	release
 	end
 
 LavaridgeTown_Gym_B1F_EventScript_Keegan::
-	trainerbattle_lavaridge LOCALID_KEEGAN, TRAINER_KEEGAN, LavaridgeTown_Gym_B1F_Text_KeeganIntro, LavaridgeTown_Gym_B1F_Text_KeeganDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript
+	trainerbattle_single TRAINER_KEEGAN, LavaridgeTown_Gym_B1F_Text_KeeganIntro, LavaridgeTown_Gym_B1F_Text_KeeganDefeat
 	msgbox LavaridgeTown_Gym_B1F_Text_KeeganPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 LavaridgeTown_Gym_1F_EventScript_Danielle::
-	trainerbattle_lavaridge LOCALID_DANIELLE, TRAINER_DANIELLE, LavaridgeTown_Gym_1F_Text_DanielleIntro, LavaridgeTown_Gym_1F_Text_DanielleDefeat, LavaridgeTown_Gym_EventScript_CheckTrainerScript
+	trainerbattle_single TRAINER_DANIELLE, LavaridgeTown_Gym_1F_Text_DanielleIntro, LavaridgeTown_Gym_1F_Text_DanielleDefeat
 	msgbox LavaridgeTown_Gym_1F_Text_DaniellePostBattle, MSGBOX_AUTOCLOSE
 	end
 
@@ -317,3 +295,11 @@ LavaridgeTown_Gym_1F_Text_FlanneryRematchNeedTwoMons:
 	.string "that can battle?\p"
 	.string "I hate to say this, but when you come\n"
 	.string "see me, bring at least two POKéMON.$"
+
+LavaridgeTown_Gym_1F_Text_StaghelmSealed:
+	.string "I am MAJORDOMO STAGHELM.\p"
+	.string "The Lord of Fire receives no one\n"
+	.string "until his four servants have fallen:\l"
+	.string "RYOLITH, BETH'TILAC and ALYSRAZOR.\p"
+	.string "Return when the flames have been\n"
+	.string "fed.$"
