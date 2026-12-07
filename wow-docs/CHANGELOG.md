@@ -2,6 +2,9 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.105 (2026-12-06)
+- Playtest (Dewford): Nazgrim's Falinks now Brave (was Jolly) and Iron Defense replaces Endure, so Reversal no longer sweeps. Evasion now counts only up to +2 in the accuracy formula (all battlers). Dewford gym darkness: only 4 lieutenants stand there but the lights counted 6, so it never fully brightened; now each of the 4 visibly brightens the room and the 4th lights it fully. Illegal abilities fixed: Blackfuse Magnemite Sturdy, Zaela Hakamo-o Bulletproof, Vivian Combee Hustle. Garrosh: Machop holds Assault Vest, plus a 5th mon, Pawniard (Dark/Steel, immune to Psychic, 4x resists Fairy). Left for you to decide: Lei Shen's Raichu (Electric Surge), Raikou (Volt Absorb) and Jaina's Articuno (Snow Warning) are non-legal abilities, assumed intentional boss tricks.
+
 ## v0.1.104 (2026-12-06)
 - Druid forms audit. Cat Form had the same empty-moves problem Bear Form did (only Feral learned Rake/Shred). All five Druids now learn Rake at 18 and Shred at 20, usable only in Cat Form (they never take a base move slot).
 - Safety net: any Druid form that would otherwise have zero moves (Tree Form before Rejuvenation at 14, Owlkin before Wrath at 6, etc.) now fills with the already-learned moves that form is allowed to use (Moonfire, Vine Whip, Leech Seed, Growl...).

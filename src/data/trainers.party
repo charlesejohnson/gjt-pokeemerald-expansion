@@ -6477,7 +6477,7 @@ IVs: 31 HP / 12 Atk / 31 Def / 12 SpA / 31 SpD / 12 Spe
 - Force Palm
 - Knock Off
 
-Machop
+Machop @ Assault Vest
 Level: 17
 Ability: No Guard
 Nature: Jolly
@@ -6505,6 +6505,16 @@ IVs: 12 HP / 0 Atk / 12 Def / 0 SpA / 12 SpD / 12 Spe
 - Roar
 - Tackle
 - Low Kick
+
+Pawniard
+Level: 18
+Ability: Defiant
+Nature: Adamant
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Sucker Punch
+- Brick Break
+- Metal Claw
+- Night Slash
 
 === TRAINER_WATTSON_1 ===
 Name: LEI SHEN
@@ -13493,7 +13503,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Magnemite @ Metal Coat
 Level: 18
 Nature: Modest
-Ability: Toxic Debris
+Ability: Sturdy
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Thunder Shock
 - Supersonic
@@ -13539,7 +13549,7 @@ IVs: 12 HP / 0 Atk / 12 Def / 0 SpA / 12 SpD / 12 Spe
 Hakamo-o @ Coba Berry
 Level: 17
 Nature: Adamant
-Ability: Speed Boost
+Ability: Bulletproof
 IVs: 12 HP / 0 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Low Kick
 - Headbutt
@@ -13557,12 +13567,12 @@ AI: Basic Trainer / Omniscient / Smart Mon Choices
 
 Falinks
 Level: 18
-Nature: Jolly
+Nature: Brave
 Ability: Battle Armor
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - No Retreat
 - Knock Off
-- Endure
+- Iron Defense
 - Reversal
 
 Charcadet @ Oran Berry
@@ -15301,7 +15311,7 @@ Combee
 Level: 17
 IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 20 Spe
 Nature: Docile
-Ability: Unnerve
+Ability: Hustle
 - Gust
 - Pursuit
 - Bug Bite

@@ -10599,6 +10599,9 @@ u32 GetTotalAccuracy(struct BattleCalcValues *cv, u32 weather)
         evasionStage = DEFAULT_STAT_STAGE;
     if (cv->abilities[battlerDef] == ABILITY_UNAWARE)
         accStage = DEFAULT_STAT_STAGE;
+    // GJT: evasion only counts up to +2.
+    if (evasionStage > DEFAULT_STAT_STAGE + 2)
+        evasionStage = DEFAULT_STAT_STAGE + 2;
 
     if (gBattleMons[battlerDef].volatiles.foresight || gBattleMons[battlerDef].volatiles.miracleEye)
         buff = accStage;
