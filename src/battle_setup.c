@@ -1441,6 +1441,16 @@ void ClearTrainerFlag(u16 trainerId)
     FlagClear(TRAINER_FLAGS_START + trainerId);
 }
 
+// GJT: Doubles mode forces a double battle when both sides can field two Pokemon.
+static bool8 GjtShouldForceDoubles(u16 trainerId)
+{
+    if (!FlagGet(FLAG_GJT_DOUBLES_MODE))
+        return FALSE;
+    if (GetTrainerStructFromId(trainerId)->partySize < 2)
+        return FALSE;
+    return GetMonsStateToDoubles() == PLAYER_HAS_TWO_USABLE_MONS;
+}
+
 void BattleSetup_StartTrainerBattle(void)
 {
     if (gNoOfApproachingTrainers == 2)
@@ -1499,7 +1509,8 @@ void BattleSetup_StartTrainerBattle(void)
 
         SetHillTrainerFlag();
     }
-    else if (GetTrainerBattleType(TRAINER_BATTLE_PARAM.opponentA) == TRAINER_BATTLE_TYPE_DOUBLES)
+    else if (GetTrainerBattleType(TRAINER_BATTLE_PARAM.opponentA) == TRAINER_BATTLE_TYPE_DOUBLES
+          || (!(gBattleTypeFlags & BATTLE_TYPE_FIRST_BATTLE) && GjtShouldForceDoubles(TRAINER_BATTLE_PARAM.opponentA)))
     {
         gBattleTypeFlags |= BATTLE_TYPE_DOUBLE;
     }
@@ -1676,9 +1687,9 @@ static void CB2_EndRematchBattle(void)
 void BattleSetup_StartRematchBattle(void)
 {
     gBattleTypeFlags = BATTLE_TYPE_TRAINER;
-    if (GetTrainerBattleType(TRAINER_BATTLE_PARAM.opponentA) == TRAINER_BATTLE_TYPE_DOUBLES)
+    if (GetTrainerBattleType(TRAINER_BATTLE_PARAM.opponentA) == TRAINER_BATTLE_TYPE_DOUBLES || GjtShouldForceDoubles(TRAINER_BATTLE_PARAM.opponentA))
         gBattleTypeFlags |= BATTLE_TYPE_DOUBLE;
-    
+
     gMain.savedCallback = CB2_EndRematchBattle;
     DoTrainerBattle();
     ScriptContext_Stop();

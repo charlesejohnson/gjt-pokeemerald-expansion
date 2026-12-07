@@ -2,6 +2,9 @@
 
 The build version is shown at the very start of a new game (Khadgar's intro) and when you talk to the test NPC in the player's bedroom. Source: `data/text/gjt_version.inc`. ROM files are sent as `GJT-WoW-vX.Y.Z.gba` so a phone cannot reuse an older download with the same name. Bump the patch number for every ROM sent.
 
+## v0.1.114 (2026-12-07)
+- Battle style choice (Mixed or Doubles), asked right after the Adventure/QoL choice in the player's house. `FLAG_GJT_DOUBLES_MODE` (0x33). Doubles mode forces a double battle for any trainer with 2+ Pokemon when you have 2 usable Pokemon (not the tutorial rival fight; one-mon trainers stay single). Also applies to rematches. Hook: `GjtShouldForceDoubles` in `src/battle_setup.c`. Not tested on screen; existing saves are Mixed. Documented in `design/game-modes.md`.
+
 ## v0.1.113 (2026-12-07)
 - Hearthstone key item (new, id 879): use from the bag to teleport to Littleroot (5,9), saving your spot (vars 0x4083/0x408B/0x4091); use it in Littleroot to return to that spot. Given by Khadgar in the Route 110 scene. Code: `src/gjt_hearthstone.c`, `data/scripts/gjt_hearthstone.inc`.
 - Route 110 Khadgar scene rewritten: Azerite slivers go to the Littleroot lab, then the Hearthstone.
